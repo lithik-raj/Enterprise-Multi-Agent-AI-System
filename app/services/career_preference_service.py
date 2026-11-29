@@ -29,7 +29,7 @@ class LocationOption(BaseModel):
     is_metro: bool = True
     active_jobs_count: int = 0
     highlight: str = ""
-    icon: str = "📍"
+    icon: str = ""
     sites: List[str] = Field(default_factory=list, description="Specific corporate technology parks and campus sites")
 
 
@@ -118,7 +118,7 @@ class JobPreferenceMatch(BaseModel):
     location_match_reason: str
     recommendation_reason: str
     opportunity_type: str = "job"  # "job" or "internship"
-    opportunity_badge: str = "💼 Full-Time"  # "🎓 Paid Internship" or "💼 Full-Time"
+    opportunity_badge: str = "Full-Time"  # "Paid Internship" or "Full-Time"
     domain: str = "ai_ml"
     domain_match_label: str = "High Alignment"
     duration: Optional[str] = None
@@ -292,7 +292,7 @@ _TECH_LOCATIONS: Dict[str, LocationOption] = {
         region="Worldwide Distributed",
         active_jobs_count=28,
         highlight="Full Flexibility · Work from Any Location with Home Office Stipend",
-        icon="🌐",
+        icon="",
         sites=[
             "100% Fully Distributed Worldwide",
             "Pan-India Remote with Coworking Access",
@@ -452,13 +452,13 @@ _REAL_COMPANIES: Dict[str, CompanyVisualProfile] = {
         campus_photo_svg=_create_campus_banner("Infosys", "Electronic City Bengaluru", "#007CC3", "#38BDF8"),
         campus_photo_url="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1200&q=80",
         active_locations=["bengaluru", "hyderabad", "pune", "delhi_ncr", "remote"],
-        culture_highlights=["World-class Mysore training academy", "Specialist Programmer (DSE) track", "Infosys Topaz Generative AI"],
+        culture_highlights=["Comprehensive Mysore training academy", "Specialist Programmer (DSE) track", "Infosys Topaz Generative AI"],
         careers_url="https://www.infosys.com/careers",
     ),
     "tcs": CompanyVisualProfile(
         company_id="tcs",
         name="Tata Consultancy Services (TCS)",
-        industry="Enterprise Cognitive Business Operations & Next-Gen AI",
+        industry="Enterprise Cognitive Business Operations & AI",
         headquarters="Mumbai, Maharashtra, India (Campuses across India)",
         founded="1968",
         employee_count="600,000+",
@@ -766,7 +766,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Optimize latency of retrieval-augmented generation (RAG) services on Google Cloud",
             "Partner with research teams to deploy fine-tuned open-source checkpoints",
         ],
-        urgency_tag="🔥 Actively Interviewing — Priority Requisition",
+        urgency_tag="Actively Interviewing — Priority Requisition",
         posted_date="2 days ago",
         apply_url="https://careers.google.com/jobs/results/?q=AI%20Software%20Engineer%20Bengaluru",
         opportunity_type="job",
@@ -792,7 +792,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Implement vector retrieval and state checkpointing using LangGraph and semantic search",
             "Ensure sub-100ms response times for high-volume enterprise API endpoints",
         ],
-        urgency_tag="⚡ Immediate Joiners Preferred — Fast Track",
+        urgency_tag="Immediate Joiners Preferred — Fast Track",
         posted_date="1 day ago",
         apply_url="https://careers.microsoft.com/us/en/search-results?keywords=Azure%20AI%20Hyderabad",
         opportunity_type="job",
@@ -818,7 +818,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Implement deterministic tool-calling gateways and automated evaluation metrics",
             "Maintain 99.99% uptime for cloud inference workloads across global regions",
         ],
-        urgency_tag="🔥 High Hiring Velocity — 15 Open Headcounts",
+        urgency_tag="High Hiring Velocity — 15 Open Headcounts",
         posted_date="3 days ago",
         apply_url="https://amazon.jobs/en/search?base_query=AI+Engineer+Bengaluru",
         opportunity_type="job",
@@ -844,7 +844,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Integrate retrieval pipelines and embedding search with structured enterprise databases",
             "Write clean, modular code backed by comprehensive PyTest test suites",
         ],
-        urgency_tag="⚡ Graduate & Early Career Active Drive",
+        urgency_tag="Graduate & Early Career Active Drive",
         posted_date="Just Now",
         apply_url="https://www.ibm.com/careers/search?q=AI%20Developer%20Bengaluru",
         opportunity_type="job",
@@ -870,7 +870,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Implement high-performance algorithmic data processing and caching pipelines",
             "Participate in agile sprints and client POC demonstrations",
         ],
-        urgency_tag="🔥 Topaz AI Hiring Blitz — 40+ Positions",
+        urgency_tag="Topaz AI Hiring Blitz — 40+ Positions",
         posted_date="1 day ago",
         apply_url="https://www.infosys.com/careers/specialist-programmer.html",
         opportunity_type="job",
@@ -896,7 +896,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Extract insights and automate document comprehension using NLP pipelines",
             "Deploy models as REST endpoints with monitoring and latency tracking",
         ],
-        urgency_tag="⚡ TCS Digital Innovation Drive",
+        urgency_tag="TCS Digital Innovation Drive",
         posted_date="4 days ago",
         apply_url="https://www.tcs.com/careers/tcs-digital",
         opportunity_type="job",
@@ -922,7 +922,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Implement semantic search using dense vector indexes (FAISS/Chroma)",
             "Conduct safety evaluations, guardrails verification, and performance benchmarks",
         ],
-        urgency_tag="🔥 Global GenAI Practice Expansion",
+        urgency_tag="Global GenAI Practice Expansion",
         posted_date="2 days ago",
         apply_url="https://www.accenture.com/in-en/careers/jobsearch?jk=GenAI",
         opportunity_type="job",
@@ -948,7 +948,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Profile memory footprints and CUDA kernel execution across multi-GPU setups",
             "Optimize RAG pipelines for zero-latency retrieval and real-time generation",
         ],
-        urgency_tag="🔥 Top Tier Tech Compensation Package",
+        urgency_tag="Top Tier Tech Compensation Package",
         posted_date="3 days ago",
         apply_url="https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
         opportunity_type="job",
@@ -974,7 +974,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Implement human-in-the-loop validation frameworks and output toxicity filters",
             "Collaborate with the open-source AI community worldwide",
         ],
-        urgency_tag="🔥 Actively Hiring — Elite Engineering Team",
+        urgency_tag="Actively Hiring — Elite Engineering Team",
         posted_date="2 days ago",
         apply_url="https://metacareers.com/jobs/?q=AI%20Software%20Engineer",
         opportunity_type="job",
@@ -1000,7 +1000,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Build dense semantic retrieval using FAISS IndexFlatL2 and custom embedding models",
             "Implement production human-in-the-loop approval gates and real-time audit logging",
         ],
-        urgency_tag="🔥 100% Remote Worldwide · Work From Anywhere",
+        urgency_tag="100% Remote Worldwide · Work From Anywhere",
         posted_date="Just Now",
         apply_url="https://deeptechlabs.ai/careers/lead-agentic-ai",
         opportunity_type="job",
@@ -1025,7 +1025,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Develop novel agentic reasoning architectures operating across text, code, and vision",
             "Construct robust benchmarks assessing planning consistency and grounded retrieval",
         ],
-        urgency_tag="🔥 Silicon Valley Flagship Requisition",
+        urgency_tag="Silicon Valley Flagship Requisition",
         posted_date="1 day ago",
         apply_url="https://careers.google.com",
         opportunity_type="job",
@@ -1050,7 +1050,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Develop robust backend cloud services supporting millions of enterprise users",
             "Deploy automated CI/CD pipelines with containerized Docker runtimes",
         ],
-        urgency_tag="⚡ Noida Campus Rapid Expansion",
+        urgency_tag="Noida Campus Rapid Expansion",
         posted_date="3 days ago",
         apply_url="https://careers.microsoft.com",
         opportunity_type="job",
@@ -1075,7 +1075,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Preprocess and tokenize large-scale unstructured technical documents for vector indexing",
             "Assist in fine-tuning embeddings and evaluating cosine similarity ranking accuracy",
         ],
-        urgency_tag="⚡ Early Career Innovation Drive",
+        urgency_tag="Early Career Innovation Drive",
         posted_date="1 day ago",
         apply_url="https://deeptechlabs.ai/careers/junior-ml-engineer",
         opportunity_type="job",
@@ -1101,7 +1101,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Optimize database read/write throughput and asynchronous task queues",
             "Deploy continuous integration guardrails ensuring zero regression",
         ],
-        urgency_tag="🔥 Immediate Requirement — High Volume",
+        urgency_tag="Immediate Requirement — High Volume",
         posted_date="Just Now",
         apply_url="https://amazon.jobs",
         opportunity_type="job",
@@ -1126,7 +1126,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Compile and tune custom CUDA kernels for generative LLM inference speedups",
             "Profile memory bandwidth and kernel execution timelines on Hopper/Blackwell architectures",
         ],
-        urgency_tag="⚡ Priority Tech Corridor Hire",
+        urgency_tag="Priority Tech Corridor Hire",
         posted_date="2 days ago",
         apply_url="https://nvidia.com/careers",
         opportunity_type="job",
@@ -1154,7 +1154,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Benchmark dense retrieval pipelines and vector indexing across large corpora",
             "Participate in intern hackathons, mentorship sessions, and technical papers",
         ],
-        urgency_tag="🎓 Active 2025-2026 Batch Drive — PPO Fast-Track",
+        urgency_tag="Active 2025-2026 Batch Drive — PPO Fast-Track",
         posted_date="1 day ago",
         apply_url="https://careers.google.com/jobs/results/?q=AI%20Research%20Intern%20Bengaluru",
         opportunity_type="internship",
@@ -1181,7 +1181,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Build automated guardrails verifying hallucination suppression on enterprise documents",
             "Present research findings to senior Azure AI leadership",
         ],
-        urgency_tag="🎓 Flagship IDC AI Internship — High PPO Rate",
+        urgency_tag="Flagship IDC AI Internship — High PPO Rate",
         posted_date="Just Now",
         apply_url="https://careers.microsoft.com/us/en/search-results?keywords=Azure%20AI%20Intern%20Hyderabad",
         opportunity_type="internship",
@@ -1208,7 +1208,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Optimize retrieval augmented generation pipelines for sub-second response times",
             "Author reproducible benchmarks and publish technical case studies",
         ],
-        urgency_tag="⚡ Spring & Summer Cohort Active Selection",
+        urgency_tag="Spring & Summer Cohort Active Selection",
         posted_date="2 days ago",
         apply_url="https://amazon.jobs/en/search?base_query=AI+Intern+Bengaluru",
         opportunity_type="internship",
@@ -1235,7 +1235,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Write custom Triton and CUDA kernels accelerating transformer attention mechanisms",
             "Collaborate with global NVIDIA AI systems architects",
         ],
-        urgency_tag="🔥 Top Tier GPU AI Internship — 90%+ PPO Rate",
+        urgency_tag="Top Tier GPU AI Internship — 90%+ PPO Rate",
         posted_date="3 days ago",
         apply_url="https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
         opportunity_type="internship",
@@ -1262,7 +1262,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Construct automated prompt validation tests and model evaluation pipelines",
             "Participate in open source code reviews and architectural discussions",
         ],
-        urgency_tag="⚡ Active Winter & Spring Internship Batch",
+        urgency_tag="Active Winter & Spring Internship Batch",
         posted_date="Just Now",
         apply_url="https://www.ibm.com/careers/search?q=AI%20Intern%20Bengaluru",
         opportunity_type="internship",
@@ -1289,7 +1289,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Develop algorithmic data indexing and vector similarity search components",
             "Live and study at world-renowned Infosys Mysore/Electronic City campus",
         ],
-        urgency_tag="🌟 #1 Ranked Global Internship Program",
+        urgency_tag="#1 Ranked Global Internship Program",
         posted_date="2 days ago",
         apply_url="https://www.infosys.com/instep.html",
         opportunity_type="internship",
@@ -1312,11 +1312,11 @@ _LIVE_JOBS: List[LiveJobOpening] = [
         required_skills=["python", "machine learning", "scikit-learn", "pandas", "numpy", "sql"],
         preferred_skills=["nlp", "deep learning", "git", "data visualization"],
         responsibilities=[
-            "Investigate cutting-edge NLP and cognitive intelligence algorithms",
+            "Investigate modern NLP and cognitive intelligence algorithms",
             "Co-author patent applications and peer-reviewed research papers",
             "Direct fast-track interview consideration for TCS Innovator track",
         ],
-        urgency_tag="⚡ Research Paper & Patent Mentorship Track",
+        urgency_tag="Research Paper & Patent Mentorship Track",
         posted_date="3 days ago",
         apply_url="https://www.tcs.com/careers/internships",
         opportunity_type="internship",
@@ -1343,7 +1343,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Experiment with multi-step reasoning, tool execution, and memory caching",
             "Publish open source libraries and interact with the global research community",
         ],
-        urgency_tag="🔥 Prestigious Frontier AI Team — Active Selection",
+        urgency_tag="Prestigious Frontier AI Team — Active Selection",
         posted_date="1 day ago",
         apply_url="https://metacareers.com/jobs/?q=AI%20Research%20Intern",
         opportunity_type="internship",
@@ -1370,7 +1370,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Benchmark FAISS vector retrieval against diverse domain document corpuses",
             "Implement production human-in-the-loop review dashboards with real-time feedback",
         ],
-        urgency_tag="🌐 100% Remote Worldwide · Work From Anywhere",
+        urgency_tag="100% Remote Worldwide · Work From Anywhere",
         posted_date="Just Now",
         apply_url="https://deeptechlabs.ai/careers/intern-multi-agent-ai",
         opportunity_type="internship",
@@ -1398,7 +1398,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Develop real-time demand prediction models using deep learning and spatial feature graphs",
             "Partner with product engineering to deploy high-throughput FastAPI microservices",
         ],
-        urgency_tag="🔥 Fast Hiring Process — Direct Tech Interview",
+        urgency_tag="Fast Hiring Process — Direct Tech Interview",
         posted_date="1 day ago",
         apply_url="https://careers.swiggy.com/jobs/ai-routing-engineer",
         opportunity_type="job",
@@ -1424,7 +1424,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Ensure 99.999% availability and zero-data-loss ledger consistency",
             "Integrate fraud detection machine learning hooks into checkout flows",
         ],
-        urgency_tag="⚡ Actively Interviewing — 8 Open Roles",
+        urgency_tag="Actively Interviewing — 8 Open Roles",
         posted_date="2 days ago",
         apply_url="https://razorpay.com/jobs/backend-engineer",
         opportunity_type="job",
@@ -1450,7 +1450,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Build real-time observability and rate limiting pipelines across multi-cluster Kubernetes",
             "Automate distributed state recovery and high-reliability data streams",
         ],
-        urgency_tag="🔥 Immediate Requirement — Top Compensation",
+        urgency_tag="Immediate Requirement — Top Compensation",
         posted_date="Just Now",
         apply_url="https://www.phonepe.com/careers/distributed-engineer",
         opportunity_type="job",
@@ -1476,7 +1476,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Contribute to open-source developer tooling and developer documentation",
             "Ensure sub-millisecond market feed serialization and reliable order dispatch",
         ],
-        urgency_tag="🌟 High Autonomy — Zero Micromanagement",
+        urgency_tag="High Autonomy — Zero Micromanagement",
         posted_date="3 days ago",
         apply_url="https://zerodha.com/careers/python-developer",
         opportunity_type="job",
@@ -1502,7 +1502,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Implement high-precision RAG pipelines over millions of financial transaction documents",
             "Craft fluid interactive UI integrations with micro-animations and rich aesthetics",
         ],
-        urgency_tag="🔥 Priority Role — Executive Leadership Team",
+        urgency_tag="Priority Role — Executive Leadership Team",
         posted_date="2 days ago",
         apply_url="https://cred.club/careers/genai-systems",
         opportunity_type="job",
@@ -1528,7 +1528,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Optimize database queries and cluster coordination across private data centers",
             "Maintain privacy-first architectural boundaries with zero tracking",
         ],
-        urgency_tag="🌿 Green Campus Life — Excellent Work-Life Balance",
+        urgency_tag="Green Campus Life — Excellent Work-Life Balance",
         posted_date="1 day ago",
         apply_url="https://www.zoho.com/careers/cloud-developer",
         opportunity_type="job",
@@ -1554,7 +1554,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Build secure retrieval pipelines ensuring tenant data isolation across thousands of companies",
             "Measure and optimize model response accuracy and hallucination defense guardrails",
         ],
-        urgency_tag="⚡ Growing Team — Collaborative Culture",
+        urgency_tag="Growing Team — Collaborative Culture",
         posted_date="2 days ago",
         apply_url="https://www.freshworks.com/careers/ai-product-engineer",
         opportunity_type="job",
@@ -1580,7 +1580,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Optimize WebRTC video streaming and remote touch event latency for developers",
             "Maintain containerized build and execution pipelines with sub-second provisioning",
         ],
-        urgency_tag="🚀 High Impact — 2M+ Global Developers",
+        urgency_tag="High Impact — 2M+ Global Developers",
         posted_date="Just Now",
         apply_url="https://www.browserstack.com/careers/systems-engineer",
         opportunity_type="job",
@@ -1606,7 +1606,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Build explainable career progression graphs for enterprise workforce planning",
             "Implement automated feedback loops and bias-masking evaluation metrics",
         ],
-        urgency_tag="🔥 Fast Growing Unicorn — Series D",
+        urgency_tag="Fast Growing Unicorn — Series D",
         posted_date="1 day ago",
         apply_url="https://darwinbox.com/careers/ai-engineer",
         opportunity_type="job",
@@ -1632,7 +1632,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Implement high-throughput REST APIs handling millions of daily merchant swipes",
             "Ensure compliance with RBI payment security guidelines and ISO standards",
         ],
-        urgency_tag="⚡ High Stability & Generous Benefits",
+        urgency_tag="High Stability & Generous Benefits",
         posted_date="3 days ago",
         apply_url="https://www.pinelabs.com/careers/sde2-payment",
         opportunity_type="job",
@@ -1659,7 +1659,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Analyze logistics simulation logs and visualize delivery driver dispatch metrics",
             "Write production-quality Python unit tests and documentation",
         ],
-        urgency_tag="🎓 High PPO Conversion Rate",
+        urgency_tag="High PPO Conversion Rate",
         posted_date="Just Now",
         apply_url="https://careers.swiggy.com/internships",
         opportunity_type="internship",
@@ -1686,7 +1686,7 @@ _LIVE_JOBS: List[LiveJobOpening] = [
             "Optimize API response times and automate integration test suites",
             "Collaborate with senior mentors on real-world financial microservices",
         ],
-        urgency_tag="🎓 Active Campus Hiring Requisition",
+        urgency_tag="Active Campus Hiring Requisition",
         posted_date="1 day ago",
         apply_url="https://razorpay.com/jobs/internship",
         opportunity_type="internship",
@@ -1918,7 +1918,7 @@ class CareerPreferenceService:
             if not preferred_locs:
                 if detected_locs and job.location_key in detected_locs:
                     location_score = 90
-                    loc_reason = f"📍 Home Base Alignment: Located in your detected location hub ({job.location_hub})."
+                    loc_reason = f"Home Base Alignment: Located in your detected location hub ({job.location_hub})."
                 else:
                     location_score = 85
                     loc_reason = f"Position located at {job.location_hub}. (Open to all global locations)"
@@ -1930,19 +1930,19 @@ class CareerPreferenceService:
                 if is_exact_location:
                     location_score = 100
                     loc_name = _TECH_LOCATIONS.get(job.location_key, LocationOption(id="", name=job.location_hub, country="", region="")).name
-                    loc_reason = f"🎯 Perfect Match: Campus is located in your preferred location ({loc_name})."
+                    loc_reason = f"Perfect Match: Campus is located in your preferred location ({loc_name})."
                 elif is_remote_job and allows_remote:
                     location_score = 95
-                    loc_reason = "🌐 100% Remote Match: Fulfills your preference for remote work flexibility."
+                    loc_reason = "100% Remote Match: Fulfills your preference for remote work flexibility."
                 elif is_remote_job:
                     location_score = 80
-                    loc_reason = "🌐 Flexible Remote Option: Work from your selected city with home-office support."
+                    loc_reason = "Flexible Remote Option: Work from your selected city with home-office support."
                 elif allows_remote and job.work_mode.lower() == "hybrid":
                     location_score = 65
                     loc_reason = f"Hybrid Hub ({job.location_hub}): Offers 2-3 days remote flexibility."
                 elif any(loc in job.location_hub.lower() for loc in preferred_locs):
                     location_score = 85
-                    loc_reason = f"📍 Regional Match: Campus in {job.location_hub} matches your geographic selection."
+                    loc_reason = f"Regional Match: Campus in {job.location_hub} matches your geographic selection."
                 else:
                     location_score = 45
                     loc_reason = f"Alternative Tech Hub ({job.location_hub}): Distinct from your selected preferences."
@@ -1950,29 +1950,29 @@ class CareerPreferenceService:
             # 3. Resume Domain Alignment Score
             pref_domain = (getattr(req, "preferred_domain", None) or "").lower().strip()
             domain_score = 65
-            domain_label = "⚡ Cross-Domain Transferable Match"
+            domain_label = "Cross-Domain Transferable Match"
 
             if pref_domain and (pref_domain == job.domain or (pref_domain in ["genai", "ai_ml"] and job.domain in ["genai", "ai_ml"])):
                 domain_score = 92
-                domain_label = f"🎯 Direct Preferred Domain Match ({job.domain.upper()})"
+                domain_label = f"Direct Preferred Domain Match ({job.domain.upper()})"
             elif "Generative AI" in detected_domain and job.domain == "genai":
                 domain_score = 92
-                domain_label = "🎯 Direct Domain Match (Generative AI)"
+                domain_label = "Direct Domain Match (Generative AI)"
             elif "Machine Learning" in detected_domain and job.domain in ["ai_ml", "genai"]:
                 domain_score = 90
-                domain_label = "🎯 Direct Domain Match (AI / ML)"
+                domain_label = "Direct Domain Match (AI / ML)"
             elif "Full-Stack" in detected_domain and job.domain in ["software_engineer", "cloud_devops"]:
                 domain_score = 88
-                domain_label = "🎯 Direct Domain Match (Software Systems)"
+                domain_label = "Direct Domain Match (Software Systems)"
             elif "Cloud" in detected_domain and job.domain in ["cloud_devops", "software_engineer"]:
                 domain_score = 88
-                domain_label = "🎯 Direct Domain Match (Cloud Systems)"
+                domain_label = "Direct Domain Match (Cloud Systems)"
             elif "Data Science" in detected_domain and job.domain in ["data_scientist", "ai_ml"]:
                 domain_score = 88
-                domain_label = "🎯 Direct Domain Match (Data Science)"
+                domain_label = "Direct Domain Match (Data Science)"
             else:
                 domain_score = 60
-                domain_label = "⚡ Cross-Domain Transferable Match"
+                domain_label = "Cross-Domain Transferable Match"
 
             # 4. Work Mode Score
             mode_lower = job.work_mode.lower()
@@ -2067,7 +2067,7 @@ class CareerPreferenceService:
                     location_match_reason=loc_reason,
                     recommendation_reason=rec_reason,
                     opportunity_type=job.opportunity_type,
-                    opportunity_badge="🎓 Paid Internship" if job.opportunity_type == "internship" else "💼 Full-Time",
+                    opportunity_badge="Paid Internship" if job.opportunity_type == "internship" else "Full-Time",
                     domain=job.domain,
                     domain_match_label=domain_label,
                     duration=job.duration,

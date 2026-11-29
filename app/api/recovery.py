@@ -267,7 +267,7 @@ async def restore_item(
 
     return ActionResponse(
         success=True,
-        message=f"✓ Rollback complete! '{item.item_name}' has been successfully restored.",
+        message=f"Rollback complete! '{item.item_name}' has been successfully restored.",
         item_id=item_id,
         item_name=item.item_name,
     )
@@ -329,7 +329,7 @@ async def permanently_delete_item(
 
     return ActionResponse(
         success=True,
-        message=f"✓ Permanent deletion confirmed: '{name}' has been completely purged.",
+        message=f"Permanent deletion confirmed: '{name}' has been completely purged.",
         item_id=item_id,
         item_name=name,
     )

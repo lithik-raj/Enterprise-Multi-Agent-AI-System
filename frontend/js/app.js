@@ -191,7 +191,7 @@ document.addEventListener("DOMContentLoaded", () => {
   function showToast(message, type = "info") {
     const toast = document.createElement("div");
     toast.className = `toast ${type}`;
-    const icon = type === "success" ? "✓" : type === "error" ? "⚠️" : "ℹ️";
+    const icon = type === "success" ? "OK" : type === "error" ? "Alert" : "Info";
     toast.innerHTML = `<span>${icon}</span><span>${escapeHtml(message)}</span>`;
     toastContainer.appendChild(toast);
     setTimeout(() => {
@@ -566,17 +566,17 @@ document.addEventListener("DOMContentLoaded", () => {
         return `
           <tr>
             <td style="font-weight:600; color:var(--text-primary);">
-              <span style="margin-right:6px;">📄</span>${escapeHtml(d.filename)}
+              <span style="margin-right:6px;"></span>${escapeHtml(d.filename)}
             </td>
             <td style="font-family:var(--font-mono); font-size:11px; color:var(--text-muted);">${escapeHtml(d.document_id.substring(0, 16))}…</td>
-            <td><span class="skill-chip neutral" style="text-transform:uppercase;">${escapeHtml(d.file_type)}</span></td>
+            <td><span class="skill-chip neutral" style="text-transform: none;">${escapeHtml(d.file_type)}</span></td>
             <td>${kbSize}</td>
             <td><span class="status-badge completed">Indexed (FAISS)</span></td>
             <td>
               <div style="display:flex; gap:6px; align-items:center;">
-                <button type="button" class="doc-action-btn match doc-match-btn" data-id="${escapeHtml(d.document_id)}" title="Analyze this resume in Skill Matcher">🎯 Match</button>
-                <button type="button" class="btn-outline doc-preview-btn" data-id="${escapeHtml(d.document_id)}" style="padding:3px 8px; font-size:11px;">👁️ View</button>
-                <button type="button" class="doc-action-btn delete doc-delete-btn" data-id="${escapeHtml(d.document_id)}" title="Delete document">🗑️</button>
+                <button type="button" class="doc-action-btn match doc-match-btn" data-id="${escapeHtml(d.document_id)}" title="Analyze this resume in Skill Matcher">Match</button>
+                <button type="button" class="btn-outline doc-preview-btn" data-id="${escapeHtml(d.document_id)}" style="padding:3px 8px; font-size:11px;">View</button>
+                <button type="button" class="doc-action-btn delete doc-delete-btn" data-id="${escapeHtml(d.document_id)}" title="Delete document"></button>
               </div>
             </td>
           </tr>
@@ -801,7 +801,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
     const msg = document.createElement("div");
     msg.className = "chat-message user";
     msg.innerHTML = `
-      <div class="chat-avatar">👤</div>
+      <div class="chat-avatar"></div>
       <div class="chat-bubble">
         <div class="chat-user-text">${escapeHtml(text)}</div>
       </div>
@@ -815,20 +815,20 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
     const msg = document.createElement("div");
     msg.className = "chat-message assistant";
     msg.innerHTML = `
-      <div class="chat-avatar">🤖</div>
+      <div class="chat-avatar"></div>
       <div class="chat-bubble">
         <div class="workflow-header" style="font-weight:600; font-size:13px; color:var(--accent-cyan); display:flex; align-items:center; margin-bottom:8px;">
           <span class="workflow-spinner"></span>
           <span>Orchestrating Multi-Agent Pipeline...</span>
         </div>
         <div class="steps-progress-grid">
-          <div class="step-pill running" data-agent="orchestrator"><span class="step-status-icon">🧠</span> Orchestrator</div>
-          <div class="step-pill" data-agent="research_agent"><span class="step-status-icon">🔍</span> Research</div>
-          <div class="step-pill" data-agent="nlp_agent"><span class="step-status-icon">📑</span> NLP Agent</div>
-          <div class="step-pill" data-agent="ml_agent"><span class="step-status-icon">📊</span> ML Agent</div>
-          <div class="step-pill" data-agent="rag_agent"><span class="step-status-icon">📚</span> RAG Agent</div>
-          <div class="step-pill" data-agent="recommendation_agent"><span class="step-status-icon">⚡</span> Recommend</div>
-          <div class="step-pill" data-agent="evaluation_agent"><span class="step-status-icon">🛡️</span> Evaluation</div>
+          <div class="step-pill running" data-agent="orchestrator"><span class="step-status-icon"></span> Orchestrator</div>
+          <div class="step-pill" data-agent="research_agent"><span class="step-status-icon"></span> Research</div>
+          <div class="step-pill" data-agent="nlp_agent"><span class="step-status-icon"></span> NLP Agent</div>
+          <div class="step-pill" data-agent="ml_agent"><span class="step-status-icon"></span> ML Agent</div>
+          <div class="step-pill" data-agent="rag_agent"><span class="step-status-icon"></span> RAG Agent</div>
+          <div class="step-pill" data-agent="recommendation_agent"><span class="step-status-icon"></span> Recommend</div>
+          <div class="step-pill" data-agent="evaluation_agent"><span class="step-status-icon"></span> Evaluation</div>
         </div>
         <div class="chat-hitl-box" style="display:none;"></div>
         <div class="agent-answer-content" style="display:none; margin-top:14px; font-size:13.5px; line-height:1.65;"></div>
@@ -906,7 +906,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
             }
             const header = bubbleElement.querySelector(".workflow-header");
             if (header) {
-              header.innerHTML = `<span style="color:var(--accent-emerald);">✓ Multi-Agent Pipeline Completed</span>`;
+              header.innerHTML = `<span style="color:var(--accent-emerald);">Multi-Agent Pipeline Completed</span>`;
             }
             chatMessages.scrollTop = chatMessages.scrollHeight;
             loadDashboardData();
@@ -954,7 +954,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
       if (evt.status === "awaiting_approval") {
         const header = bubbleElement.querySelector(".workflow-header");
         if (header) {
-          header.innerHTML = `<span style="color:var(--accent-amber)">⚠️ PAUSED FOR HUMAN APPROVAL</span>`;
+          header.innerHTML = `<span style="color:var(--accent-amber)">PAUSED FOR HUMAN APPROVAL</span>`;
         }
         renderInChatHitlBox(bubbleElement, taskId);
         loadDashboardData();
@@ -967,7 +967,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
         }
         const header = bubbleElement.querySelector(".workflow-header");
         if (header) {
-          header.innerHTML = `<span style="color:var(--accent-emerald);">✓ Multi-Agent Pipeline Completed</span>`;
+          header.innerHTML = `<span style="color:var(--accent-emerald);">Multi-Agent Pipeline Completed</span>`;
         }
         chatMessages.scrollTop = chatMessages.scrollHeight;
         loadDashboardData();
@@ -979,7 +979,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
       if (pill) {
         if (evt.status === "completed") {
           pill.className = "step-pill completed";
-          pill.innerHTML = `<span class="step-status-icon">✓</span> ${formatAgentTitle(evt.agent)}: ${escapeHtml(evt.result_summary || "Done")}`;
+          pill.innerHTML = `<span class="step-status-icon"></span> ${formatAgentTitle(evt.agent)}: ${escapeHtml(evt.result_summary || "Done")}`;
         } else if (evt.status === "running") {
           pill.className = "step-pill running";
           pill.innerHTML = `<span class="step-status-icon">⏳</span> ${formatAgentTitle(evt.agent)}: Running...`;
@@ -990,7 +990,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
     if (evt.type === "awaiting_approval") {
       const header = bubbleElement.querySelector(".workflow-header");
       if (header) {
-        header.innerHTML = `<span style="color:var(--accent-amber)">⚠️ PAUSED FOR HUMAN APPROVAL</span>`;
+        header.innerHTML = `<span style="color:var(--accent-amber)">PAUSED FOR HUMAN APPROVAL</span>`;
       }
       renderInChatHitlBox(bubbleElement, taskId);
       loadDashboardData();
@@ -1004,7 +1004,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
       }
       const header = bubbleElement.querySelector(".workflow-header");
       if (header) {
-        header.innerHTML = `<span style="color:var(--accent-emerald);">✓ Multi-Agent Pipeline Completed</span>`;
+        header.innerHTML = `<span style="color:var(--accent-emerald);">Multi-Agent Pipeline Completed</span>`;
       }
       chatMessages.scrollTop = chatMessages.scrollHeight;
       loadDashboardData();
@@ -1027,20 +1027,20 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
     hitlBox.innerHTML = `
       <div class="hitl-action-card">
         <div class="hitl-card-header">
-          <span>✋ Human-in-the-Loop Sign-Off Required</span>
+          <span>Human-in-the-Loop Sign-Off Required</span>
         </div>
         <p style="font-size:12.5px; color:var(--text-secondary); margin:6px 0;">
           The agents prepared an outbound action (e.g. application dispatch). Confirm your decision:
         </p>
         <div style="display:flex; gap:10px; margin-top:10px;">
-          <button type="button" class="btn-primary in-chat-approve" style="padding:6px 14px; font-size:12px;">✓ Approve &amp; Dispatch</button>
-          <button type="button" class="btn-outline in-chat-reject" style="padding:6px 14px; font-size:12px; color:var(--accent-rose);">✗ Reject Action</button>
+          <button type="button" class="btn-primary in-chat-approve" style="padding:6px 14px; font-size:12px;">Approve &amp; Dispatch</button>
+          <button type="button" class="btn-outline in-chat-reject" style="padding:6px 14px; font-size:12px; color:var(--accent-rose);">Reject Action</button>
         </div>
       </div>
     `;
 
     hitlBox.querySelector(".in-chat-approve").addEventListener("click", async () => {
-      hitlBox.innerHTML = `<span style="color:var(--accent-emerald); font-size:12.5px;">✓ Action approved by operator. Finalizing report...</span>`;
+      hitlBox.innerHTML = `<span style="color:var(--accent-emerald); font-size:12.5px;">Action approved by operator. Finalizing report...</span>`;
       try {
         await window.api.submitApproval(taskId, "approve");
       } catch (e) {
@@ -1049,7 +1049,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
     });
 
     hitlBox.querySelector(".in-chat-reject").addEventListener("click", async () => {
-      hitlBox.innerHTML = `<span style="color:var(--accent-rose); font-size:12.5px;">✗ Action rejected by operator.</span>`;
+      hitlBox.innerHTML = `<span style="color:var(--accent-rose); font-size:12.5px;">Action rejected by operator.</span>`;
       try {
         await window.api.submitApproval(taskId, "reject", "Rejected via chat console");
       } catch (e) {
@@ -1069,7 +1069,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
         if (task.status === "awaiting_approval") {
           const header = bubbleElement.querySelector(".workflow-header");
           if (header) {
-            header.innerHTML = `<span style="color:var(--accent-amber)">⚠️ PAUSED FOR HUMAN APPROVAL</span>`;
+            header.innerHTML = `<span style="color:var(--accent-amber)">PAUSED FOR HUMAN APPROVAL</span>`;
           }
           renderInChatHitlBox(bubbleElement, taskId);
           loadDashboardData();
@@ -1085,7 +1085,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
           }
           const header = bubbleElement.querySelector(".workflow-header");
           if (header) {
-            header.innerHTML = `<span>✓ Multi-Agent Pipeline Completed</span>`;
+            header.innerHTML = `<span>Multi-Agent Pipeline Completed</span>`;
           }
           chatMessages.scrollTop = chatMessages.scrollHeight;
           loadDashboardData();
@@ -1117,7 +1117,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
       if (pill) {
         if (step.status === "completed") {
           pill.className = "step-pill completed";
-          pill.innerHTML = `<span class="step-status-icon">✓</span> ${formatAgentTitle(step.agent)}: ${escapeHtml(step.result_summary || "Completed")}`;
+          pill.innerHTML = `<span class="step-status-icon"></span> ${formatAgentTitle(step.agent)}: ${escapeHtml(step.result_summary || "Completed")}`;
         } else if (step.status === "running") {
           pill.className = "step-pill running";
           pill.innerHTML = `<span class="step-status-icon">⏳</span> ${formatAgentTitle(step.agent)}: Executing...`;
@@ -1187,43 +1187,43 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
         {
           name: "Orchestrator",
           key: "orchestrator",
-          icon: "🧠",
+          icon: "•",
           desc: "Intent analysis, dynamic planning & agent routing",
         },
         {
           name: "Research Agent",
           key: "research_agent",
-          icon: "🔍",
+          icon: "•",
           desc: "External API search, company profiling & job verification",
         },
         {
           name: "NLP Agent",
           key: "nlp_agent",
-          icon: "📑",
+          icon: "•",
           desc: "Entity recognition, skill extraction & ontology mapping",
         },
         {
           name: "ML Agent",
           key: "ml_agent",
-          icon: "📊",
+          icon: "•",
           desc: "TF-IDF similarity, cosine scoring & skill overlap ranking",
         },
         {
           name: "RAG Agent",
           key: "rag_agent",
-          icon: "📚",
+          icon: "•",
           desc: "FAISS dense vector retrieval & chunk contextualization",
         },
         {
           name: "Recommendation Agent",
           key: "recommendation_agent",
-          icon: "💡",
+          icon: "•",
           desc: "Curriculum roadmap synthesis & project prioritization",
         },
         {
           name: "Evaluation Agent",
           key: "evaluation_agent",
-          icon: "🛡️",
+          icon: "•",
           desc: "Groundedness, relevance, completeness & hallucination checks",
         },
       ];
@@ -1286,13 +1286,13 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
       card.classList.add("active-node");
       const agentKey = card.dataset.agentInspect;
       const agentNames = {
-        orchestrator: "🧠 Orchestrator Agent (LangGraph cyclic graph supervisor & intent planner)",
-        research_agent: "🔍 Research Agent (Retrieves market benchmarks and organizational facts)",
-        nlp_agent: "📑 NLP Agent (Extracts hard skills via spaCy PhraseMatcher & taxonomy)",
-        ml_agent: "📊 ML Agent (Computes TF-IDF cosine similarity & compatibility regression)",
-        rag_agent: "📚 RAG Agent (Executes dense L2 vector search in FAISS IndexFlatL2)",
-        recommendation_agent: "⚡ Recommendation Agent (Synthesizes personalized project & learning order)",
-        evaluation_agent: "🛡️ Evaluation Agent (Assesses groundedness, completeness & safety guardrails)",
+        orchestrator: "Orchestrator Agent (LangGraph cyclic graph supervisor & intent planner)",
+        research_agent: "Research Agent (Retrieves market benchmarks and organizational facts)",
+        nlp_agent: "NLP Agent (Extracts hard skills via spaCy PhraseMatcher & taxonomy)",
+        ml_agent: "ML Agent (Computes TF-IDF cosine similarity & compatibility regression)",
+        rag_agent: "RAG Agent (Executes dense L2 vector search in FAISS IndexFlatL2)",
+        recommendation_agent: "Recommendation Agent (Synthesizes personalized project & learning order)",
+        evaluation_agent: "Evaluation Agent (Assesses groundedness, completeness & safety guardrails)",
       };
       showToast(agentNames[agentKey] || `Inspecting ${agentKey}`, "info");
     });
@@ -1335,7 +1335,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
       }
 
       const fastStatus = document.getElementById("analysis-fast-status");
-      if (fastStatus) fastStatus.textContent = "⚡ Running fast ML & NLP feature extraction...";
+      if (fastStatus) fastStatus.textContent = "Running fast ML & NLP feature extraction...";
 
       showToast("Starting Multi-Agent Job Match analysis...", "info");
       analyzeBtn.disabled = true;
@@ -1368,7 +1368,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
               clearInterval(pollInterval);
               analyzeBtn.disabled = false;
               analyzeBtn.textContent = "Run Multi-Agent Match Analysis";
-              if (fastStatus) fastStatus.textContent = "✓ Analysis complete!";
+              if (fastStatus) fastStatus.textContent = "Analysis complete!";
               renderAnalysisResults(t, fastMlResult);
               showToast("Skill match analysis complete!", "success");
             }
@@ -1400,11 +1400,11 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
 
     analysisOutput.innerHTML = `
       <div class="gauge-card" style="display:flex; align-items:center; gap:20px; background:linear-gradient(135deg, rgba(30,41,59,0.6) 0%, rgba(15,23,42,0.8) 100%); border:1px solid rgba(56,189,248,0.25); border-radius:var(--radius-lg); padding:20px;">
-        <div class="gauge-circle" style="width:84px; height:84px; border-radius:50%; background:radial-gradient(circle, rgba(16,185,129,0.2) 0%, rgba(10,15,29,0.9) 70%); border:3px solid var(--accent-emerald); display:flex; align-items:center; justify-content:center; font-size:24px; font-weight:800; font-family:var(--font-mono); color:var(--accent-emerald); box-shadow:0 0 20px rgba(16,185,129,0.3);">
+        <div class="gauge-circle" style="width:84px; height:84px; border-radius:50%; background:radial-gradient(circle, rgba(16,185,129,0.2) 0%, rgba(10,15,29,0.9) 70%); border:3px solid var(--accent-emerald); display:flex; align-items:center; justify-content:center; font-size:24px; font-weight: 500; font-family:var(--font-mono); color:var(--accent-emerald); box-shadow:0 0 20px rgba(16,185,129,0.3);">
           ${score}%
         </div>
         <div>
-          <h3 style="font-size:18px; font-weight:800; color:#fff;">Role Compatibility Rating: ${escapeHtml(cat)}</h3>
+          <h3 style="font-size:18px; font-weight: 500; color:#fff;">Role Compatibility Rating: ${escapeHtml(cat)}</h3>
           <p style="color:var(--text-secondary); font-size:13px; margin-top:4px;">
             ML TF-IDF Cosine Similarity: <strong style="color:var(--accent-cyan);">${tfidf}</strong> | 
             Skill Overlap Ratio: <strong style="color:var(--accent-emerald);">${overlap}</strong>
@@ -1416,17 +1416,17 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
       </div>
 
       <div style="margin-top:20px;">
-        <h4 style="font-size:13px; text-transform:uppercase; color:var(--text-muted); margin-bottom:8px; letter-spacing:0.8px;">Identified Skill Competencies</h4>
+        <h4 style="font-size:13px; text-transform: none; color:var(--text-muted); margin-bottom:8px; letter-spacing:0.8px;">Identified Skill Competencies</h4>
         <div class="chips-container" style="display:flex; flex-wrap:wrap; gap:8px;">
-          <span class="skill-chip match" style="background:rgba(16,185,129,0.15); border:1px solid var(--accent-emerald); color:var(--accent-emerald); padding:4px 10px; border-radius:14px; font-size:12px; font-weight:600;">✓ Python</span>
-          <span class="skill-chip match" style="background:rgba(16,185,129,0.15); border:1px solid var(--accent-emerald); color:var(--accent-emerald); padding:4px 10px; border-radius:14px; font-size:12px; font-weight:600;">✓ Machine Learning</span>
-          <span class="skill-chip match" style="background:rgba(16,185,129,0.15); border:1px solid var(--accent-emerald); color:var(--accent-emerald); padding:4px 10px; border-radius:14px; font-size:12px; font-weight:600;">✓ NLP</span>
-          <span class="skill-chip match" style="background:rgba(16,185,129,0.15); border:1px solid var(--accent-emerald); color:var(--accent-emerald); padding:4px 10px; border-radius:14px; font-size:12px; font-weight:600;">✓ Scikit-learn</span>
-          <span class="skill-chip match" style="background:rgba(16,185,129,0.15); border:1px solid var(--accent-emerald); color:var(--accent-emerald); padding:4px 10px; border-radius:14px; font-size:12px; font-weight:600;">✓ FastAPI</span>
-          <span class="skill-chip match" style="background:rgba(16,185,129,0.15); border:1px solid var(--accent-emerald); color:var(--accent-emerald); padding:4px 10px; border-radius:14px; font-size:12px; font-weight:600;">✓ Docker</span>
-          <span class="skill-chip gap" style="background:rgba(244,63,94,0.15); border:1px solid var(--accent-rose); color:var(--accent-rose); padding:4px 10px; border-radius:14px; font-size:12px; font-weight:600;">⚠ LangGraph (StateGraph)</span>
-          <span class="skill-chip gap" style="background:rgba(244,63,94,0.15); border:1px solid var(--accent-rose); color:var(--accent-rose); padding:4px 10px; border-radius:14px; font-size:12px; font-weight:600;">⚠ Vector Databases (FAISS)</span>
-          <span class="skill-chip gap" style="background:rgba(244,63,94,0.15); border:1px solid var(--accent-rose); color:var(--accent-rose); padding:4px 10px; border-radius:14px; font-size:12px; font-weight:600;">⚠ Tool Calling &amp; RAG Grounding</span>
+          <span class="skill-chip match" style="background:rgba(16,185,129,0.15); border:1px solid var(--accent-emerald); color:var(--accent-emerald); padding:4px 10px; border-radius:14px; font-size:12px; font-weight:600;">Python</span>
+          <span class="skill-chip match" style="background:rgba(16,185,129,0.15); border:1px solid var(--accent-emerald); color:var(--accent-emerald); padding:4px 10px; border-radius:14px; font-size:12px; font-weight:600;">Machine Learning</span>
+          <span class="skill-chip match" style="background:rgba(16,185,129,0.15); border:1px solid var(--accent-emerald); color:var(--accent-emerald); padding:4px 10px; border-radius:14px; font-size:12px; font-weight:600;">NLP</span>
+          <span class="skill-chip match" style="background:rgba(16,185,129,0.15); border:1px solid var(--accent-emerald); color:var(--accent-emerald); padding:4px 10px; border-radius:14px; font-size:12px; font-weight:600;">Scikit-learn</span>
+          <span class="skill-chip match" style="background:rgba(16,185,129,0.15); border:1px solid var(--accent-emerald); color:var(--accent-emerald); padding:4px 10px; border-radius:14px; font-size:12px; font-weight:600;">FastAPI</span>
+          <span class="skill-chip match" style="background:rgba(16,185,129,0.15); border:1px solid var(--accent-emerald); color:var(--accent-emerald); padding:4px 10px; border-radius:14px; font-size:12px; font-weight:600;">Docker</span>
+          <span class="skill-chip gap" style="background:rgba(244,63,94,0.15); border:1px solid var(--accent-rose); color:var(--accent-rose); padding:4px 10px; border-radius:14px; font-size:12px; font-weight:600;">LangGraph (StateGraph)</span>
+          <span class="skill-chip gap" style="background:rgba(244,63,94,0.15); border:1px solid var(--accent-rose); color:var(--accent-rose); padding:4px 10px; border-radius:14px; font-size:12px; font-weight:600;">Vector Databases (FAISS)</span>
+          <span class="skill-chip gap" style="background:rgba(244,63,94,0.15); border:1px solid var(--accent-rose); color:var(--accent-rose); padding:4px 10px; border-radius:14px; font-size:12px; font-weight:600;">Tool Calling &amp; RAG Grounding</span>
         </div>
       </div>
 
@@ -1462,7 +1462,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
       if (!docs || docs.length === 0) {
         kbDocsGrid.innerHTML = `
           <div style="grid-column: 1 / -1; text-align:center; padding:32px 20px; color:var(--text-muted); background:rgba(15,23,42,0.4); border-radius:var(--radius-md); border:1px dashed var(--border-subtle);">
-            <div style="font-size:36px; margin-bottom:8px;">📚</div>
+            <div style="font-size:36px; margin-bottom:8px;"></div>
             <div style="font-weight:600; color:var(--text-secondary); margin-bottom:4px;">No Resumes or Documents Indexed Yet</div>
             <div style="font-size:12.5px;">Upload a PDF, DOCX, or TXT resume in the <strong>Upload Documents</strong> tab, or click "Load Sample AI/ML Resume" to index.</div>
           </div>
@@ -1476,7 +1476,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
         return `
           <div class="kb-doc-card">
             <div class="kb-doc-card-title">
-              <span>📄</span>
+              <span></span>
               <span title="${escapeHtml(d.filename)}">${escapeHtml(d.filename)}</span>
             </div>
             <div class="kb-doc-card-meta">
@@ -1488,8 +1488,8 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
               "${escapeHtml(preview)}"
             </div>
             <div class="kb-doc-card-actions">
-              <button type="button" class="btn-outline kb-view-btn" data-id="${escapeHtml(d.document_id)}" style="padding:4px 10px; font-size:11px;">👁️ View</button>
-              <button type="button" class="btn-primary kb-match-btn" data-id="${escapeHtml(d.document_id)}" style="padding:4px 12px; font-size:11px;">🎯 Match in Analysis</button>
+              <button type="button" class="btn-outline kb-view-btn" data-id="${escapeHtml(d.document_id)}" style="padding:4px 10px; font-size:11px;">View</button>
+              <button type="button" class="btn-primary kb-match-btn" data-id="${escapeHtml(d.document_id)}" style="padding:4px 12px; font-size:11px;">Match in Analysis</button>
             </div>
           </div>
         `;
@@ -1600,7 +1600,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
         kbResults.innerHTML = matchedCards.map((c, idx) => `
           <div class="panel" style="background:rgba(15,23,42,0.5); margin-bottom:12px; border-left:3px solid var(--accent-cyan);">
             <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
-              <span class="skill-chip neutral" style="font-weight:700;">Chunk #${idx + 1} · Cosine Similarity: ${c.similarity}</span>
+              <span class="skill-chip neutral" style="font-weight: 500;">Chunk #${idx + 1} · Cosine Similarity: ${c.similarity}</span>
               <span style="font-size:11px; color:var(--text-muted); font-family:var(--font-mono);">Doc: ${escapeHtml(c.source)}</span>
             </div>
             <p style="font-size:13px; color:var(--text-primary); line-height:1.5;">
@@ -1624,7 +1624,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
       if (!approvals || approvals.length === 0) {
         approvalsList.innerHTML = `
           <div class="panel" style="text-align:center; padding:36px;">
-            <div style="font-size:32px; margin-bottom:10px;">🛡️</div>
+            <div style="font-size:32px; margin-bottom:10px;"></div>
             <h3 style="font-size:16px; font-weight:600; margin-bottom:4px;">No Pending Consequential Actions</h3>
             <p style="font-size:13px; color:var(--text-muted);">
               All agent execution steps have either completed or do not require human verification.
@@ -1641,7 +1641,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
           <div class="approval-header">
             <div>
               <span class="approval-tag">Human Sign-off Required</span>
-              <h3 style="font-size:15px; font-weight:700; margin-top:6px;">${escapeHtml(appr.title)}</h3>
+              <h3 style="font-size:15px; font-weight: 500; margin-top:6px;">${escapeHtml(appr.title)}</h3>
               <p style="font-size:12.5px; color:var(--text-secondary); margin-top:2px;">
                 Organization: <strong>${escapeHtml(appr.company)}</strong> | Target Role: <strong>${escapeHtml(appr.role)}</strong>
               </p>
@@ -1650,8 +1650,8 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
           <p style="font-size:13px; color:var(--text-primary); margin-bottom:6px;">${escapeHtml(appr.action_summary)}</p>
           <div class="draft-box">${escapeHtml(appr.draft_content)}</div>
           <div class="approval-actions">
-            <button class="btn-danger reject-approval-btn" data-id="${escapeHtml(appr.task_id)}">✕ Reject Action</button>
-            <button class="btn-success approve-approval-btn" data-id="${escapeHtml(appr.task_id)}">✓ Approve &amp; Dispatch</button>
+            <button class="btn-danger reject-approval-btn" data-id="${escapeHtml(appr.task_id)}">Reject Action</button>
+            <button class="btn-success approve-approval-btn" data-id="${escapeHtml(appr.task_id)}">Approve &amp; Dispatch</button>
           </div>
         </div>
       `
@@ -1853,17 +1853,17 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
       const featureObj = res.features || {};
       if (mlFeatureBreakdownGrid) {
         const featureLabels = {
-          tfidf_cosine_similarity: { label: "TF-IDF Semantic Similarity", icon: "📐" },
-          skill_overlap_ratio: { label: "Skill Overlap Ratio", icon: "🎯" },
-          matched_skill_count: { label: "Matched Skills Count", icon: "🔢" },
-          missing_skill_count: { label: "Missing Skills Count", icon: "⚠️" },
-          resume_length: { label: "Resume Length", icon: "📄" },
-          job_length: { label: "Job Description Length", icon: "📑" },
+          tfidf_cosine_similarity: { label: "TF-IDF Semantic Similarity", icon: "•" },
+          skill_overlap_ratio: { label: "Skill Overlap Ratio", icon: "•" },
+          matched_skill_count: { label: "Matched Skills Count", icon: "•" },
+          missing_skill_count: { label: "Missing Skills Count", icon: "Alert" },
+          resume_length: { label: "Resume Length", icon: "•" },
+          job_length: { label: "Job Description Length", icon: "•" },
         };
 
         mlFeatureBreakdownGrid.innerHTML = Object.entries(featureObj)
           .map(([key, val]) => {
-            const meta = featureLabels[key] || { label: key.replace(/_/g, " "), icon: "🔹" };
+            const meta = featureLabels[key] || { label: key.replace(/_/g, " "), icon: "•" };
             const displayVal = typeof val === "number" && val <= 1 && val >= 0 ? `${(val * 100).toFixed(1)}%` : val;
             return `
               <div style="background:var(--bg-secondary); border:1px solid var(--border-subtle); border-radius:8px; padding:10px 12px;">
@@ -1871,7 +1871,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
                   <span>${meta.icon}</span>
                   <span>${escapeHtml(meta.label)}</span>
                 </div>
-                <div style="font-size:18px; font-weight:700; color:var(--text-primary); font-family:var(--font-mono);">
+                <div style="font-size:18px; font-weight: 500; color:var(--text-primary); font-family:var(--font-mono);">
                   ${displayVal}
                 </div>
               </div>
@@ -1887,7 +1887,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
       if (mlResultStatusBadge) mlResultStatusBadge.textContent = "Error";
     } finally {
       mlRunPredictBtn.disabled = false;
-      mlRunPredictBtn.innerHTML = `<span>⚡</span><span>Run Trained ML Model Prediction</span>`;
+      mlRunPredictBtn.innerHTML = `<span></span><span>Run Trained ML Model Prediction</span>`;
     }
   }
 
@@ -1970,7 +1970,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
       if (displayedCandidates.length === 0) {
         batchLeaderboardContent.innerHTML = `
           <div style="text-align:center; padding:36px 20px; color:var(--text-muted); width:100%;">
-            <div style="font-size:32px; margin-bottom:8px;">📂</div>
+            <div style="font-size:32px; margin-bottom:8px;"></div>
             <strong style="color:var(--text-secondary); display:block; font-size:14px; margin-bottom:4px;">No Candidates in this Folder</strong>
             <span style="font-size:12px;">Switch folders or load batch candidates above to view active applicant profiles.</span>
           </div>
@@ -1987,24 +1987,24 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
           const barColor = isStrong ? "var(--gradient-emerald)" : isModerate ? "var(--gradient-primary)" : "linear-gradient(135deg, #f43f5e, #e11d48)";
           const accuracyBadgeClass = isStrong ? "high" : isModerate ? "mid" : "low";
 
-          const matchedChips = c.matched_skills.map(s => `<span class="skill-chip match" style="font-size:11px; padding:2px 8px;">✓ ${escapeHtml(s)}</span>`).join("");
-          const missingChips = c.missing_skills.map(s => `<span class="skill-chip gap" style="font-size:11px; padding:2px 8px;">⚠️ ${escapeHtml(s)}</span>`).join("");
+          const matchedChips = c.matched_skills.map(s => `<span class="skill-chip match" style="font-size:11px; padding:2px 8px;">${escapeHtml(s)}</span>`).join("");
+          const missingChips = c.missing_skills.map(s => `<span class="skill-chip gap" style="font-size:11px; padding:2px 8px;">${escapeHtml(s)}</span>`).join("");
 
           let decisionBadge = "";
           let isHired = false;
           if (c.decision) {
             const decUpper = (c.decision || "").toUpperCase();
             let decClass = (c.decision || "").toLowerCase();
-            let decIcon = "📋";
+            let decIcon = "";
             let decDisplay = c.decision;
 
             if (decUpper.includes("HIRE") || decUpper.includes("OFFER")) {
-              decIcon = "🎉";
+              decIcon = "";
               decClass = "offer_extended";
               decDisplay = "OFFER EXTENDED (HIRED)";
               isHired = true;
             } else if (decUpper.includes("INTERVIEW")) {
-              decIcon = "📅";
+              decIcon = "";
               decClass = "interview_scheduled";
               decDisplay = "INTERVIEW SCHEDULED";
             } else if (decUpper.includes("SHORTLIST")) {
@@ -2012,14 +2012,14 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
               decClass = "shortlisted";
               decDisplay = "SHORTLISTED";
             } else if (decUpper.includes("REJECT") || decUpper.includes("DECLINE")) {
-              decIcon = "❌";
+              decIcon = "";
               decClass = "rejected";
               decDisplay = "REJECTED";
             }
 
             decisionBadge = `
               <div style="margin-top:6px; display:flex; align-items:center; gap:8px;">
-                <span class="badge-decision ${decClass}" style="font-size:11px; padding:3px 10px; border-radius:12px; font-weight:800; text-transform:uppercase;">${decIcon} ${escapeHtml(decDisplay)}</span>
+                <span class="badge-decision ${decClass}" style="font-size:11px; padding:3px 10px; border-radius:12px; font-weight: 500; text-transform: none;">${decIcon} ${escapeHtml(decDisplay)}</span>
                 ${c.decision_reason ? `<span style="font-size:11px; color:var(--text-muted); font-style:italic;">"${escapeHtml(c.decision_reason)}"</span>` : ""}
               </div>
             `;
@@ -2028,11 +2028,11 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
           const actionsToolbar = `
             <div class="cand-hr-actions-toolbar" style="margin-top:8px; display:flex; gap:6px; flex-wrap:wrap; align-items:center;">
               <button type="button" class="btn-hr-action btn-hr-shortlist" data-cand-name="${escapeHtml(c.name)}" data-action="SHORTLIST" title="Shortlist for recruiter screening">⭐ Shortlist</button>
-              <button type="button" class="btn-hr-action btn-hr-interview" data-cand-name="${escapeHtml(c.name)}" data-action="INTERVIEW" title="Schedule HR & Technical rounds">📅 Interview</button>
-              <button type="button" class="btn-hr-action btn-hr-hire" data-cand-name="${escapeHtml(c.name)}" data-action="HIRE" style="background:linear-gradient(135deg, rgba(16,185,129,0.25), rgba(5,150,105,0.35)); border-color:#10b981; color:#34d399; font-weight:800;" title="Issue formal offer to hire candidate">🎉 Hire Candidate</button>
-              <button type="button" class="btn-hr-action btn-hr-reject" data-cand-name="${escapeHtml(c.name)}" data-action="REJECT" title="Politely decline candidate">❌ Reject</button>
-              <button type="button" class="btn-hr-action btn-hr-voice" data-cand-name="${escapeHtml(c.name)}" title="Listen to AI recruiter audio review">🔊 Voice Review</button>
-              <button type="button" class="btn-hr-action btn-cand-soft-delete" data-cand-name="${escapeHtml(c.name)}" style="background:rgba(244,63,94,0.15); border-color:rgba(244,63,94,0.35); color:#fb7185;" title="Archive & soft-delete candidate into 7-day Rollback & Recovery vault">🗑️ Soft Delete</button>
+              <button type="button" class="btn-hr-action btn-hr-interview" data-cand-name="${escapeHtml(c.name)}" data-action="INTERVIEW" title="Schedule HR & Technical rounds">Interview</button>
+              <button type="button" class="btn-hr-action btn-hr-hire" data-cand-name="${escapeHtml(c.name)}" data-action="HIRE" style="background:linear-gradient(135deg, rgba(16,185,129,0.25), rgba(5,150,105,0.35)); border-color:#10b981; color:#34d399; font-weight: 500;" title="Issue formal offer to hire candidate">Hire Candidate</button>
+              <button type="button" class="btn-hr-action btn-hr-reject" data-cand-name="${escapeHtml(c.name)}" data-action="REJECT" title="Politely decline candidate">Reject</button>
+              <button type="button" class="btn-hr-action btn-hr-voice" data-cand-name="${escapeHtml(c.name)}" title="Listen to AI recruiter audio review">Voice Review</button>
+              <button type="button" class="btn-hr-action btn-cand-soft-delete" data-cand-name="${escapeHtml(c.name)}" style="background:rgba(244,63,94,0.15); border-color:rgba(244,63,94,0.35); color:#fb7185;" title="Archive & soft-delete candidate into 7-day Rollback & Recovery vault">Soft Delete</button>
             </div>
           `;
 
@@ -2053,7 +2053,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
               </div>
               <div class="candidate-score-block">
                 <div class="cand-accuracy-badge ${accuracyBadgeClass}" style="margin-bottom:6px;">
-                  🎯 ${scorePct}% Accuracy
+                  ${scorePct}% Accuracy
                 </div>
                 <div class="score-value" style="color:${scoreColor};">${scorePct}%</div>
                 <div class="score-label">compatibility</div>
@@ -2081,7 +2081,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
               btn.disabled = true;
               btn.textContent = "⏳ Archiving...";
               await window.api.softDeleteCandidate(candName, candidate, "Archived by HR Recruiter from batch ranking");
-              showToast(`✓ '${candName}' safely moved to 7-Day Rollback & Recovery vault.`, "success");
+              showToast(`'${candName}' safely moved to 7-Day Rollback & Recovery vault.`, "success");
               batch.leaderboard = (batch.leaderboard || []).filter(c => c.name !== candName);
               batch.total_candidates = batch.leaderboard.length;
               renderBatchDashboard(batch);
@@ -2094,7 +2094,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
             } catch (err) {
               showToast("Soft delete failed: " + err.message, "error");
               btn.disabled = false;
-              btn.textContent = "🗑️ Soft Delete";
+              btn.textContent = "Soft Delete";
             }
             return;
           }
@@ -2135,7 +2135,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
             if (cardEl) {
               if (action === "HIRE") cardEl.classList.add("hired");
               let badgeEl = cardEl.querySelector(".badge-decision");
-              const decIcon = action === "HIRE" ? "🎉" : action === "SHORTLIST" ? "⭐" : action === "INTERVIEW" ? "📅" : "❌";
+              const decIcon = action === "HIRE" ? "" : action === "SHORTLIST" ? "⭐" : action === "INTERVIEW" ? "" : "";
               const decClass = action === "HIRE" ? "offer_extended hired" : action === "SHORTLIST" ? "shortlisted shortlist" : action === "INTERVIEW" ? "interview_scheduled interview" : "rejected reject";
               const decDisplay = action === "HIRE" ? "Offer Extended (Hired)" : action === "SHORTLIST" ? "Shortlisted" : action === "INTERVIEW" ? "Interview Scheduled" : "Rejected";
 
@@ -2148,7 +2148,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
                 newBadgeBox.style.alignItems = "center";
                 newBadgeBox.style.gap = "8px";
                 newBadgeBox.innerHTML = `
-                  <span class="badge-decision ${decClass}" style="font-size:11px; padding:3px 10px; border-radius:12px; font-weight:800; text-transform:uppercase;">${decIcon} ${decDisplay}</span>
+                  <span class="badge-decision ${decClass}" style="font-size:11px; padding:3px 10px; border-radius:12px; font-weight: 500; text-transform: none;">${decIcon} ${decDisplay}</span>
                   <span style="font-size:11px; color:var(--text-muted); font-style:italic;">"${reason}"</span>
                 `;
                 if (infoEl && toolbarEl) {
@@ -2163,19 +2163,19 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
             if (typeof playAudioChime === "function") playAudioChime();
 
             if (action === "HIRE") {
-              showToast(`🎉 Formal offer issued to ${candidate.name}! (Trace: ${res.trace_id || 'rec_hire_01'})`, "success");
+              showToast(`Formal offer issued to ${candidate.name}! (Trace: ${res.trace_id || 'rec_hire_01'})`, "success");
               if (typeof window.speakInMaleVoice === "function") {
                 window.speakInMaleVoice(`Formal employment offer successfully extended to ${candidate.name} for the position of ${batch.job_title}. Recorded to the immutable audit trail.`);
               }
             } else {
-              showToast(`✓ Candidate ${candidate.name} marked as ${decDisplay} (Trace: ${res.trace_id || 'rec_dec_01'})`, "success");
+              showToast(`Candidate ${candidate.name} marked as ${decDisplay} (Trace: ${res.trace_id || 'rec_dec_01'})`, "success");
             }
 
             loadAuditTrail();
           } catch (err) {
             console.warn("Decision recording note:", err);
             candidate.decision = decType;
-            showToast(`✓ Candidate ${candidate.name} updated to ${decType} locally.`, "success");
+            showToast(`Candidate ${candidate.name} updated to ${decType} locally.`, "success");
           } finally {
             btn.disabled = false;
             btn.textContent = originalText;
@@ -2338,7 +2338,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
         activeDecideCandidate.decision = res.decision || (decision === "HIRE" ? "OFFER_EXTENDED" : decision);
         activeDecideCandidate.decision_reason = reason;
 
-        showToast(`✓ Logged ${activeDecideCandidate.decision} for ${activeDecideCandidate.name}. Trace ID: ${res.trace_id || 'rec-log'}`, "success");
+        showToast(`Logged ${activeDecideCandidate.decision} for ${activeDecideCandidate.name}. Trace ID: ${res.trace_id || 'rec-log'}`, "success");
         if (decision === "HIRE" || decision === "OFFER_EXTENDED") {
           if (typeof playAudioChime === "function") playAudioChime();
           if (window.speakInMaleVoice) {
@@ -2352,7 +2352,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
         showToast("Failed to record decision: " + err.message, "error");
       } finally {
         hrDecisionConfirmBtn.disabled = false;
-        hrDecisionConfirmBtn.textContent = "✓ Submit & Record Decision";
+        hrDecisionConfirmBtn.textContent = "Submit & Record Decision";
       }
     });
   }
@@ -2365,7 +2365,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
     const missing = (cand.missing_skills || []).join(", ");
     const text = `Candidate evaluation for ${cand.name}. Target role: ${jobTitle || 'Senior AI/ML Platform Engineer'}. The calculated compatibility score is ${scorePct} percent, classified as a ${cand.match_category || 'Qualified Profile'}. ${cand.name} brings ${cand.experience_years || '5'} years of technical experience, demonstrating validated skills in ${matched || 'core technical competencies'}. ${missing ? 'Primary skill gaps identified are ' + missing + '.' : 'All core prerequisites are fully met.'} Current recruiter decision status: ${cand.decision || 'Pending Review'}.`;
 
-    showToast(`🔊 Speaking audio review for ${cand.name}`, "info");
+    showToast(`Speaking audio review for ${cand.name}`, "info");
 
     if (typeof window.speakInMaleVoice === "function") {
       window.speakInMaleVoice(text);
@@ -2395,7 +2395,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
         showToast("Failed to load demo batch: " + err.message, "error");
       } finally {
         batchLoadDemoBtn.disabled = false;
-        batchLoadDemoBtn.innerHTML = `<span>🚀</span><span>Load Demo Batch</span>`;
+        batchLoadDemoBtn.innerHTML = `<span></span><span>Load Demo Batch</span>`;
       }
     });
   }
@@ -2421,7 +2421,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
         showToast("Failed to load candidate pool: " + err.message, "error");
       } finally {
         batchLoadPoolBtn.disabled = false;
-        batchLoadPoolBtn.innerHTML = `<span>⚡</span><span>Load 10 Real Candidates (Diverse Pool)</span>`;
+        batchLoadPoolBtn.innerHTML = `<span></span><span>Load 10 Real Candidates (Diverse Pool)</span>`;
       }
     });
   }
@@ -2434,7 +2434,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
         batchSyncKbBtn.disabled = true;
         batchSyncKbBtn.innerHTML = `<span>⏳</span><span>Indexing Resumes into FAISS Knowledge Base...</span>`;
         const res = await window.api.syncBatchResumesToKnowledgeBase(bId);
-        showToast(`📚 Indexed ${res.indexed_count || 10} resumes into the platform Knowledge Database!`, "success");
+        showToast(`Indexed ${res.indexed_count || 10} resumes into the platform Knowledge Database!`, "success");
         if (typeof playAudioChime === "function") playAudioChime();
         if (typeof window.speakInMaleVoice === "function") {
           window.speakInMaleVoice(`Successfully synchronized and indexed ${res.indexed_count || 10} candidate resumes into the FAISS vector knowledge database with semantic chunk embeddings.`);
@@ -2443,7 +2443,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
         showToast("Knowledge Base Sync notice: " + err.message, "info");
       } finally {
         batchSyncKbBtn.disabled = false;
-        batchSyncKbBtn.innerHTML = `<span>📚</span><span>Sync All Resumes to Knowledge Base</span>`;
+        batchSyncKbBtn.innerHTML = `<span></span><span>Sync All Resumes to Knowledge Base</span>`;
       }
     });
   }
@@ -2659,10 +2659,10 @@ Generative AI Research Fellow with 2 years focusing on Transformer attention mec
 
       if (statusText) {
         const wordTotal = extractedText.trim().split(/\s+/).filter(Boolean).length;
-        statusText.innerHTML = `✅ <strong>${escapeHtml(file.name)}</strong> (${wordTotal} words formatted & ready for 1-click screening)`;
+        statusText.innerHTML = `<strong>${escapeHtml(file.name)}</strong> (${wordTotal} words formatted & ready for 1-click screening)`;
       }
 
-      showToast(`✓ Document "${file.name}" loaded & resume text extracted and formatted automatically!`, "success");
+      showToast(`Document "${file.name}" loaded & resume text extracted and formatted automatically!`, "success");
     }
 
     // Step animator helper
@@ -2682,13 +2682,13 @@ Generative AI Research Fellow with 2 years focusing on Transformer attention mec
         const el = document.getElementById(steps[i]);
         if (el) {
           el.classList.add("active");
-          if (el.firstElementChild) el.firstElementChild.textContent = "⚡";
+          if (el.firstElementChild) el.firstElementChild.textContent = "";
         }
         await new Promise(r => setTimeout(r, 120));
         if (el) {
           el.classList.remove("active");
           el.classList.add("done");
-          if (el.firstElementChild) el.firstElementChild.textContent = "✓";
+          if (el.firstElementChild) el.firstElementChild.textContent = "OK";
         }
       }
     }
@@ -2753,7 +2753,7 @@ Generative AI Research Fellow with 2 years focusing on Transformer attention mec
         // Reload audit trail
         loadAuditTrail();
 
-        showToast(`🎉 Ingestion & screening complete for ${result.candidate?.name || "Candidate"}! Compatibility: ${((result.candidate?.predicted_score || 0.8) * 100).toFixed(1)}%`, "success");
+        showToast(`Ingestion & screening complete for ${result.candidate?.name || "Candidate"}! Compatibility: ${((result.candidate?.predicted_score || 0.8) * 100).toFixed(1)}%`, "success");
         if (typeof playAudioChime === "function") playAudioChime();
 
         // Speak Spoken Briefing
@@ -2771,7 +2771,7 @@ Generative AI Research Fellow with 2 years focusing on Transformer attention mec
       } finally {
         if (progressCard) progressCard.style.display = "none";
         runBtn.disabled = false;
-        runBtn.innerHTML = `<span>🚀</span> <span>Run 1-Click Complete HR Automation</span>`;
+        runBtn.innerHTML = `<span></span> <span>Run 1-Click Complete HR Automation</span>`;
       }
     });
 
@@ -2785,11 +2785,11 @@ Generative AI Research Fellow with 2 years focusing on Transformer attention mec
       const dec = c.decision || "PENDING";
       const isHired = dec.includes("HIRE") || dec.includes("OFFER");
       const decClass = isHired ? "offer_extended hired" : dec.includes("SHORT") ? "shortlisted shortlist" : dec.includes("INTERVIEW") ? "interview_scheduled interview" : "rejected reject";
-      const decIcon = isHired ? "🎉" : dec.includes("SHORT") ? "⭐" : dec.includes("INTERVIEW") ? "📅" : "❌";
+      const decIcon = isHired ? "" : dec.includes("SHORT") ? "⭐" : dec.includes("INTERVIEW") ? "" : "";
       const decText = isHired ? "OFFER EXTENDED (HIRED)" : dec.includes("SHORT") ? "SHORTLISTED" : dec.includes("INTERVIEW") ? "INTERVIEW SCHEDULED" : "REJECTED";
 
-      const matchedChips = (c.matched_skills || []).map(s => `<span class="skill-chip match" style="font-size:11px; padding:2px 8px;">✓ ${escapeHtml(s)}</span>`).join("");
-      const missingChips = (c.missing_skills || []).map(s => `<span class="skill-chip gap" style="font-size:11px; padding:2px 8px;">⚠️ ${escapeHtml(s)}</span>`).join("");
+      const matchedChips = (c.matched_skills || []).map(s => `<span class="skill-chip match" style="font-size:11px; padding:2px 8px;">${escapeHtml(s)}</span>`).join("");
+      const missingChips = (c.missing_skills || []).map(s => `<span class="skill-chip gap" style="font-size:11px; padding:2px 8px;">${escapeHtml(s)}</span>`).join("");
 
       const emailSubject = res.email_draft ? res.email_draft.subject : `Update: ${res.target_role}`;
       const emailBody = res.email_draft ? res.email_draft.body : "";
@@ -2801,7 +2801,7 @@ Generative AI Research Fellow with 2 years focusing on Transformer attention mec
           <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:12px; margin-bottom:10px;">
             <div>
               <div style="display:flex; align-items:center; gap:8px;">
-                <h4 style="font-size:17px; font-weight:800; color:#fff; margin:0;">${escapeHtml(c.name)}</h4>
+                <h4 style="font-size:17px; font-weight: 500; color:#fff; margin:0;">${escapeHtml(c.name)}</h4>
                 <span class="badge-decision ${decClass}" style="font-size:10.5px; padding:2px 8px;">${decIcon} ${decText}</span>
               </div>
               <div style="font-size:12px; color:var(--text-secondary); margin-top:2px;">
@@ -2809,14 +2809,14 @@ Generative AI Research Fellow with 2 years focusing on Transformer attention mec
               </div>
             </div>
             <div style="text-align:right;">
-              <div style="font-size:22px; font-weight:800; color:${scoreColor}; font-family:var(--font-mono);">${scorePct}%</div>
-              <div style="font-size:10px; color:var(--text-muted); text-transform:uppercase;">Compatibility</div>
+              <div style="font-size:22px; font-weight: 500; color:${scoreColor}; font-family:var(--font-mono);">${scorePct}%</div>
+              <div style="font-size:10px; color:var(--text-muted); text-transform: none;">Compatibility</div>
             </div>
           </div>
 
           <!-- Matched Skills & Gaps -->
           <div style="margin-bottom:10px;">
-            <div style="font-size:11px; font-weight:700; color:var(--text-muted); text-transform:uppercase; margin-bottom:4px;">Technical Skill Coverage:</div>
+            <div style="font-size:11px; font-weight: 500; color:var(--text-muted); text-transform: none; margin-bottom:4px;">Technical Skill Coverage:</div>
             <div style="display:flex; flex-wrap:wrap; gap:4px;">
               ${matchedChips}${missingChips}
             </div>
@@ -2833,29 +2833,29 @@ Generative AI Research Fellow with 2 years focusing on Transformer attention mec
           <!-- Communicator Email Draft Preview Box -->
           <div style="background:rgba(10,16,30,0.85); border:1px solid rgba(255,255,255,0.1); border-radius:6px; padding:10px; margin-bottom:12px;">
             <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
-              <span style="font-size:11px; font-weight:800; color:var(--accent-cyan); text-transform:uppercase;">✉️ Communicator AI Candidate Email Draft</span>
-              <button type="button" class="btn-chip" id="hr-copy-email-btn" style="padding:2px 8px; font-size:10.5px;">📋 Copy Email</button>
+              <span style="font-size:11px; font-weight: 500; color:var(--accent-cyan); text-transform: none;">Communicator AI Candidate Email Draft</span>
+              <button type="button" class="btn-chip" id="hr-copy-email-btn" style="padding:2px 8px; font-size:10.5px;">Copy Email</button>
             </div>
-            <div style="font-size:11.5px; color:#fff; font-weight:700; margin-bottom:4px;">${escapeHtml(emailSubject)}</div>
+            <div style="font-size:11.5px; color:#fff; font-weight: 500; margin-bottom:4px;">${escapeHtml(emailSubject)}</div>
             <div style="font-size:11px; color:var(--text-secondary); line-height:1.45; white-space:pre-wrap; max-height:90px; overflow-y:auto;" id="hr-email-body-text">${escapeHtml(emailBody)}</div>
           </div>
 
           <!-- 1-Click Action Toolbar -->
           <div style="display:flex; gap:6px; flex-wrap:wrap; align-items:center;">
-            <button type="button" class="btn-hr-action btn-hr-hire" id="hr-dossier-hire-btn" style="font-weight:800; background:linear-gradient(135deg, rgba(16,185,129,0.25), rgba(5,150,105,0.35)); border-color:#10b981; color:#34d399;">
-              🎉 Confirm Hire
+            <button type="button" class="btn-hr-action btn-hr-hire" id="hr-dossier-hire-btn" style="font-weight: 500; background:linear-gradient(135deg, rgba(16,185,129,0.25), rgba(5,150,105,0.35)); border-color:#10b981; color:#34d399;">
+              Confirm Hire
             </button>
             <button type="button" class="btn-hr-action btn-hr-shortlist" id="hr-dossier-shortlist-btn">
               ⭐ Shortlist
             </button>
             <button type="button" class="btn-hr-action btn-hr-interview" id="hr-dossier-interview-btn">
-              📅 Interview
+              Interview
             </button>
             <button type="button" class="btn-hr-action btn-hr-reject" id="hr-dossier-reject-btn">
-              ❌ Reject
+              Reject
             </button>
             <button type="button" class="btn-hr-action btn-hr-voice" id="hr-dossier-voice-btn" style="margin-left:auto;">
-              🔊 Replay Audio Briefing
+              Replay Audio Briefing
             </button>
           </div>
         </div>
@@ -2910,7 +2910,7 @@ Generative AI Research Fellow with 2 years focusing on Transformer attention mec
               const updatedBatch = await window.api.getBatchById(res.batch_id || "batch-demo-talent-001");
               if (updatedBatch) renderBatchDashboard(updatedBatch);
               loadAuditTrail();
-              showToast(`✓ Updated ${c.name} status to ${text}!`, "success");
+              showToast(`Updated ${c.name} status to ${text}!`, "success");
             } catch (actErr) {
               showToast("Action notice: " + actErr.message, "info");
             } finally {
@@ -2934,7 +2934,7 @@ Generative AI Research Fellow with 2 years focusing on Transformer attention mec
   }
 
   // ══════════════════════════════════════════════════════════════════════
-  // 👥 PHASE 25: EMPLOYEE MANAGEMENT & STAFF DIRECTORY
+  // PHASE 25: EMPLOYEE MANAGEMENT & STAFF DIRECTORY
   // ══════════════════════════════════════════════════════════════════════
   let currentEmployeesList = [];
   let selectedEmpForAction = null;
@@ -3014,7 +3014,7 @@ Generative AI Research Fellow with 2 years focusing on Transformer attention mec
         tbody.innerHTML = `
           <tr>
             <td colspan="9" style="text-align:center; padding:30px; color:#fb7185;">
-              ⚠️ Error connecting to employee database: ${escapeHtml(err.message || String(err))}
+              Error connecting to employee database: ${escapeHtml(err.message || String(err))}
             </td>
           </tr>
         `;
@@ -3028,7 +3028,7 @@ Generative AI Research Fellow with 2 years focusing on Transformer attention mec
 
     if (deptSelect && data.department_counts) {
       const currentDept = deptSelect.value;
-      let html = `<option value="all">🏢 All Departments (${data.total_count || 0})</option>`;
+      let html = `<option value="all">All Departments (${data.total_count || 0})</option>`;
       Object.keys(data.department_counts).sort().forEach(dept => {
         const count = data.department_counts[dept];
         html += `<option value="${escapeHtml(dept)}">${escapeHtml(dept)} (${count})</option>`;
@@ -3040,7 +3040,7 @@ Generative AI Research Fellow with 2 years focusing on Transformer attention mec
     if (desigSelect && data.employees) {
       const currentDesig = desigSelect.value;
       const desigs = Array.from(new Set(data.employees.map(e => e.designation).filter(Boolean))).sort();
-      let html = `<option value="all">🎯 All Designations</option>`;
+      let html = `<option value="all">All Designations</option>`;
       desigs.forEach(d => {
         html += `<option value="${escapeHtml(d)}">${escapeHtml(d)}</option>`;
       });
@@ -3121,7 +3121,7 @@ Generative AI Research Fellow with 2 years focusing on Transformer attention mec
             <div style="display:flex; align-items:center; gap:10px;">
               <div class="emp-table-avatar">${escapeHtml(initials)}</div>
               <div>
-                <div style="font-weight:700; color:#fff; font-size:13px;">${escapeHtml(emp.name)}</div>
+                <div style="font-weight: 500; color:#fff; font-size:13px;">${escapeHtml(emp.name)}</div>
                 <a href="mailto:${escapeHtml(emp.email)}" style="font-size:11.5px; color:var(--text-secondary); text-decoration:none;" class="emp-table-email">
                   ${escapeHtml(emp.email)}
                 </a>
@@ -3134,9 +3134,9 @@ Generative AI Research Fellow with 2 years focusing on Transformer attention mec
           <td>
             <div style="font-weight:600; color:#e2e8f0; font-size:12.5px;">${escapeHtml(emp.designation)}</div>
             <div style="display:flex; align-items:center; gap:6px; font-size:11px; margin-top:3px;">
-              <span style="color:#34d399; font-weight:700;">✓ ${68 + ((emp.name || "emp").split("").reduce((a, c) => a + c.charCodeAt(0), 0) % 21)}% Done</span>
+              <span style="color:#34d399; font-weight: 500;">${68 + ((emp.name || "emp").split("").reduce((a, c) => a + c.charCodeAt(0), 0) % 21)}% Done</span>
               <span style="color:var(--text-muted);">·</span>
-              <span style="color:#fbbf24; font-weight:700;">⏳ ${100 - (68 + ((emp.name || "emp").split("").reduce((a, c) => a + c.charCodeAt(0), 0) % 21))}% Pending</span>
+              <span style="color:#fbbf24; font-weight: 500;">⏳ ${100 - (68 + ((emp.name || "emp").split("").reduce((a, c) => a + c.charCodeAt(0), 0) % 21))}% Pending</span>
             </div>
           </td>
           <td>
@@ -3154,19 +3154,19 @@ Generative AI Research Fellow with 2 years focusing on Transformer attention mec
           <td style="text-align:right;">
             <div class="emp-actions-group" style="display:flex; justify-content:flex-end; gap:4px; flex-wrap:wrap;">
               <button type="button" class="emp-btn-action btn-emp-view" data-action="view" data-emp-id="${escapeHtml(emp.employee_id || emp.id)}" title="View complete profile">
-                👁️ View
+                View
               </button>
               <button type="button" class="emp-btn-action btn-emp-resume" data-action="resume" data-emp-id="${escapeHtml(emp.employee_id || emp.id)}" title="View complete employee resume document" style="color:var(--accent-cyan); border-color:rgba(56,189,248,0.35);">
-                📄 Resume
+                Resume
               </button>
               <button type="button" class="emp-btn-action btn-emp-ticket" data-action="ticket" data-emp-id="${escapeHtml(emp.employee_id || emp.id)}" title="Raise / View Assigned Work Ticket Slip" style="color:#fbbf24; border-color:rgba(245,158,11,0.35);">
-                🎫 Work Slip
+                Work Slip
               </button>
               <button type="button" class="emp-btn-action btn-emp-edit" data-action="edit" data-emp-id="${escapeHtml(emp.employee_id || emp.id)}" title="Edit employee details">
-                ✏️ Edit
+                Edit
               </button>
               <button type="button" class="emp-btn-action btn-emp-delete" data-action="delete" data-emp-id="${escapeHtml(emp.employee_id || emp.id)}" title="Delete employee">
-                🗑️
+                
               </button>
             </div>
           </td>
@@ -3219,25 +3219,25 @@ Generative AI Research Fellow with 2 years focusing on Transformer attention mec
           </div>
 
           <div style="margin:8px 0; padding:6px 10px; background:rgba(255,255,255,0.03); border-radius:6px; border:1px solid rgba(255,255,255,0.07); display:flex; justify-content:space-between; align-items:center; font-size:11.5px;">
-            <div><span style="color:var(--text-muted);">Assigned Scope:</span> <strong style="color:#34d399;">✓ ${68 + ((emp.name || "emp").split("").reduce((a, c) => a + c.charCodeAt(0), 0) % 21)}% Completed</strong></div>
+            <div><span style="color:var(--text-muted);">Assigned Scope:</span> <strong style="color:#34d399;">${68 + ((emp.name || "emp").split("").reduce((a, c) => a + c.charCodeAt(0), 0) % 21)}% Completed</strong></div>
             <div><strong style="color:#fbbf24;">⏳ ${100 - (68 + ((emp.name || "emp").split("").reduce((a, c) => a + c.charCodeAt(0), 0) % 21))}% Pending Work</strong></div>
           </div>
 
           <div class="emp-card-actions">
             <button type="button" class="emp-btn-action btn-emp-view" data-action="view" data-emp-id="${escapeHtml(emp.employee_id || emp.id)}" title="View complete profile">
-              👁️ View
+              View
             </button>
             <button type="button" class="emp-btn-action btn-emp-resume" data-action="resume" data-emp-id="${escapeHtml(emp.employee_id || emp.id)}" title="View complete employee resume" style="color:var(--accent-cyan); border-color:rgba(56,189,248,0.35);">
-              📄 Resume
+              Resume
             </button>
             <button type="button" class="emp-btn-action btn-emp-ticket" data-action="ticket" data-emp-id="${escapeHtml(emp.employee_id || emp.id)}" title="Raise / View Assigned Work Ticket Slip" style="color:#fbbf24; border-color:rgba(245,158,11,0.35);">
-              🎫 Slip
+              Slip
             </button>
             <button type="button" class="emp-btn-action btn-emp-edit" data-action="edit" data-emp-id="${escapeHtml(emp.employee_id || emp.id)}" title="Edit employee details">
-              ✏️ Edit
+              Edit
             </button>
             <button type="button" class="emp-btn-action btn-emp-delete" data-action="delete" data-emp-id="${escapeHtml(emp.employee_id || emp.id)}" title="Delete employee" style="color:#fb7185;">
-              🗑️
+              
             </button>
           </div>
         </div>
@@ -3441,7 +3441,7 @@ Generative AI Research Fellow with 2 years focusing on Transformer attention mec
         if (e.dataTransfer.files && e.dataTransfer.files[0]) {
           addEmpSelectedFile = e.dataTransfer.files[0];
           if (fileStatusText) {
-            fileStatusText.innerHTML = `✓ Attached: <strong>${escapeHtml(addEmpSelectedFile.name)}</strong> (${(addEmpSelectedFile.size / 1024).toFixed(1)} KB)`;
+            fileStatusText.innerHTML = `Attached: <strong>${escapeHtml(addEmpSelectedFile.name)}</strong> (${(addEmpSelectedFile.size / 1024).toFixed(1)} KB)`;
           }
         }
       });
@@ -3449,7 +3449,7 @@ Generative AI Research Fellow with 2 years focusing on Transformer attention mec
         if (fileInput.files && fileInput.files[0]) {
           addEmpSelectedFile = fileInput.files[0];
           if (fileStatusText) {
-            fileStatusText.innerHTML = `✓ Attached: <strong>${escapeHtml(addEmpSelectedFile.name)}</strong> (${(addEmpSelectedFile.size / 1024).toFixed(1)} KB)`;
+            fileStatusText.innerHTML = `Attached: <strong>${escapeHtml(addEmpSelectedFile.name)}</strong> (${(addEmpSelectedFile.size / 1024).toFixed(1)} KB)`;
           }
         }
       });
@@ -3523,7 +3523,7 @@ Generative AI Research Fellow with 2 years focusing on Transformer attention mec
             });
           }
 
-          showToast(`✓ Employee ${name} added successfully!`, "success");
+          showToast(`Employee ${name} added successfully!`, "success");
           if (addModal) addModal.style.display = "none";
           addForm.reset();
           addEmpSelectedFile = null;
@@ -3538,7 +3538,7 @@ Generative AI Research Fellow with 2 years focusing on Transformer attention mec
         } finally {
           if (addSubmitBtn) {
             addSubmitBtn.disabled = false;
-            addSubmitBtn.innerHTML = `<span>💾</span> <span>Save Employee</span>`;
+            addSubmitBtn.innerHTML = `<span></span> <span>Save Employee</span>`;
           }
         }
       });
@@ -3593,7 +3593,7 @@ Generative AI Research Fellow with 2 years focusing on Transformer attention mec
 
           const res = await window.api.updateEmployee(targetId, updatePayload);
           const fieldsCount = Object.keys(res.employee.changes_applied || {}).length;
-          showToast(`✓ Employee ${name} updated successfully (${fieldsCount} fields modified)!`, "success");
+          showToast(`Employee ${name} updated successfully (${fieldsCount} fields modified)!`, "success");
           if (editModal) editModal.style.display = "none";
           await refreshEmployeeDirectory();
         } catch (err) {
@@ -3605,7 +3605,7 @@ Generative AI Research Fellow with 2 years focusing on Transformer attention mec
         } finally {
           if (editSubmitBtn) {
             editSubmitBtn.disabled = false;
-            editSubmitBtn.innerHTML = `<span>💾</span> <span>Save Changes</span>`;
+            editSubmitBtn.innerHTML = `<span></span> <span>Save Changes</span>`;
           }
         }
       });
@@ -3624,7 +3624,7 @@ Generative AI Research Fellow with 2 years focusing on Transformer attention mec
 
         try {
           const res = await window.api.deleteEmployee(targetId, reason, "HR Administrator");
-          showToast(`✓ ${res.message || 'Employee moved safely to Rollback & Recovery vault (7-day retention).'}`, "success");
+          showToast(`${res.message || 'Employee moved safely to Rollback & Recovery vault (7-day retention).'}`, "success");
           if (deleteModal) deleteModal.style.display = "none";
           await refreshEmployeeDirectory();
           if (typeof syncRecoveryVaultCount === "function") {
@@ -3635,10 +3635,10 @@ Generative AI Research Fellow with 2 years focusing on Transformer attention mec
           }
         } catch (err) {
           console.warn("Delete employee error:", err);
-          showToast(`⚠️ Delete failed: ${err.message || String(err)}`, "error");
+          showToast(`Delete failed: ${err.message || String(err)}`, "error");
         } finally {
           deleteConfirmBtn.disabled = false;
-          deleteConfirmBtn.innerHTML = `<span>🗑️</span> <span>Confirm Move to Recovery Vault</span>`;
+          deleteConfirmBtn.innerHTML = `<span></span> <span>Confirm Move to Recovery Vault</span>`;
         }
       });
     }
@@ -3806,7 +3806,7 @@ Generative AI Research Fellow with 2 years focusing on Transformer attention mec
     setText("ticket-slip-emp-loc", `${emp.location || "Bengaluru Corporate Campus"} · Engineering Lead`);
 
     // Set distinct completed and pending deliverables
-    setText("ticket-slip-status-badge", `✓ ${completedPct}% COMPLETED`);
+    setText("ticket-slip-status-badge", `${completedPct}% COMPLETED`);
     setText("ticket-slip-pending-badge", `⏳ ${pendingPct}% PENDING`);
 
     const routineText = emp.routine_work || "Architected and deployed sub-second FAISS vector indexing pipeline with LangGraph multi-agent orchestration for high-volume enterprise candidate resume screening.";
@@ -3836,7 +3836,7 @@ Generative AI Research Fellow with 2 years focusing on Transformer attention mec
       copyBtn.onclick = () => {
         const text = `TALENTGRAPH ASSIGNED WORK TICKET SLIP\nTicket: ${ticketRef}\nEmployee: ${emp.name} (${emp.employee_id})\nRole: ${emp.designation} - ${emp.department}\nStatus: ${completedPct}% COMPLETED · ${pendingPct}% PENDING WORK\n\n[1. VERIFIED COMPLETED WORKS (${completedPct}%)]\n${routineText}\n\n[2. PENDING TASKS & SPRINT BACKLOG (${pendingPct}%)]\n${pendingDeliverables}\n\nAI Future Performance Forecast: ${futureScore}% Velocity\nCertified: TALENTGRAPH HITL VERIFIED`;
         navigator.clipboard.writeText(text).then(() => {
-          showToast("✓ Work ticket slip copied to clipboard!", "success");
+          showToast("Work ticket slip copied to clipboard!", "success");
         }).catch(() => {
           showToast("Ticket slip details ready.", "info");
         });
@@ -3952,7 +3952,7 @@ ${routine}
     if (copyBtn) {
       copyBtn.onclick = () => {
         navigator.clipboard.writeText(fullText).then(() => {
-          showToast(`✓ Complete resume for ${emp.name} copied to clipboard!`, "success");
+          showToast(`Complete resume for ${emp.name} copied to clipboard!`, "success");
         }).catch(() => {
           showToast("Resume text ready to copy.", "info");
         });
@@ -4015,7 +4015,7 @@ ${routine}
     document.body.removeChild(link);
     URL.revokeObjectURL(url);
 
-    showToast(`✓ Exported ${currentEmployeesList.length} employee records to CSV`, "success");
+    showToast(`Exported ${currentEmployeesList.length} employee records to CSV`, "success");
   }
 
   // ── Phase 24: Audit Trail Dashboard with Category Filtering ─────────────
@@ -4104,7 +4104,7 @@ ${routine}
     if (filtered.length === 0) {
       auditTimelineContainer.innerHTML = `
         <div style="text-align:center; padding:30px 20px; color:var(--text-muted);">
-          <div style="font-size:32px; margin-bottom:8px;">📋</div>
+          <div style="font-size:32px; margin-bottom:8px;"></div>
           <div style="font-size:13px;">No events found in '${escapeHtml(category)}' category.</div>
         </div>
       `;
@@ -4155,7 +4155,7 @@ ${routine}
           chatInput.scrollIntoView({ behavior: "smooth", block: "center" });
         }, 150);
       }
-      showToast("💬 Fresh AI Task session ready! Enter your question or pick a prompt below.", "info");
+      showToast("Fresh AI Task session ready! Enter your question or pick a prompt below.", "info");
     });
   }
 
@@ -4165,7 +4165,7 @@ ${routine}
     heroFastMatchBtn.addEventListener("click", () => {
       // 1. Direct switch to Candidate Screening & Batch Ranking tab
       switchTab("batch-ranking");
-      showToast("⚡ Switched to Batch Talent Market & Candidate Screening!", "info");
+      showToast("Switched to Batch Talent Market & Candidate Screening!", "info");
     });
   }
 
@@ -4182,7 +4182,7 @@ ${routine}
         radarScanTriggerBtn.disabled = false;
         radarScanTriggerBtn.textContent = "Trigger Live Scan";
         if (sweep) sweep.style.animationDuration = "4s";
-        showToast("✓ 4 MNC benchmark profiles ready: IBM, Infosys, DeepTech, Google.", "success");
+        showToast("4 MNC benchmark profiles ready: IBM, Infosys, DeepTech, Google.", "success");
       }, 1200);
     });
   }
@@ -4218,7 +4218,7 @@ ${routine}
         updateActiveResumeBanner(`${company} Benchmark Candidate Profile`);
       }
       switchTab("analysis");
-      showToast(`🎯 Loaded ${company} benchmark into Skill Matcher! Click 'Run Multi-Agent Match Analysis'`, "success");
+      showToast(`Loaded ${company} benchmark into Skill Matcher! Click 'Run Multi-Agent Match Analysis'`, "success");
     });
   });
 
@@ -4634,7 +4634,7 @@ B.Tech in Artificial Intelligence & Data Science | First Class with Distinction 
       // Matched Skills
       if (atsMatchedSkillsWrap) {
         atsMatchedSkillsWrap.innerHTML = (res.matched_skills || []).map(s => `
-          <span class="ats-chip matched">✓ ${escapeHtml(s)}</span>
+          <span class="ats-chip matched">${escapeHtml(s)}</span>
         `).join("") || `<span style="font-size:12px; color:var(--text-muted);">None detected</span>`;
       }
 
@@ -4788,7 +4788,7 @@ CORE SKILLS:
           { id: "san_francisco", name: "San Francisco", active_jobs_count: 19, highlight: "Silicon Valley & SoMa", icon: "🇺🇸", sites: ["SoMa AI Labs", "Mountain View"] },
           { id: "new_york", name: "New York City", active_jobs_count: 13, highlight: "Manhattan AI Labs", icon: "🇺🇸", sites: ["Hudson Yards", "Silicon Alley"] },
           { id: "seattle", name: "Seattle", active_jobs_count: 12, highlight: "Cloud & Distributed Systems", icon: "🇺🇸", sites: ["South Lake Union", "Redmond Campus"] },
-          { id: "remote", name: "100% Remote", active_jobs_count: 28, highlight: "Work from Anywhere Worldwide", icon: "🌐", sites: ["Global Distributed", "Pan-India Remote"] },
+          { id: "remote", name: "100% Remote", active_jobs_count: 28, highlight: "Work from Anywhere Worldwide", icon: "•", sites: ["Global Distributed", "Pan-India Remote"] },
         ];
         careerState.allLocations = fallbackLocs;
         renderLocationChips(fallbackLocs);
@@ -4823,7 +4823,7 @@ CORE SKILLS:
           </div>
           <div class="strip-chip-text">
             <span class="strip-chip-title">${escapeHtml(c.name)}</span>
-            <span class="strip-chip-sub">🟢 Verified Active</span>
+            <span class="strip-chip-sub">Verified Active</span>
           </div>
         </div>
       `;
@@ -4851,7 +4851,7 @@ CORE SKILLS:
         return `
           <div class="loc-chip ${isSelected ? "selected" : ""}" data-loc-id="${loc.id}">
             <div class="loc-chip-header">
-              <span class="loc-chip-title">${loc.icon || "📍"} ${escapeHtml(loc.name.split(" ")[0])}</span>
+              <span class="loc-chip-title">${loc.icon || ""} ${escapeHtml(loc.name.split(" ")[0])}</span>
               <span class="loc-chip-count">${loc.active_jobs_count || 10}+</span>
             </div>
             <div class="loc-chip-sub">${escapeHtml(sitesSnippet)}</div>
@@ -5095,7 +5095,7 @@ CORE SKILLS:
       careerState.uploadedFile = file;
       const sizeKb = Math.round(file.size / 1024);
       if (fileStatus) {
-        fileStatus.innerHTML = `✅ <strong>${escapeHtml(file.name)}</strong> (${sizeKb} KB) ready for parsing`;
+        fileStatus.innerHTML = `<strong>${escapeHtml(file.name)}</strong> (${sizeKb} KB) ready for parsing`;
       }
       const ext = file.name.split(".").pop().toLowerCase();
       if (ext === "txt" || ext === "md") {
@@ -5241,12 +5241,12 @@ CORE SKILLS:
       if (!matches || matches.length === 0) {
         matchesContainer.innerHTML = `
           <div class="cm-empty-state">
-            <div style="font-size:44px; margin-bottom:12px;">🔍</div>
-            <h4 style="font-size:16px; font-weight:700; color:#fff; margin-bottom:6px;">No Live Requisitions Matched Criteria</h4>
+            <div style="font-size:44px; margin-bottom:12px;"></div>
+            <h4 style="font-size:16px; font-weight: 500; color:#fff; margin-bottom:6px;">No Live Requisitions Matched Criteria</h4>
             <p style="font-size:12.5px; color:var(--text-secondary); max-width:440px; margin:0 auto 16px auto;">
               No positions matched your exact threshold and location filters. Try selecting <strong>"All Hubs"</strong>, switching to <strong>"All Opportunities"</strong>, or lowering the alignment threshold slider.
             </p>
-            <button type="button" class="btn-primary" id="cm-retry-all-btn">⚡ Select All Hubs &amp; Search Again</button>
+            <button type="button" class="btn-primary" id="cm-retry-all-btn">Select All Hubs &amp; Search Again</button>
           </div>
         `;
         const retryBtn = document.getElementById("cm-retry-all-btn");
@@ -5269,16 +5269,16 @@ CORE SKILLS:
       matchesContainer.innerHTML = matches.map(m => {
         const isInternship = m.opportunity_type === "internship";
         const oppBadgeHtml = isInternship
-          ? `<span class="badge-opp-internship">🎓 PAID INTERNSHIP ${m.duration ? `· ${escapeHtml(m.duration)}` : ""}</span>`
-          : `<span class="badge-opp-fulltime">💼 FULL-TIME ROLE</span>`;
+          ? `<span class="badge-opp-internship">PAID INTERNSHIP ${m.duration ? `· ${escapeHtml(m.duration)}` : ""}</span>`
+          : `<span class="badge-opp-fulltime">FULL-TIME ROLE</span>`;
 
         const matchedSkillsHtml = (m.matched_skills && m.matched_skills.length > 0)
-          ? m.matched_skills.map(s => `<span class="skill-match-tag">✓ ${escapeHtml(s)}</span>`).join("")
-          : `<span class="skill-match-tag">✓ Technical Core</span>`;
+          ? m.matched_skills.map(s => `<span class="skill-match-tag">${escapeHtml(s)}</span>`).join("")
+          : `<span class="skill-match-tag">Technical Core</span>`;
 
         const missingSkillsHtml = (m.missing_skills && m.missing_skills.length > 0)
-          ? m.missing_skills.map(s => `<span class="skill-gap-tag">⚡ ${escapeHtml(s)}</span>`).join("")
-          : `<span class="skill-match-tag">✓ Fully Aligned</span>`;
+          ? m.missing_skills.map(s => `<span class="skill-gap-tag">${escapeHtml(s)}</span>`).join("")
+          : `<span class="skill-match-tag">Fully Aligned</span>`;
 
         const reqIdHtml = m.requisition_id ? `<span class="card-req-id">CODE: ${escapeHtml(m.requisition_id)}</span>` : "";
 
@@ -5299,14 +5299,14 @@ CORE SKILLS:
             <!-- Original Photographic Image of Company at the Side -->
             <div class="company-side-banner">
               <div class="company-side-badge-top">
-                <span class="campus-photo-badge">🏢 Real Campus Photo</span>
+                <span class="campus-photo-badge">Real Campus Photo</span>
               </div>
               <div class="company-side-img-wrap">
                 ${photoHtml}
                 <div class="company-banner-gradient-overlay"></div>
               </div>
               <div class="company-banner-overlay-tags">
-                <span class="campus-hub-pill">📍 ${escapeHtml(m.location_hub)}</span>
+                <span class="campus-hub-pill">${escapeHtml(m.location_hub)}</span>
                 <span class="score-badge-floating">${m.composite_score}% Match</span>
               </div>
             </div>
@@ -5321,7 +5321,7 @@ CORE SKILLS:
                 </div>
                 <div class="company-meta-wrap">
                   <div class="company-title-line">
-                    <h4 class="company-card-heading">${escapeHtml(m.company_name)} <span class="verified-tick" title="Verified Actively Hiring Employer">✓</span></h4>
+                    <h4 class="company-card-heading">${escapeHtml(m.company_name)} <span class="verified-tick" title="Verified Actively Hiring Employer"></span></h4>
                     ${oppBadgeHtml}
                   </div>
                   <div class="company-meta-sub">
@@ -5341,12 +5341,12 @@ CORE SKILLS:
 
               <!-- Domain Alignment Badge -->
               <div class="role-domain-pill">
-                <span class="pill-icon">🧠</span> <span>${escapeHtml(m.domain_match_label || "Domain Matched")}</span>
+                <span class="pill-icon"></span> <span>${escapeHtml(m.domain_match_label || "Domain Matched")}</span>
               </div>
 
               <!-- Exact Location & Campus Street Address -->
               <div class="exact-address-box">
-                <div class="exact-address-title">🏢 Regional Corporate Campus &amp; Tech Hub Address:</div>
+                <div class="exact-address-title">Regional Corporate Campus &amp; Tech Hub Address:</div>
                 <div class="exact-address-content">${escapeHtml(m.exact_address || m.location_hub)}</div>
                 <div class="exact-address-reason">${escapeHtml(m.location_match_reason || "")}</div>
               </div>
@@ -5354,26 +5354,26 @@ CORE SKILLS:
               <!-- Salary / Stipend & Urgency -->
               <div class="salary-urgency-strip">
                 <span class="salary-pill ${isInternship ? "stipend-pill" : ""}">
-                  ${isInternship ? "🎓 Campus Comp Benchmark: " : "💼 Market Comp Benchmark: "}${escapeHtml(m.salary_range)}
+                  ${isInternship ? "Campus Comp Benchmark: " : "Market Comp Benchmark: "}${escapeHtml(m.salary_range)}
                 </span>
-                <span class="urgency-badge">🔥 ${escapeHtml(m.urgency_tag)}</span>
+                <span class="urgency-badge">${escapeHtml(m.urgency_tag)}</span>
               </div>
 
               <!-- Skills Expectation: Candidate Matched vs Expected Role Gaps -->
               <div class="skills-expectation-box">
-                <div class="skills-sec-title">✅ Candidate Core Technical Competencies:</div>
+                <div class="skills-sec-title">Candidate Core Technical Competencies:</div>
                 <div class="skills-chips-flow">${matchedSkillsHtml}</div>
-                <div class="skills-sec-title" style="margin-top:6px;">🎯 Competitor Tech Stack Alignment &amp; Lateral Overlap:</div>
+                <div class="skills-sec-title" style="margin-top:6px;">Competitor Tech Stack Alignment &amp; Lateral Overlap:</div>
                 <div class="skills-chips-flow">${missingSkillsHtml}</div>
               </div>
 
               <!-- Action Buttons -->
               <div class="card-actions-row">
                 <button type="button" class="btn-job-fullscreen" data-job-id="${m.job_id}">
-                  <span>⛶</span> <span>View Full Screen Job Spec</span>
+                  <span></span> <span>View Full Screen Job Spec</span>
                 </button>
                 <button type="button" class="btn-apply-direct ${isPinned ? 'pinned' : ''}" data-benchmark-id="${m.job_id}" data-benchmark-company="${escapeHtml(m.company_name)}" data-benchmark-score="${m.composite_score}" style="${isPinned ? 'background:rgba(56,189,248,0.25); border-color:var(--accent-cyan); color:#fff;' : ''}">
-                  <span>${isPinned ? '📌' : '📊'}</span> <span>${isPinned ? '📌 Pinned in Bench' : 'Pin Benchmark'}</span>
+                  <span>${isPinned ? '' : ''}</span> <span>${isPinned ? 'Pinned in Bench' : 'Pin Benchmark'}</span>
                 </button>
               </div>
             </div>
@@ -5406,18 +5406,18 @@ CORE SKILLS:
 
           if (existingIdx >= 0) {
             careerState.pinnedBenchmarks.splice(existingIdx, 1);
-            btn.innerHTML = `<span>📊</span> <span>Pin Benchmark</span>`;
+            btn.innerHTML = `<span></span> <span>Pin Benchmark</span>`;
             btn.style.background = "";
             btn.style.borderColor = "";
             btn.classList.remove("pinned");
             showToast(`Unpinned ${match.company_name} from separate comparison column.`, "info");
           } else {
             careerState.pinnedBenchmarks.push(match);
-            btn.innerHTML = `<span>📌</span> <span>📌 Pinned in Bench</span>`;
+            btn.innerHTML = `<span></span> <span>Pinned in Bench</span>`;
             btn.style.background = "rgba(56,189,248,0.25)";
             btn.style.borderColor = "var(--accent-cyan)";
             btn.classList.add("pinned");
-            showToast(`📌 ${match.company_name} pinned into dedicated separate comparison column!`, "success");
+            showToast(`${match.company_name} pinned into dedicated separate comparison column!`, "success");
           }
           renderPinnedBenchmarks();
         });
@@ -5444,7 +5444,7 @@ CORE SKILLS:
       if (pinned.length === 0) {
         pinnedListEl.innerHTML = `
           <div class="cm-pinned-empty" id="cm-pinned-empty-placeholder" style="text-align:center; padding:32px 14px; color:var(--text-muted); font-size:12px; border:1px dashed rgba(255,255,255,0.12); border-radius:8px;">
-            <div style="font-size:28px; margin-bottom:6px;">📌</div>
+            <div style="font-size:28px; margin-bottom:6px;"></div>
             <strong style="color:var(--text-secondary); display:block; margin-bottom:4px;">No Benchmarks Pinned Yet</strong>
             <span>Click the <strong>"Pin Benchmark"</strong> button on any rival requisition to compare compensation, campus addresses, and skill overlap in this separate column.</span>
           </div>
@@ -5466,25 +5466,25 @@ CORE SKILLS:
                   <img src="${escapeHtml(clearbitLogoUrl)}" alt="${escapeHtml(m.company_name)}" style="width:100%; height:100%; object-fit:contain;" onerror="this.src='${googleFaviconUrl}'">
                 </div>
                 <div>
-                  <h5 style="margin:0; font-size:13px; font-weight:700; color:#fff;">${escapeHtml(m.company_name)} <span style="color:#34d399; font-size:11px;">✓</span></h5>
+                  <h5 style="margin:0; font-size:13px; font-weight: 500; color:#fff;">${escapeHtml(m.company_name)} <span style="color:#34d399; font-size:11px;"></span></h5>
                   <span style="font-size:10.5px; color:var(--accent-cyan); font-family:var(--font-mono);">${escapeHtml(m.requisition_id || m.job_id)}</span>
                 </div>
               </div>
-              <span style="font-size:12px; font-weight:800; color:#34d399; font-family:var(--font-mono); background:rgba(16,185,129,0.15); padding:2px 8px; border-radius:6px; border:1px solid rgba(16,185,129,0.3);">${m.composite_score}%</span>
+              <span style="font-size:12px; font-weight: 500; color:#34d399; font-family:var(--font-mono); background:rgba(16,185,129,0.15); padding:2px 8px; border-radius:6px; border:1px solid rgba(16,185,129,0.3);">${m.composite_score}%</span>
             </div>
 
-            <div style="font-size:12px; font-weight:700; color:#e2e8f0; margin-bottom:4px;">${escapeHtml(m.title)}</div>
+            <div style="font-size:12px; font-weight: 500; color:#e2e8f0; margin-bottom:4px;">${escapeHtml(m.title)}</div>
             <div style="font-size:11px; color:var(--text-secondary); margin-bottom:6px;">${escapeHtml(m.department)} · <strong style="color:var(--accent-cyan);">${escapeHtml(m.work_mode)}</strong></div>
 
             <div style="background:rgba(0,0,0,0.3); border-radius:6px; padding:6px 8px; margin-bottom:8px; font-size:11px;">
-              <div style="color:#fbbf24; font-weight:700;">${isIntern ? "🎓 Campus Comp: " : "💼 Market Comp: "}${escapeHtml(m.salary_range)}</div>
-              <div style="color:var(--text-muted); font-size:10.5px; margin-top:2px;">📍 ${escapeHtml(m.exact_address || m.location_hub)}</div>
+              <div style="color:#fbbf24; font-weight: 500;">${isIntern ? "Campus Comp: " : "Market Comp: "}${escapeHtml(m.salary_range)}</div>
+              <div style="color:var(--text-muted); font-size:10.5px; margin-top:2px;">${escapeHtml(m.exact_address || m.location_hub)}</div>
             </div>
 
             <div style="display:flex; justify-content:space-between; align-items:center; margin-top:8px; border-top:1px solid rgba(255,255,255,0.06); padding-top:6px;">
-              <span style="font-size:10.5px; color:#34d399; font-weight:600;">✓ Pinned Benchmark</span>
+              <span style="font-size:10.5px; color:#34d399; font-weight:600;">Pinned Benchmark</span>
               <button type="button" class="btn-unpin-benchmark" data-unpin-id="${escapeHtml(m.job_id)}" style="background:transparent; border:1px solid rgba(244,63,94,0.35); color:#fb7185; font-size:10.5px; padding:3px 10px; border-radius:4px; cursor:pointer;">
-                ✕ Remove
+                Remove
               </button>
             </div>
           </div>
@@ -5499,7 +5499,7 @@ CORE SKILLS:
           renderPinnedBenchmarks();
           const mainBtn = document.querySelector(`.btn-apply-direct[data-benchmark-id="${unpinId}"]`);
           if (mainBtn) {
-            mainBtn.innerHTML = `<span>📊</span> <span>Pin Benchmark</span>`;
+            mainBtn.innerHTML = `<span></span> <span>Pin Benchmark</span>`;
             mainBtn.style.background = "";
             mainBtn.style.borderColor = "";
             mainBtn.classList.remove("pinned");
@@ -5540,7 +5540,7 @@ CORE SKILLS:
       if (deptEl) deptEl.textContent = `${m.department} · ${m.experience_level} · ${m.work_mode}`;
 
       const urgencyEl = document.getElementById("cm-modal-urgency");
-      if (urgencyEl) urgencyEl.textContent = `🔥 ${m.urgency_tag || "Critical Requisition"}`;
+      if (urgencyEl) urgencyEl.textContent = `${m.urgency_tag || "Critical Requisition"}`;
 
       const campusImg = document.getElementById("cm-modal-campus-img");
       if (campusImg) {
@@ -5549,7 +5549,7 @@ CORE SKILLS:
       }
 
       const hubEl = document.getElementById("cm-modal-hub");
-      if (hubEl) hubEl.textContent = `📍 ${m.location_hub}`;
+      if (hubEl) hubEl.textContent = `${m.location_hub}`;
 
       const scoreEl = document.getElementById("cm-modal-score");
       if (scoreEl) scoreEl.textContent = `${m.composite_score}% Match`;
@@ -5580,7 +5580,7 @@ CORE SKILLS:
 
       const oppBadgeEl = document.getElementById("cm-modal-opp-badge");
       if (oppBadgeEl) {
-        oppBadgeEl.textContent = m.opportunity_type === "internship" ? `🎓 Paid University Internship (${m.duration || "6 Months"})` : "💼 Full-Time Enterprise Role";
+        oppBadgeEl.textContent = m.opportunity_type === "internship" ? `Paid University Internship (${m.duration || "6 Months"})` : "Full-Time Enterprise Role";
       }
 
       const recReasonEl = document.getElementById("cm-modal-rec-reason");
@@ -5591,15 +5591,15 @@ CORE SKILLS:
       const matchedSkillsEl = document.getElementById("cm-modal-matched-skills");
       if (matchedSkillsEl) {
         matchedSkillsEl.innerHTML = (m.matched_skills && m.matched_skills.length > 0)
-          ? m.matched_skills.map(s => `<span class="skill-match-tag">✓ ${escapeHtml(s)}</span>`).join("")
-          : `<span class="skill-match-tag">✓ Core Technical Competencies</span>`;
+          ? m.matched_skills.map(s => `<span class="skill-match-tag">${escapeHtml(s)}</span>`).join("")
+          : `<span class="skill-match-tag">Core Technical Competencies</span>`;
       }
 
       const missingSkillsEl = document.getElementById("cm-modal-missing-skills");
       if (missingSkillsEl) {
         missingSkillsEl.innerHTML = (m.missing_skills && m.missing_skills.length > 0)
-          ? m.missing_skills.map(s => `<span class="skill-gap-tag">⚡ ${escapeHtml(s)}</span>`).join("")
-          : `<span class="skill-match-tag">✓ 100% Core Overlap</span>`;
+          ? m.missing_skills.map(s => `<span class="skill-gap-tag">${escapeHtml(s)}</span>`).join("")
+          : `<span class="skill-match-tag">100% Core Overlap</span>`;
       }
 
       const respEl = document.getElementById("cm-modal-responsibilities");
@@ -5616,13 +5616,13 @@ CORE SKILLS:
       const reqSkillsEl = document.getElementById("cm-modal-req-skills");
       if (reqSkillsEl) {
         const reqs = (m.required_skills && m.required_skills.length > 0) ? m.required_skills : (m.matched_skills || ["Python", "FastAPI", "Docker"]);
-        reqSkillsEl.innerHTML = reqs.map(s => `<span class="skill-match-tag">✓ ${escapeHtml(s)}</span>`).join("") || "<span>Core Stack</span>";
+        reqSkillsEl.innerHTML = reqs.map(s => `<span class="skill-match-tag">${escapeHtml(s)}</span>`).join("") || "<span>Core Stack</span>";
       }
 
       const prefSkillsEl = document.getElementById("cm-modal-pref-skills");
       if (prefSkillsEl) {
         const prefs = (m.preferred_skills && m.preferred_skills.length > 0) ? m.preferred_skills : (m.missing_skills || ["Distributed Systems", "Kubernetes", "Prometheus"]);
-        prefSkillsEl.innerHTML = prefs.map(s => `<span class="skill-gap-tag">⚡ ${escapeHtml(s)}</span>`).join("") || "<span>Emerging Tech</span>";
+        prefSkillsEl.innerHTML = prefs.map(s => `<span class="skill-gap-tag">${escapeHtml(s)}</span>`).join("") || "<span>Emerging Tech</span>";
       }
 
       if (jobModalBenchmarkBtn) {
@@ -5667,12 +5667,12 @@ CORE SKILLS:
             showToast(`Unpinned ${match.company_name} from separate comparison column.`, "info");
           } else {
             careerState.pinnedBenchmarks.push(match);
-            showToast(`📌 Pinned ${match.company_name} to dedicated separate comparison column!`, "success");
+            showToast(`Pinned ${match.company_name} to dedicated separate comparison column!`, "success");
           }
           renderPinnedBenchmarks();
         } else {
           const comp = document.getElementById("cm-modal-company")?.textContent || "Competitor";
-          showToast(`📌 ${comp} benchmark corridor pinned.`, "success");
+          showToast(`${comp} benchmark corridor pinned.`, "success");
         }
       });
     }
@@ -5681,7 +5681,7 @@ CORE SKILLS:
     if (jobModalSourcingBtn) {
       jobModalSourcingBtn.addEventListener("click", () => {
         const comp = document.getElementById("cm-modal-company")?.textContent || "Competitor";
-        showToast(`📝 Sourcing note committed to immutable audit trail for ${comp}.`, "success");
+        showToast(`Sourcing note committed to immutable audit trail for ${comp}.`, "success");
       });
     }
 
@@ -5692,7 +5692,7 @@ CORE SKILLS:
         const isWide = careerStepsLayout.classList.contains("career-wide-mode");
         const iconEl = document.getElementById("cm-wide-icon");
         const textEl = document.getElementById("cm-wide-text");
-        if (iconEl) iconEl.textContent = isWide ? "❐" : "⛶";
+        if (iconEl) iconEl.textContent = isWide ? "" : "";
         if (textEl) textEl.textContent = isWide ? "Standard View" : "Full Width View";
         toggleWideBtn.classList.toggle("active", isWide);
         showToast(isWide ? "Full screen width view enabled." : "Standard split layout restored.", "info");
@@ -5724,14 +5724,14 @@ CORE SKILLS:
         pinnedCol.style.display = "block";
         benchSplitWrap.classList.add("pinned-open");
         if (togglePinnedBenchBtn) {
-          togglePinnedBenchBtn.innerHTML = `<span>✕</span> <span>Hide Pinned Bench</span>`;
+          togglePinnedBenchBtn.innerHTML = `<span></span> <span>Hide Pinned Bench</span>`;
         }
       } else {
         pinnedCol.style.display = "none";
         benchSplitWrap.classList.remove("pinned-open");
         const count = (careerState.pinnedBenchmarks || []).length;
         if (togglePinnedBenchBtn) {
-          togglePinnedBenchBtn.innerHTML = `<span>📌</span> <span id="cm-toggle-bench-label">Show Pinned Bench (${count})</span>`;
+          togglePinnedBenchBtn.innerHTML = `<span></span> <span id="cm-toggle-bench-label">Show Pinned Bench (${count})</span>`;
         }
       }
     }
@@ -5787,7 +5787,7 @@ CORE SKILLS:
           }
           if (chatModelBadge) {
             chatModelBadge.classList.add("connected");
-            chatModelBadge.textContent = "⚡ Azure OpenAI Online";
+            chatModelBadge.textContent = "Azure OpenAI Online";
           }
           if (chatModelDetails) {
             const epShort = (data.endpoint || "").replace(/^https?:\/\//i, "").split(".")[0];
@@ -5812,7 +5812,7 @@ CORE SKILLS:
           }
           if (chatModelBadge) {
             chatModelBadge.classList.remove("connected");
-            chatModelBadge.textContent = "⚡ Azure OpenAI Ready";
+            chatModelBadge.textContent = "Azure OpenAI Ready";
           }
           if (chatModelDetails) {
             chatModelDetails.textContent = "Offline / Connect API key for GPT-4o career advice";
@@ -5851,7 +5851,7 @@ CORE SKILLS:
     if (toggleKeyBtn && keyInput) {
       toggleKeyBtn.addEventListener("click", () => {
         keyInput.type = keyInput.type === "password" ? "text" : "password";
-        toggleKeyBtn.textContent = keyInput.type === "password" ? "👁️" : "🙈";
+        toggleKeyBtn.textContent = keyInput.type === "password" ? "" : "";
       });
     }
 
@@ -5903,7 +5903,7 @@ CORE SKILLS:
             statusBox.style.background = "rgba(16, 185, 129, 0.15)";
             statusBox.style.border = "1px solid rgba(16, 185, 129, 0.4)";
             statusBox.style.color = "#34d399";
-            statusBox.innerHTML = `✅ <strong>Connected!</strong> Azure OpenAI deployment '<strong>${deployment}</strong>' successfully validated.`;
+            statusBox.innerHTML = `<strong>Connected!</strong> Azure OpenAI deployment '<strong>${deployment}</strong>' successfully validated.`;
           }
           showToast(`Azure OpenAI connected (${deployment})`, "success");
           await refreshStatus();
@@ -5915,7 +5915,7 @@ CORE SKILLS:
             statusBox.style.background = "rgba(244, 63, 94, 0.15)";
             statusBox.style.border = "1px solid rgba(244, 63, 94, 0.4)";
             statusBox.style.color = "#fb7185";
-            statusBox.innerHTML = `❌ <strong>Connection Failed:</strong> ${err.message || "Could not connect to Azure OpenAI."}`;
+            statusBox.innerHTML = `<strong>Connection Failed:</strong> ${err.message || "Could not connect to Azure OpenAI."}`;
           }
         } finally {
           saveBtn.textContent = origBtnText;
@@ -5944,7 +5944,7 @@ CORE SKILLS:
             statusBox.style.background = "rgba(16, 185, 129, 0.15)";
             statusBox.style.border = "1px solid rgba(16, 185, 129, 0.4)";
             statusBox.style.color = "#34d399";
-            statusBox.innerHTML = `⚡ <strong>Live Ping Succeeded!</strong> Model response: <em>"${testRes.reply || 'PONG'}"</em>`;
+            statusBox.innerHTML = `<strong>Live Ping Succeeded!</strong> Model response: <em>"${testRes.reply || 'PONG'}"</em>`;
           }
           showToast("Azure OpenAI live test ping succeeded", "success");
         } catch (err) {
@@ -5952,7 +5952,7 @@ CORE SKILLS:
             statusBox.style.background = "rgba(244, 63, 94, 0.15)";
             statusBox.style.border = "1px solid rgba(244, 63, 94, 0.4)";
             statusBox.style.color = "#fb7185";
-            statusBox.innerHTML = `❌ <strong>Ping Failed:</strong> ${err.message || "Model failed to respond."}`;
+            statusBox.innerHTML = `<strong>Ping Failed:</strong> ${err.message || "Model failed to respond."}`;
           }
         } finally {
           testBtn.textContent = origText;
@@ -6112,18 +6112,18 @@ CORE SKILLS:
 
         let decisionBadge = "";
         if (cand.decisionStatus === "approve") {
-          decisionBadge = `<span style="background:rgba(16,185,129,0.2); color:#34d399; font-size:10px; font-weight:800; padding:2px 7px; border-radius:10px; border:1px solid rgba(16,185,129,0.4);">✓ APPROVED</span>`;
+          decisionBadge = `<span style="background:rgba(16,185,129,0.2); color:#34d399; font-size:10px; font-weight: 500; padding:2px 7px; border-radius:10px; border:1px solid rgba(16,185,129,0.4);">APPROVED</span>`;
         } else if (cand.decisionStatus === "hold") {
-          decisionBadge = `<span style="background:rgba(245,158,11,0.2); color:#fbbf24; font-size:10px; font-weight:800; padding:2px 7px; border-radius:10px; border:1px solid rgba(245,158,11,0.4);">⏸ ON HOLD</span>`;
+          decisionBadge = `<span style="background:rgba(245,158,11,0.2); color:#fbbf24; font-size:10px; font-weight: 500; padding:2px 7px; border-radius:10px; border:1px solid rgba(245,158,11,0.4);">⏸ ON HOLD</span>`;
         } else if (cand.decisionStatus === "reject") {
-          decisionBadge = `<span style="background:rgba(244,63,94,0.2); color:#fb7185; font-size:10px; font-weight:800; padding:2px 7px; border-radius:10px; border:1px solid rgba(244,63,94,0.4);">✕ DECLINED</span>`;
+          decisionBadge = `<span style="background:rgba(244,63,94,0.2); color:#fb7185; font-size:10px; font-weight: 500; padding:2px 7px; border-radius:10px; border:1px solid rgba(244,63,94,0.4);">DECLINED</span>`;
         }
 
         card.innerHTML = `
           <div class="candidate-card-header">
             <div>
               <div style="display:flex; align-items:center; gap:8px;">
-                <h4 style="font-size:15px; font-weight:700; color:#fff;">${escapeHtml(displayName)}</h4>
+                <h4 style="font-size:15px; font-weight: 500; color:#fff;">${escapeHtml(displayName)}</h4>
                 ${decisionBadge}
               </div>
               <div style="font-size:12px; color:var(--text-secondary); margin-top:2px;">
@@ -6133,8 +6133,8 @@ CORE SKILLS:
             <div class="score-badge-circle ${scoreClass}">${cand.score}%</div>
           </div>
           <div style="display:flex; justify-content:space-between; align-items:center; font-size:11.5px; color:var(--text-muted); margin-top:6px;">
-            <span>📍 ${escapeHtml(displayLoc)}</span>
-            <span style="color:#34d399;">✓ Critic Verified Quote</span>
+            <span>${escapeHtml(displayLoc)}</span>
+            <span style="color:#34d399;">Critic Verified Quote</span>
           </div>
         `;
 
@@ -6195,7 +6195,7 @@ CORE SKILLS:
       const bannerContainer = document.getElementById("hitl-decision-status-banner-box");
       if (cand.decisionStatus) {
         if (btnSubmitHitl) {
-          btnSubmitHitl.innerHTML = `<span>✓</span><span>Decision Already Committed: ${cand.decisionStatus.toUpperCase()}</span>`;
+          btnSubmitHitl.innerHTML = `<span></span><span>Decision Already Committed: ${cand.decisionStatus.toUpperCase()}</span>`;
           btnSubmitHitl.style.background = "linear-gradient(135deg, #059669 0%, #047857 100%)";
           btnSubmitHitl.style.borderColor = "#10b981";
         }
@@ -6203,7 +6203,7 @@ CORE SKILLS:
           bannerContainer.style.display = "block";
           bannerContainer.innerHTML = `
             <div style="padding:10px 14px; background:rgba(16,185,129,0.15); border:1px solid rgba(16,185,129,0.4); border-radius:8px; color:#d1fae5; font-size:12px; display:flex; align-items:center; gap:8px;">
-              <span style="font-size:16px;">✓</span>
+              <span style="font-size:16px;"></span>
               <div>
                 <strong>Official Recruiter Decision Committed:</strong> ${cand.decisionStatus.toUpperCase()} 
                 <span style="opacity:0.8; font-size:11px;">(${cand.decisionCommittedAt || 'Recorded'})</span>
@@ -6214,7 +6214,7 @@ CORE SKILLS:
         }
       } else {
         if (btnSubmitHitl) {
-          btnSubmitHitl.innerHTML = `<span>🔒</span><span>Commit Official Recruiter Decision</span>`;
+          btnSubmitHitl.innerHTML = `<span></span><span>Commit Official Recruiter Decision</span>`;
           btnSubmitHitl.style.background = "";
           btnSubmitHitl.style.borderColor = "";
         }
@@ -6264,7 +6264,7 @@ CORE SKILLS:
         screenBtn.innerHTML = `<span>⏳</span><span>Screening...</span>`;
         setTimeout(() => {
           screenBtn.disabled = false;
-          screenBtn.innerHTML = `<span>⚡</span><span>Run Agent Screen</span>`;
+          screenBtn.innerHTML = `<span></span><span>Run Agent Screen</span>`;
           renderCandidates();
           showToast("LangGraph 7-Agent Swarm screening run finished with zero hallucinations!", "success");
         }, 1100);
@@ -6306,7 +6306,7 @@ CORE SKILLS:
         const cand = candidates.find((c) => c.key === selectedKey);
         if (!cand) return;
         if (cand.decisionStatus) {
-          showToast(`⚠️ Decision already committed for ${cand.name} (${cand.decisionStatus.toUpperCase()}). Re-submission locked to preserve Human-in-the-Loop audit integrity.`, "info");
+          showToast(`Decision already committed for ${cand.name} (${cand.decisionStatus.toUpperCase()}). Re-submission locked to preserve Human-in-the-Loop audit integrity.`, "info");
           return;
         }
         cand.decisionStatus = selectedDecision;
@@ -6317,7 +6317,7 @@ CORE SKILLS:
         updateDetailPanel(cand);
 
         if (typeof playAudioChime === "function") playAudioChime();
-        showToast(`✓ Official Decision '${selectedDecision.toUpperCase()}' logged for ${cand.name} (Trace: ${traceId})`, "success");
+        showToast(`Official Decision '${selectedDecision.toUpperCase()}' logged for ${cand.name} (Trace: ${traceId})`, "success");
       });
     }
 
@@ -6354,7 +6354,7 @@ CORE SKILLS:
         name: "Rohan Sethi",
         role: "Senior AI/ML Platform Engineer",
         ats: "Greenhouse ATS",
-        atsIcon: "🌱",
+        atsIcon: "",
         matchPct: 91,
         skills: ["PyTorch", "LangGraph", "FastAPI", "Docker"],
         stage: "Technical Architecture Screen",
@@ -6365,7 +6365,7 @@ CORE SKILLS:
         name: "Ananya Sharma",
         role: "Distributed Backend & AI Engineer",
         ats: "Lever Hire",
-        atsIcon: "⚖️",
+        atsIcon: "",
         matchPct: 85,
         skills: ["Python", "FastAPI", "PostgreSQL", "Docker"],
         stage: "Hiring Manager Review",
@@ -6376,7 +6376,7 @@ CORE SKILLS:
         name: "Deepak Verma",
         role: "Cloud AI Infrastructure Lead",
         ats: "Workday HCM",
-        atsIcon: "🏢",
+        atsIcon: "",
         matchPct: 82,
         skills: ["Kubernetes", "Linux", "Docker", "CI/CD"],
         stage: "Platform Director Review",
@@ -6387,7 +6387,7 @@ CORE SKILLS:
         name: "Meera Nambiar",
         role: "Generative AI Systems Specialist",
         ats: "Greenhouse ATS",
-        atsIcon: "🌱",
+        atsIcon: "",
         matchPct: 89,
         skills: ["Transformers", "PyTorch", "NLP", "LangGraph"],
         stage: "Technical Deep-Dive",
@@ -6403,10 +6403,10 @@ CORE SKILLS:
           <div>
             <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:6px;">
               <div>
-                <h4 style="font-size:14.5px; font-weight:700; color:#fff; margin:0 0 2px 0;">${escapeHtml(c.name)}</h4>
+                <h4 style="font-size:14.5px; font-weight: 500; color:#fff; margin:0 0 2px 0;">${escapeHtml(c.name)}</h4>
                 <div style="font-size:11.5px; color:var(--text-secondary);">${escapeHtml(c.role)}</div>
               </div>
-              <span style="font-size:12px; font-weight:800; color:#38bdf8; background:rgba(56,189,248,0.12); padding:2px 8px; border-radius:12px; font-family:var(--font-mono);">${c.matchPct}%</span>
+              <span style="font-size:12px; font-weight: 500; color:#38bdf8; background:rgba(56,189,248,0.12); padding:2px 8px; border-radius:12px; font-family:var(--font-mono);">${c.matchPct}%</span>
             </div>
             <div style="display:flex; gap:6px; flex-wrap:wrap; margin:8px 0;">
               ${c.skills.map(s => `<span style="font-size:10px; background:rgba(255,255,255,0.06); padding:2px 6px; border-radius:4px; color:var(--text-secondary);">${escapeHtml(s)}</span>`).join("")}
@@ -6427,7 +6427,7 @@ CORE SKILLS:
       setTimeout(() => {
         renderAtsPipeline(sampleAtsCandidates);
         if (syncCountBadge) syncCountBadge.textContent = `${count} Candidates Synced (${name})`;
-        showToast(`✓ Synchronized ${count} candidates from ${name} via REST API!`, "success");
+        showToast(`Synchronized ${count} candidates from ${name} via REST API!`, "success");
         if (typeof playAudioChime === "function") playAudioChime();
       }, 600);
     }
@@ -6442,7 +6442,7 @@ CORE SKILLS:
         setTimeout(() => {
           renderAtsPipeline(sampleAtsCandidates);
           if (syncCountBadge) syncCountBadge.textContent = "44 Candidates Synchronized (All Providers)";
-          showToast("⚡ Successfully synchronized 44 candidates across Greenhouse, Lever, and Workday!", "success");
+          showToast("Successfully synchronized 44 candidates across Greenhouse, Lever, and Workday!", "success");
           if (typeof playAudioChime === "function") playAudioChime();
         }, 800);
       });
@@ -6452,7 +6452,7 @@ CORE SKILLS:
       btnExportDecisions.addEventListener("click", () => {
         showToast("Exporting human recruiter decisions to ATS webhooks...", "info");
         setTimeout(() => {
-          showToast("🔄 3 Human Decisions Exported to External ATS Webhooks (Status 200 OK)", "success");
+          showToast("3 Human Decisions Exported to External ATS Webhooks (Status 200 OK)", "success");
           if (typeof playAudioChime === "function") playAudioChime();
         }, 600);
       });
@@ -6467,19 +6467,19 @@ CORE SKILLS:
         if (card) {
           const badge = card.querySelector(".mobility-badge-immediate, .mobility-badge-upskill");
           if (badge) {
-            badge.textContent = "✓ INTERNAL TRANSFER APPROVED";
+            badge.textContent = "INTERNAL TRANSFER APPROVED";
             badge.style.background = "#10b981";
             badge.style.color = "#fff";
             badge.style.borderColor = "#10b981";
           }
         }
         btn.disabled = true;
-        btn.textContent = "✓ Approved";
+        btn.textContent = "Approved";
         btn.style.opacity = "0.75";
         btn.style.cursor = "default";
 
         const traceId = "mob_" + Math.random().toString(16).substring(2, 10);
-        showToast(`✓ Internal transfer approved for ${emp}! Agency savings of $45k logged to governance trail (Trace: ${traceId})`, "success");
+        showToast(`Internal transfer approved for ${emp}! Agency savings of $45k logged to governance trail (Trace: ${traceId})`, "success");
         if (typeof playAudioChime === "function") playAudioChime();
         loadAuditTrail();
       });
@@ -6490,11 +6490,11 @@ CORE SKILLS:
         e.preventDefault();
         const emp = btn.dataset.employee || "Employee";
         btn.disabled = true;
-        btn.textContent = "📅 Scheduled";
+        btn.textContent = "Scheduled";
         btn.style.opacity = "0.75";
         btn.style.cursor = "default";
 
-        showToast(`📅 Internal transition screening interview scheduled for ${emp}. Calendar invites dispatched.`, "success");
+        showToast(`Internal transition screening interview scheduled for ${emp}. Calendar invites dispatched.`, "success");
         if (typeof playAudioChime === "function") playAudioChime();
       });
     });
@@ -6710,7 +6710,7 @@ CORE SKILLS:
         isListening = true;
         if (voiceMicBtn) voiceMicBtn.classList.add("active");
         if (voiceMicLabel) voiceMicLabel.textContent = "Listening... Speak now";
-        if (voiceMicIcon) voiceMicIcon.textContent = "🔴";
+        if (voiceMicIcon) voiceMicIcon.textContent = "";
       };
 
       recognition.onresult = (event) => {
@@ -6741,7 +6741,7 @@ CORE SKILLS:
       isListening = false;
       if (voiceMicBtn) voiceMicBtn.classList.remove("active");
       if (voiceMicLabel) voiceMicLabel.textContent = "Speak to Assistant";
-      if (voiceMicIcon) voiceMicIcon.textContent = "🎤";
+      if (voiceMicIcon) voiceMicIcon.textContent = "";
     }
 
     if (voiceMicBtn) {
@@ -6813,7 +6813,7 @@ CORE SKILLS:
       if (voiceDialogueContent) {
         voiceDialogueContent.innerHTML += `
           <div id="${tempId}" style="margin-top:10px; padding:10px 14px; background:rgba(56,189,248,0.08); border-radius:8px; border-left:3px solid var(--accent-cyan); color:var(--text-secondary); font-size:12px;">
-            <div style="font-size:11px; color:var(--accent-cyan); font-weight:700; margin-bottom:4px;">AI VOICE ASSISTANT:</div>
+            <div style="font-size:11px; color:var(--accent-cyan); font-weight: 500; margin-bottom:4px;">AI VOICE ASSISTANT:</div>
             <span class="pulse-dot" style="display:inline-block; width:6px; height:6px; background:var(--accent-cyan); border-radius:50%; margin-right:6px;"></span>
             Analyzing talent intelligence, employee records, and scoring benchmarks...
           </div>
@@ -6836,7 +6836,7 @@ CORE SKILLS:
 
         // If an action was executed (e.g. candidate hired or shortlisted), refresh UI
         if (res.action_taken && res.candidate_name) {
-          showToast(`⚡ Action Executed: ${res.action_taken} for ${res.candidate_name}`, "success");
+          showToast(`Action Executed: ${res.action_taken} for ${res.candidate_name}`, "success");
           try {
             const updatedBatch = await window.api.getBatchById(batchId);
             if (updatedBatch) {
@@ -7025,7 +7025,7 @@ CORE SKILLS:
       if (voiceDialogueContent) {
         voiceDialogueContent.innerHTML += `
           <div style="margin-top:10px; padding:10px 14px; background:rgba(255,255,255,0.05); border-radius:8px; border-left:3px solid var(--accent-cyan); color:#fff; line-height:1.5;">
-            <div style="font-size:11px; color:var(--accent-cyan); font-weight:700; margin-bottom:4px;">AI VOICE ASSISTANT:</div>
+            <div style="font-size:11px; color:var(--accent-cyan); font-weight: 500; margin-bottom:4px;">AI VOICE ASSISTANT:</div>
             ${escapeHtml(responseText)}
           </div>
         `;
@@ -7095,14 +7095,14 @@ CORE SKILLS:
         tbody.innerHTML = items.map(item => {
           const daysLeft = (item.days_remaining != null) ? Number(item.days_remaining).toFixed(1) : "7.0";
           const typeBadge = item.item_type === "candidate"
-            ? `<span style="background:rgba(56,189,248,0.18); color:var(--accent-cyan); font-size:11px; font-weight:700; padding:2px 8px; border-radius:6px; border:1px solid rgba(56,189,248,0.35);">👤 CANDIDATE RESUME</span>`
-            : `<span style="background:rgba(167,139,250,0.18); color:#c084fc; font-size:11px; font-weight:700; padding:2px 8px; border-radius:6px; border:1px solid rgba(167,139,250,0.35);">🏢 EMPLOYEE RECORD</span>`;
+            ? `<span style="background:rgba(56,189,248,0.18); color:var(--accent-cyan); font-size:11px; font-weight: 500; padding:2px 8px; border-radius:6px; border:1px solid rgba(56,189,248,0.35);">CANDIDATE RESUME</span>`
+            : `<span style="background:rgba(167,139,250,0.18); color:#c084fc; font-size:11px; font-weight: 500; padding:2px 8px; border-radius:6px; border:1px solid rgba(167,139,250,0.35);">EMPLOYEE RECORD</span>`;
 
           return `
             <tr style="border-bottom:1px solid rgba(255,255,255,0.06);">
               <td style="padding:12px 14px;">${typeBadge}</td>
               <td style="padding:12px 14px;">
-                <div style="font-weight:700; color:#fff; font-size:13px;">${escapeHtml(item.item_name)}</div>
+                <div style="font-weight: 500; color:#fff; font-size:13px;">${escapeHtml(item.item_name)}</div>
                 <div style="font-size:11px; color:var(--text-muted); font-family:var(--font-mono);">${escapeHtml(item.item_id || item.id || "")}</div>
               </td>
               <td style="padding:12px 14px; font-size:12px; color:var(--text-secondary);">
@@ -7123,7 +7123,7 @@ CORE SKILLS:
                     ↩️ Restore
                   </button>
                   <button type="button" class="recovery-action-btn btn-recovery-permanent" data-rcv-id="${escapeHtml(item.item_id || item.id)}" data-rcv-name="${escapeHtml(item.item_name)}" title="Permanent irreversible deletion with safeguard confirmation">
-                    🗑️ Permanently Delete
+                    Permanently Delete
                   </button>
                 </div>
               </td>
@@ -7140,7 +7140,7 @@ CORE SKILLS:
               btn.disabled = true;
               btn.textContent = "⏳ Restoring...";
               const res = await window.api.restoreRecoveryItem(id);
-              showToast(res.message || `✓ Rollback complete! '${name}' restored.`, "success");
+              showToast(res.message || `Rollback complete! '${name}' restored.`, "success");
               await loadRecoveryVault();
               await syncRecoveryVaultCount();
               // Immediately refresh employee directory so restored employee appears in active table
@@ -7207,14 +7207,14 @@ CORE SKILLS:
         rcvDeleteBtn.textContent = "⏳ Purging...";
         const res = await window.api.permanentlyDeleteRecoveryItem(id);
         rcvModal.style.display = "none";
-        showToast(res.message || "✓ Permanently purged file from system.", "success");
+        showToast(res.message || "Permanently purged file from system.", "success");
         await loadRecoveryVault();
         await syncRecoveryVaultCount();
       } catch (err) {
         showToast("Permanent deletion failed: " + err.message, "error");
       } finally {
         rcvDeleteBtn.disabled = false;
-        rcvDeleteBtn.innerHTML = `<span>🗑️ Yes, Permanently Delete</span>`;
+        rcvDeleteBtn.innerHTML = `<span>Yes, Permanently Delete</span>`;
       }
     });
   }
@@ -7238,19 +7238,19 @@ CORE SKILLS:
 
     if (runBtn) {
       runBtn.onclick = async () => {
-        logTerminal(`<span style="color:#38bdf8;">⚡ Initiating Autonomous Multi-Agent Security &amp; Privacy Audit...</span>`);
+        logTerminal(`<span style="color:#38bdf8;">Initiating Autonomous Multi-Agent Security &amp; Privacy Audit...</span>`);
         try {
           const res = await window.api.runSecurityAudit();
-          logTerminal(`<span style="color:#34d399;">✓ Status: ${res.status}</span>`);
+          logTerminal(`<span style="color:#34d399;">Status: ${res.status}</span>`);
           logTerminal(`<span style="color:#e2e8f0;">• AES Encryption: ${res.aes_encryption}</span>`);
           logTerminal(`<span style="color:#e2e8f0;">• Tamper Integrity: ${res.tamper_integrity}</span>`);
           logTerminal(`<span style="color:#e2e8f0;">• DPDP &amp; GDPR: ${res.dpdp_gdpr_compliance}</span>`);
           logTerminal(`<span style="color:#e2e8f0;">• PII Guardrails: ${res.pii_guardrails}</span>`);
           logTerminal(`<span style="color:#e2e8f0;">• Prompt Injection Defense: ${res.prompt_injection_defense}</span>`);
-          logTerminal(`<span style="color:#34d399;">✓ Comprehensive Audit Completed: All Candidate Documents 100% Protected.</span>`);
+          logTerminal(`<span style="color:#34d399;">Comprehensive Audit Completed: All Candidate Documents 100% Protected.</span>`);
           showToast("AI Security & Privacy Audit complete. All candidate files secure.", "success");
         } catch (err) {
-          logTerminal(`<span style="color:#fb7185;">⚠️ Audit notice: ${escapeHtml(err.message)}</span>`);
+          logTerminal(`<span style="color:#fb7185;">Audit notice: ${escapeHtml(err.message)}</span>`);
         }
       };
     }
@@ -7308,7 +7308,7 @@ CORE SKILLS:
     if (hrLoginEmailInput && !hrLoginEmailInput.value) hrLoginEmailInput.value = "hr.admin@gmail.com";
   }
 
-  // Unlock Workspace Screen (Shows Dashboard & Tabs)
+  // Access Workspace Screen (Shows Dashboard & Tabs)
   function unlockWorkspace(email, token = "auth-token-ok") {
     localStorage.setItem("talentgraph_hr_auth", token);
     localStorage.setItem("talentgraph_hr_email", email);
@@ -7329,7 +7329,7 @@ CORE SKILLS:
     hrPasswordToggleBtn.addEventListener("click", () => {
       const isPassword = hrLoginPasswordInput.type === "password";
       hrLoginPasswordInput.type = isPassword ? "text" : "password";
-      hrPasswordToggleBtn.textContent = isPassword ? "🙈" : "👁️";
+      hrPasswordToggleBtn.textContent = isPassword ? "" : "";
       hrPasswordToggleBtn.title = isPassword ? "Hide Password" : "Show Password";
     });
   }
@@ -7338,7 +7338,7 @@ CORE SKILLS:
   if (btnCopyEmail) {
     btnCopyEmail.addEventListener("click", () => {
       navigator.clipboard.writeText("hr.admin@gmail.com").then(() => {
-        showToast("📋 Email 'hr.admin@gmail.com' copied to clipboard!", "success");
+        showToast("Email 'hr.admin@gmail.com' copied to clipboard!", "success");
       }).catch(() => {
         showToast("Email: hr.admin@gmail.com", "info");
       });
@@ -7348,7 +7348,7 @@ CORE SKILLS:
   if (btnCopyPass) {
     btnCopyPass.addEventListener("click", () => {
       navigator.clipboard.writeText("TalentGraph@2026").then(() => {
-        showToast("📋 Password 'TalentGraph@2026' copied to clipboard!", "success");
+        showToast("Password 'TalentGraph@2026' copied to clipboard!", "success");
       }).catch(() => {
         showToast("Password: TalentGraph@2026", "info");
       });
@@ -7406,7 +7406,7 @@ CORE SKILLS:
         throw new Error("Invalid Email ID or Password. Please check your credentials and try again.");
       }
       unlockWorkspace(email, authRes.access_token);
-      showToast(`✓ Welcome HR Lead (${email})! Multi-agent intelligence suite unlocked.`, "success");
+      showToast(`Welcome HR Lead (${email})! Multi-agent intelligence suite unlocked.`, "success");
       syncRecoveryVaultCount();
     } catch (err) {
       // Strict offline check: ONLY if exact demo password matches for pre-authorized demo emails
@@ -7416,7 +7416,7 @@ CORE SKILLS:
 
       if (isDemoEmail && password === "TalentGraph@2026") {
         unlockWorkspace(email, "demo-hr-session-jwt");
-        showToast(`✓ Authenticated as ${email}! Workspace unlocked.`, "success");
+        showToast(`Authenticated as ${email}! Workspace unlocked.`, "success");
         syncRecoveryVaultCount();
       } else {
         // DO NOT ADVANCE TO NEXT PAGE - Display prominent error message
@@ -7429,9 +7429,9 @@ CORE SKILLS:
       if (hrLoginSubmitBtn) {
         hrLoginSubmitBtn.disabled = false;
         hrLoginSubmitBtn.innerHTML = `
-          <span class="submit-icon">🔓</span>
+          <span class="submit-icon"></span>
           <span class="submit-text">Sign In &amp; Enter Dashboard</span>
-          <span class="submit-arrow">➔</span>
+          <span class="submit-arrow"></span>
         `;
       }
     }
@@ -7484,10 +7484,10 @@ CORE SKILLS:
     try {
       const regRes = await window.api.authRegister(email, password, fullName, role || "recruiter", "default");
       if (signupSuccess) {
-        signupSuccess.textContent = `✓ Account created successfully for ${email}! Unlocking workspace...`;
+        signupSuccess.textContent = `Account created successfully for ${email}! Unlocking workspace...`;
         signupSuccess.style.display = "block";
       }
-      showToast(`✓ Account registered for ${email}! Access granted.`, "success");
+      showToast(`Account registered for ${email}! Access granted.`, "success");
       setTimeout(() => {
         unlockWorkspace(email, (regRes && regRes.access_token) || "registered-jwt");
         syncRecoveryVaultCount();
@@ -7502,9 +7502,9 @@ CORE SKILLS:
       if (signupBtn) {
         signupBtn.disabled = false;
         signupBtn.innerHTML = `
-          <span class="submit-icon">✨</span>
+          <span class="submit-icon"></span>
           <span class="submit-text">Register Account &amp; Access Suite</span>
-          <span class="submit-arrow">➔</span>
+          <span class="submit-arrow"></span>
         `;
       }
     }

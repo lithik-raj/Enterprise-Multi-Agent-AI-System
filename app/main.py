@@ -38,10 +38,10 @@ logger = logging.getLogger(__name__)
 # ── Lifespan (startup / shutdown) ─────────────────────────────────────────────
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    logger.debug("🚀  %s v%s starting up…", settings.APP_NAME, settings.APP_VERSION)
+    logger.debug(" %s v%s starting up…", settings.APP_NAME, settings.APP_VERSION)
     try:
         init_db()
-        logger.debug("🗄️  Multi-tenant database tables initialized.")
+        logger.debug(" Multi-tenant database tables initialized.")
     except Exception as e:
         logger.warning("Database initialization note: %s", e)
     async def _async_warmup():
@@ -50,7 +50,7 @@ async def lifespan(app: FastAPI):
             from app.rag.vector_store import get_vector_store
             embedder = get_embedding_service()
             get_vector_store(embedder.dimension)
-            logger.debug("⚡  FAISS Vector Store & Semantic Embeddings pre-warmed.")
+            logger.debug(" FAISS Vector Store & Semantic Embeddings pre-warmed.")
         except Exception as e:
             logger.debug("FAISS warmup note: %s", e)
 
@@ -70,7 +70,7 @@ async def lifespan(app: FastAPI):
 
     asyncio.create_task(_auto_open_browser())
     yield
-    logger.debug("🛑  Application shutting down.")
+    logger.debug(" Application shutting down.")
 
 
 # ── App factory ───────────────────────────────────────────────────────────────

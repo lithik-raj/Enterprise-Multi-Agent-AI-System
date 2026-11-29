@@ -480,7 +480,7 @@ async def recruiter_voice_assist(req: VoiceAssistRequest) -> VoiceAssistResponse
     Intelligent Recruiter AI Voice Assistant handler.
     Answers any specific question about candidates, skill gaps, scores, hiring decisions,
     and market benchmarks accurately. Supports executing Shortlist / Hire / Reject actions.
-    Operates with 100% autonomy without requiring external API keys, while seamlessly
+    Operates with 100% autonomy without requiring external API keys, while directly
     incorporating Azure OpenAI when configured.
     """
     import re

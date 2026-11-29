@@ -294,7 +294,7 @@ COMPANY_WORKPLACE_DATA: Dict[str, Dict[str, Any]] = {
         "work_mode": "Hybrid (Flexible / Project governed)",
         "mode_details": {
             "remote": "Full remote eligibility for specialized AI research and compiler engineers",
-            "hybrid": "2–3 days in office with cutting-edge GPU lab workstations",
+            "hybrid": "2–3 days in office with modern GPU lab workstations",
             "onsite": "5 days on-site across hardware architecture & validation labs"
         },
         "dress_code": "Casual / Be comfortable",
@@ -412,7 +412,7 @@ COMPANY_WORKPLACE_DATA: Dict[str, Dict[str, Any]] = {
         "work_mode": "Hybrid / Remote-Eligible",
         "mode_details": {
             "remote": "Remote eligibility for seasoned software & AI engineers",
-            "hybrid": "Flexible office presence with world-class amenities",
+            "hybrid": "Flexible office presence with comprehensive amenities",
             "onsite": "Hardware and spatial computing lab facilities"
         },
         "dress_code": "Casual",
@@ -451,7 +451,7 @@ def get_greeting_response() -> str:
     """
     Generate strictly a 2-line concise greeting.
     """
-    line1 = "👋 **Welcome to Enterprise Multi-Agent AI Placement Copilot.**"
+    line1 = "**Welcome to Enterprise Multi-Agent AI Placement Copilot.**"
     line2 = "Ask any company amenity question (e.g. *'is there facility of games at ibm for refreshment'*), or type *'similar job companies'* to match your profile."
     return f"{line1}\n{line2}"
 
@@ -568,27 +568,27 @@ def get_company_workplace_answer(company_key: str, topic: str, user_text: str) -
 
     if topic == "games_refreshment":
         line1 = f"{badge}**Yes**, {name} provides dedicated recreation, indoor games, and 24/7 refreshment facilities across its campuses."
-        line2 = f"🎮 **Amenities:** {games_str}; plus multi-cuisine cafeterias and bean-to-cup coffee stations."
+        line2 = f"**Amenities:** {games_str}; plus multi-cuisine cafeterias and bean-to-cup coffee stations."
         return f"{line1}\n{line2}"
 
     elif topic == "food":
         line1 = f"{badge}**Yes**, {name} features multi-vendor food courts, cafeterias, and 24/7 refreshment stations for employees."
-        line2 = f"🍽️ **Dining:** Subsidized breakfast/lunch, artisan coffee bars, regional thalis, and healthy snack micro-kitchens."
+        line2 = f"**Dining:** Subsidized breakfast/lunch, artisan coffee bars, regional thalis, and healthy snack micro-kitchens."
         return f"{line1}\n{line2}"
 
     elif topic == "gym":
         line1 = f"{badge}**Yes**, {name} provides on-campus fitness centers and dedicated employee wellness facilities."
-        line2 = f"🏋️ **Fitness:** Fully-equipped gymnasiums, certified personal trainers, yoga studios, and medical health rooms on-site."
+        line2 = f"**Fitness:** Fully-equipped gymnasiums, certified personal trainers, yoga studios, and medical health rooms on-site."
         return f"{line1}\n{line2}"
 
     elif topic == "work_mode":
         line1 = f"{badge}{name} operates primarily on a **{data['work_mode']}** work model."
-        line2 = f"🏢 **Policy:** Core team sprints require in-office collaboration, with remaining days available for remote work."
+        line2 = f"**Policy:** Core team sprints require in-office collaboration, with remaining days available for remote work."
         return f"{line1}\n{line2}"
 
     elif topic == "dress_code":
         line1 = f"{badge}{name} follows a **{data['dress_code']}** attire policy for engineering floors."
-        line2 = f"👔 **Policy:** Jeans, t-shirts, and sneakers are permitted daily; business formals are reserved for external client visits."
+        line2 = f"**Policy:** Jeans, t-shirts, and sneakers are permitted daily; business formals are reserved for external client visits."
         return f"{line1}\n{line2}"
 
     elif topic == "work_hours":
@@ -597,7 +597,7 @@ def get_company_workplace_answer(company_key: str, topic: str, user_text: str) -
         return f"{line1}\n{line2}"
 
     line1 = f"{badge}**Yes**, {name} operates state-of-the-art technology facilities with hybrid work options ({data['work_mode']})."
-    line2 = f"🏢 **Workplace:** Amenities include {games_str}, cafeterias, and health centers across its major Indian campuses."
+    line2 = f"**Workplace:** Amenities include {games_str}, cafeterias, and health centers across its major Indian campuses."
     return f"{line1}\n{line2}"
 
 
@@ -733,13 +733,13 @@ def recommend_companies_for_resume(
         # Work Mode Display
         mode_details = c_data.get("mode_details", {})
         if mode_target == "remote":
-            mode_display = f"🌐 Online / Remote: {mode_details.get('remote', 'Remote Eligible')}"
+            mode_display = f"Online / Remote: {mode_details.get('remote', 'Remote Eligible')}"
         elif mode_target == "onsite":
-            mode_display = f"📍 Offline / On-Site: {mode_details.get('onsite', '5 Days In-Office')}"
+            mode_display = f"Offline / On-Site: {mode_details.get('onsite', '5 Days In-Office')}"
         elif mode_target == "hybrid":
-            mode_display = f"🏢 Hybrid: {mode_details.get('hybrid', c_data['work_mode'])}"
+            mode_display = f"Hybrid: {mode_details.get('hybrid', c_data['work_mode'])}"
         else:
-            mode_display = f"🏢 Work Mode: {c_data['work_mode']}"
+            mode_display = f"Work Mode: {c_data['work_mode']}"
 
         # Opportunity Type Display
         roles_list = c_data["target_roles"]
@@ -771,10 +771,10 @@ def recommend_companies_for_resume(
     t_lower = (resume_text + " " + user_query).lower()
     is_asking_other = any(k in t_lower for k in ["deeptech", "why only", "same company", "other comp", "different comp", "actively hiring", "live data"])
 
-    header = "### 🏢 Actively Hiring Companies & Verified Live Openings\n\n"
+    header = "### Actively Hiring Companies & Verified Live Openings\n\n"
     if is_asking_other:
         header += (
-            "> 💡 **Verified Multi-Enterprise Catalog:** Below is our live verified hiring directory "
+            "> **Verified Multi-Enterprise Catalog:** Below is our live verified hiring directory "
             "spanning Tier-1 MNCs, Global Capability Centers (GCCs), and AI product companies actively hiring right now across India and globally:\n\n"
         )
     else:
@@ -786,13 +786,13 @@ def recommend_companies_for_resume(
     for r in recs[:6]:
         opp_section = ""
         if r["opp_target"] == "internship":
-            opp_section = f'<p style="font-size:13px; color:#cbd5e1; margin-bottom:5px;">🎓 <strong>Internship Track:</strong> <span style="color:#38bdf8;">{r["intern_info"]}</span></p>'
+            opp_section = f'<p style="font-size:13px; color:#cbd5e1; margin-bottom:5px;"><strong>Internship Track:</strong> <span style="color:#38bdf8;">{r["intern_info"]}</span></p>'
         elif r["opp_target"] == "job":
-            opp_section = f'<p style="font-size:13px; color:#cbd5e1; margin-bottom:5px;">💼 <strong>Full-Time Roles:</strong> <span style="color:#f8fafc;">{", ".join(r["roles"][:2])}</span></p>'
+            opp_section = f'<p style="font-size:13px; color:#cbd5e1; margin-bottom:5px;"><strong>Full-Time Roles:</strong> <span style="color:#f8fafc;">{", ".join(r["roles"][:2])}</span></p>'
         else:
             opp_section = (
-                f'<p style="font-size:13px; color:#cbd5e1; margin-bottom:4px;">💼 <strong>Job:</strong> <span style="color:#f8fafc;">{", ".join(r["roles"][:2])}</span></p>'
-                f'<p style="font-size:13px; color:#cbd5e1; margin-bottom:5px;">🎓 <strong>Internship:</strong> <span style="color:#38bdf8;">{r["intern_info"]}</span></p>'
+                f'<p style="font-size:13px; color:#cbd5e1; margin-bottom:4px;"><strong>Job:</strong> <span style="color:#f8fafc;">{", ".join(r["roles"][:2])}</span></p>'
+                f'<p style="font-size:13px; color:#cbd5e1; margin-bottom:5px;"><strong>Internship:</strong> <span style="color:#38bdf8;">{r["intern_info"]}</span></p>'
             )
 
         card = f"""
@@ -800,15 +800,15 @@ def recommend_companies_for_resume(
   <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
     <div style="display:flex; align-items:center; gap:10px;">
       <img src="{r['logo']}" alt="{r['name']}" style="height:26px; max-width:85px; object-fit:contain; background:#ffffff14; padding:3px 6px; border-radius:6px; border:1px solid rgba(56,189,248,0.25);" />
-      <span style="font-size:15px; font-weight:800; color:#fff;">{r['full_name']}</span>
+      <span style="font-size:15px; font-weight: 500; color:#fff;">{r['full_name']}</span>
     </div>
     <div style="display:flex; gap:6px; align-items:center;">
-      <span style="background:rgba(239,68,68,0.18); border:1px solid #ef4444; color:#f87171; font-weight:800; font-size:11px; padding:2px 7px; border-radius:12px;">🔥 Actively Hiring</span>
-      <span style="background:rgba(16,185,129,0.2); border:1px solid #10b981; color:#10b981; font-weight:800; font-size:11.5px; padding:2px 8px; border-radius:12px;">{r['match_score']}% Match</span>
+      <span style="background:rgba(239,68,68,0.18); border:1px solid #ef4444; color:#f87171; font-weight: 500; font-size:11px; padding:2px 7px; border-radius:12px;">Actively Hiring</span>
+      <span style="background:rgba(16,185,129,0.2); border:1px solid #10b981; color:#10b981; font-weight: 500; font-size:11.5px; padding:2px 8px; border-radius:12px;">{r['match_score']}% Match</span>
     </div>
   </div>
   {opp_section}
-  <p style="font-size:12.5px; color:#94a3b8; margin-bottom:4px;">📍 <strong>Live Campus:</strong> <span style="color:#38bdf8; font-weight:600;">{r['local_campus']}</span></p>
+  <p style="font-size:12.5px; color:#94a3b8; margin-bottom:4px;"><strong>Live Campus:</strong> <span style="color:#38bdf8; font-weight:600;">{r['local_campus']}</span></p>
   <p style="font-size:12.5px; color:#94a3b8; margin-bottom:6px;">{r['mode_display']}</p>
   <div style="font-size:11.5px; color:#a855f7;"><strong>Matched Skills:</strong> {", ".join(r['matched_tags'])}</div>
 </div>
@@ -891,7 +891,7 @@ def get_doubt_clearing_answer(topic: str, query: str, skills: List[str] = None) 
     q_lower = query.lower()
 
     if topic == "resume":
-        return """### 📄 Master ATS & Recruiter-Proof Resume Blueprint
+        return """### Master ATS & Recruiter-Proof Resume Blueprint
 
 Crafting a high-conversion resume for machine learning and software engineering roles requires strict adherence to ATS compliance and quantifiable impact:
 
@@ -915,12 +915,12 @@ Crafting a high-conversion resume for machine learning and software engineering 
 5. **Education:** Degree, College Name, Graduation Year, CGPA (mention if > 7.5/10), relevant coursework (DSA, OS, DBMS).
 
 #### 3. Top ATS Optimization Checklists
-- ✅ Avoid progress bars, rating stars, and icons (ATS cannot parse graphic ratings).
-- ✅ Integrate keywords directly from job descriptions naturally into your project descriptions.
-- ✅ Export strictly as a searchable text PDF (not a flat image or scanned document)."""
+- Avoid progress bars, rating stars, and icons (ATS cannot parse graphic ratings).
+- Integrate keywords directly from job descriptions naturally into your project descriptions.
+- Export strictly as a searchable text PDF (not a flat image or scanned document)."""
 
     elif topic == "interview":
-        return """### 🎯 4-Stage MNC & Product Interview Mastery Playbook
+        return """### 4-Stage MNC & Product Interview Mastery Playbook
 
 To crack technical roles at top tech companies, prepare across these four distinct evaluation phases:
 
@@ -949,7 +949,7 @@ To crack technical roles at top tech companies, prepare across these four distin
   - **R (Result):** Conclude with quantifiable business or technical impact."""
 
     elif topic == "dsa":
-        return """### ⚡ Structured 4-Stage DSA & Problem-Solving Roadmap
+        return """### Structured 4-Stage DSA & Problem-Solving Roadmap
 
 Mastering Data Structures & Algorithms requires pattern recognition rather than memorizing individual problems. Follow this sequential 8-week curriculum:
 
@@ -970,11 +970,11 @@ Mastering Data Structures & Algorithms requires pattern recognition rather than 
 * **Topics:** Graph BFS/DFS, Topological Sort, Dijkstra's Algorithm, 1D & 2D Dynamic Programming.
 * **Key Patterns:** Number of Islands, Course Schedule, 0/1 Knapsack, Coin Change, Longest Increasing Subsequence.
 
-> 💡 **Practice Rule:** Complete the curated **NeetCode 150** or **LeetCode 75**. Solve 2 problems daily with timed sessions (25 mins per Medium problem)."""
+> **Practice Rule:** Complete the curated **NeetCode 150** or **LeetCode 75**. Solve 2 problems daily with timed sessions (25 mins per Medium problem)."""
 
     elif topic == "technical_concepts":
         if "rag" in q_lower or "retrieval" in q_lower:
-            return """### 🧠 Technical Deep-Dive: RAG (Retrieval-Augmented Generation) Architecture
+            return """### Technical Deep-Dive: RAG (Retrieval-Augmented Generation) Architecture
 
 Retrieval-Augmented Generation (RAG) grounds LLM outputs in verified external knowledge to eliminate hallucinations and incorporate private enterprise data:
 
@@ -1003,7 +1003,7 @@ distances, indices = index.search(query_vec, k=1)
 retrieved_evidence = corpus[indices[0][0]]
 ```"""
         elif "supervised" in q_lower or "unsupervised" in q_lower:
-            return """### 🧠 Supervised vs. Unsupervised Machine Learning Explained
+            return """### Supervised vs. Unsupervised Machine Learning Explained
 
 The fundamental difference between Supervised and Unsupervised Learning lies in the presence of labeled ground truth:
 
@@ -1018,7 +1018,7 @@ The fundamental difference between Supervised and Unsupervised Learning lies in 
 * **Supervised Example:** Training an ATS compatibility scoring model where resumes and job descriptions have known human recruiter match scores.
 * **Unsupervised Example:** Clustering 50,000 applicant resumes into skill domains (NLP, Computer Vision, Cloud DevOps) without predefined category labels."""
         else:
-            return """### 🧠 Enterprise Machine Learning & AI Concepts Deep-Dive
+            return """### Enterprise Machine Learning & AI Concepts Deep-Dive
 
 Modern applied artificial intelligence systems combine foundational statistical modeling, transformer architectures, and multi-agent coordination:
 
@@ -1035,7 +1035,7 @@ Modern applied artificial intelligence systems combine foundational statistical 
    - Rather than relying on a single monolithic prompt, enterprise systems decompose complex goals across specialized agents (e.g., Orchestrator, Research, NLP, ML Scorer, RAG, Evaluator) with state checkpointing and guardrails."""
 
     else:  # career_guidance
-        return """### 🚀 90-Day Enterprise Placement & Career Transition Action Plan
+        return """### 90-Day Enterprise Placement & Career Transition Action Plan
 
 Follow this structured roadmap to land competitive software engineering or AI/ML roles:
 
@@ -1102,37 +1102,37 @@ def get_placement_guide(category: str) -> str:
     if category == "ibm":
         badge = f'<span style="display:inline-flex; align-items:center; gap:6px; background:#ffffff14; padding:2px 8px; border-radius:6px; border:1px solid rgba(56,189,248,0.3); vertical-align:middle; margin-right:8px;"><img src="{COMPANY_LOGOS["ibm"]}" alt="IBM" style="height:18px; max-width:60px;" /><strong style="color:#fff; font-size:13px;">IBM</strong></span>'
         line1 = f"{badge}**Selection Pattern:** Cognify game assessment + CodeKnack coding round (Python/Java) + Technical Interview (Associate System Engineer: ₹4.5–₹9.0 LPA)."
-        line2 = f"🎯 **Key Syllabus:** Arrays, Strings, HashMaps, OOP design, and SQL Joins (Eligibility: 60%+ in B.Tech/MCA)."
+        line2 = f"**Key Syllabus:** Arrays, Strings, HashMaps, OOP design, and SQL Joins (Eligibility: 60%+ in B.Tech/MCA)."
         return f"{line1}\n{line2}"
 
     elif category == "infosys":
         badge = f'<span style="display:inline-flex; align-items:center; gap:6px; background:#ffffff14; padding:2px 8px; border-radius:6px; border:1px solid rgba(56,189,248,0.3); vertical-align:middle; margin-right:8px;"><img src="{COMPANY_LOGOS["infosys"]}" alt="Infosys" style="height:18px; max-width:60px;" /><strong style="color:#fff; font-size:13px;">Infosys</strong></span>'
         line1 = f"{badge}**Selection Pattern:** InfyTQ / HackWithInfy coding rounds for Specialist Programmer (₹9.5 LPA) & Digital Specialist (₹6.5 LPA)."
-        line2 = f"🎯 **Key Syllabus:** Java/Python DSA, Dynamic Programming, Graphs, DBMS Normalization, and OOPs concepts."
+        line2 = f"**Key Syllabus:** Java/Python DSA, Dynamic Programming, Graphs, DBMS Normalization, and OOPs concepts."
         return f"{line1}\n{line2}"
 
     elif category == "tcs":
         badge = f'<span style="display:inline-flex; align-items:center; gap:6px; background:#ffffff14; padding:2px 8px; border-radius:6px; border:1px solid rgba(56,189,248,0.3); vertical-align:middle; margin-right:8px;"><img src="{COMPANY_LOGOS["tcs"]}" alt="TCS" style="height:18px; max-width:60px;" /><strong style="color:#fff; font-size:13px;">TCS</strong></span>'
         line1 = f"{badge}**Selection Pattern:** TCS National Qualifier Test (NQT) with Foundation & Advanced Coding for TCS Prime (₹9–₹11.5 LPA)."
-        line2 = f"🎯 **Key Syllabus:** Quantitative Aptitude, LeetCode Easy-Medium DSA in C++/Java/Python, and Relational SQL."
+        line2 = f"**Key Syllabus:** Quantitative Aptitude, LeetCode Easy-Medium DSA in C++/Java/Python, and Relational SQL."
         return f"{line1}\n{line2}"
 
     elif category == "google":
         badge = f'<span style="display:inline-flex; align-items:center; gap:6px; background:#ffffff14; padding:2px 8px; border-radius:6px; border:1px solid rgba(56,189,248,0.3); vertical-align:middle; margin-right:8px;"><img src="{COMPANY_LOGOS["google"]}" alt="Google" style="height:18px; max-width:60px;" /><strong style="color:#fff; font-size:13px;">Google</strong></span>'
         line1 = f"{badge}**Selection Pattern:** Online Assessment + 3 Technical DSA rounds + Googleyness leadership interview (L3 SDE: ₹18–₹32 LPA)."
-        line2 = f"🎯 **Key Syllabus:** Advanced Graphs, Trees, Dynamic Programming, and Big-O space/time optimization in C++ or Python."
+        line2 = f"**Key Syllabus:** Advanced Graphs, Trees, Dynamic Programming, and Big-O space/time optimization in C++ or Python."
         return f"{line1}\n{line2}"
 
     elif category == "microsoft":
         badge = f'<span style="display:inline-flex; align-items:center; gap:6px; background:#ffffff14; padding:2px 8px; border-radius:6px; border:1px solid rgba(56,189,248,0.3); vertical-align:middle; margin-right:8px;"><img src="{COMPANY_LOGOS["microsoft"]}" alt="Microsoft" style="height:18px; max-width:60px;" /><strong style="color:#fff; font-size:13px;">Microsoft</strong></span>'
         line1 = f"{badge}**Selection Pattern:** Codility Online Assessment + 3 Technical problem-solving rounds + As-Appropriate (AA) interview (SDE: ₹16–₹28 LPA)."
-        line2 = f"🎯 **Key Syllabus:** Trees, Graphs, Low-Level System Design (LLD/OOP), and production code debugging in C++ or Java."
+        line2 = f"**Key Syllabus:** Trees, Graphs, Low-Level System Design (LLD/OOP), and production code debugging in C++ or Java."
         return f"{line1}\n{line2}"
 
     elif category == "amazon":
         badge = f'<span style="display:inline-flex; align-items:center; gap:6px; background:#ffffff14; padding:2px 8px; border-radius:6px; border:1px solid rgba(56,189,248,0.3); vertical-align:middle; margin-right:8px;"><img src="{COMPANY_LOGOS["amazon"]}" alt="Amazon" style="height:18px; max-width:60px;" /><strong style="color:#fff; font-size:13px;">Amazon</strong></span>'
         line1 = f"{badge}**Selection Pattern:** Online Assessment (OA) + 3-4 live technical coding rounds (SDE 1: ₹18–₹30 LPA)."
-        line2 = f"🎯 **Key Syllabus:** Trees, Heaps, Graphs, OOP system design, plus concrete behavioral examples for Amazon's 16 Leadership Principles."
+        line2 = f"**Key Syllabus:** Trees, Heaps, Graphs, OOP system design, plus concrete behavioral examples for Amazon's 16 Leadership Principles."
         return f"{line1}\n{line2}"
 
     elif category == "ibm_infosys":
@@ -1142,6 +1142,6 @@ def get_placement_guide(category: str) -> str:
         line2 = f"{badge_infy}**Infosys Pattern:** InfyTQ / HackWithInfy competitive programming (SP: ₹9.5 LPA & DSE: ₹6.5 LPA) | Key Syllabus: Dynamic Programming, Graphs, DBMS, and Java/Python."
         return f"{line1}\n{line2}"
 
-    line1 = "🎯 **Top MNC Placement Criteria:** Online coding assessment + 2 Technical DSA rounds + 1 Managerial/HR discussion."
-    line2 = "💡 **Key Focus:** Mastery in one core language (Java or Python), fundamental Data Structures, and Relational SQL."
+    line1 = "**Top MNC Placement Criteria:** Online coding assessment + 2 Technical DSA rounds + 1 Managerial/HR discussion."
+    line2 = "**Key Focus:** Mastery in one core language (Java or Python), fundamental Data Structures, and Relational SQL."
     return f"{line1}\n{line2}"

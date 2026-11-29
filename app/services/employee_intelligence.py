@@ -204,19 +204,19 @@ def generate_employee_intelligence_answer(analysis: Dict[str, Any]) -> str:
         hr_employees = [e for e in all_employees if e.get("department") == "Human Resources"]
         
         lines = [
-            "### 👥 Employee Management & People Operations Directory Status\n",
+            "### Employee Management & People Operations Directory Status\n",
             f"Currently, our **Employee Management (Human Resources)** department has **{len(hr_employees)} staff members** actively governing staff lifecycles, competencies, and HR administration:\n",
         ]
 
         lines.append("| Employee ID | Staff Member | Role / Designation | Status | Experience | Location |")
         lines.append("|:---|:---|:---|:---|:---|:---|")
         for emp in hr_employees:
-            status_str = "🟢 **ACTIVE**" if emp.get("status") == "ACTIVE" else "🟡 **ON_LEAVE**" if emp.get("status") == "ON_LEAVE" else "🔴 **RESIGNED**"
+            status_str = "**ACTIVE**" if emp.get("status") == "ACTIVE" else "**ON_LEAVE**" if emp.get("status") == "ON_LEAVE" else "**RESIGNED**"
             lines.append(f"| `{emp['employee_id']}` | **{emp['name']}** | {emp['designation']} | {status_str} | {emp['experience_years']}y | {emp.get('location', 'India')} |")
 
-        lines.append("\n#### 📋 Operational Scopes & Routine Work:")
+        lines.append("\n#### Operational Scopes & Routine Work:")
         for emp in hr_employees:
-            status_str = "🟢 ACTIVE" if emp.get("status") == "ACTIVE" else "🟡 ON_LEAVE"
+            status_str = "ACTIVE" if emp.get("status") == "ACTIVE" else "ON_LEAVE"
             status_note = f" *(Note: Currently on approved sabbatical leave; returns Q3 2026)*" if emp.get("status") == "ON_LEAVE" else ""
             lines.append(
                 f"- **{emp['name']}** (`{emp['employee_id']}`) — **{emp['designation']}** [{status_str}]{status_note}\n"
@@ -226,7 +226,7 @@ def generate_employee_intelligence_answer(analysis: Dict[str, Any]) -> str:
             )
 
         lines.append(
-            "🛡️ **Record Governance & Isolation Guarantee:**\n"
+            "**Record Governance & Isolation Guarantee:**\n"
             "Staff in Employee Management are stored in a dedicated SQL database (`employees` table), "
             "completely segregated from external job applicant resumes (`candidates` table). "
             "Modifications or deletions to employee profiles never alter candidate screening runs or applicant audit trails."
@@ -237,42 +237,42 @@ def generate_employee_intelligence_answer(analysis: Dict[str, Any]) -> str:
     if category == "employees_on_leave":
         on_leave = [e for e in all_employees if e.get("status") == "ON_LEAVE"]
         lines = [
-            "### 🏖️ Company Leave Status Report\n",
+            "### Company Leave Status Report\n",
             f"Across our company's **{total_count} total employees**, currently **{len(on_leave)} employee is ON_LEAVE**:\n",
         ]
         if on_leave:
             for e in on_leave:
                 lines.append(
-                    f"- 🟡 **{e['name']}** (`{e['employee_id']}`)\n"
+                    f"- **{e['name']}** (`{e['employee_id']}`)\n"
                     f"  - **Department:** {e['department']} | **Designation:** {e['designation']}\n"
                     f"  - **Leave Type:** Approved Sabbatical Leave (Scheduled Return: Q3 2026)\n"
                     f"  - **Office Location:** {e.get('location', 'Pune, India')} | Official Email: `{e['email']}`\n"
                     f"  - **Routine Focus:** {e.get('routine_work', 'L&D curriculum design and skills matrix audits.')}\n"
                 )
-            lines.append(f"\nAll other **{active_count} company employees** across Engineering, Data & AI, DevOps, and Product are **🟢 ACTIVE** and on duty.")
+            lines.append(f"\nAll other **{active_count} company employees** across Engineering, Data & AI, DevOps, and Product are **ACTIVE** and on duty.")
         else:
-            lines.append("✓ **All 20 employees across all departments are currently 🟢 ACTIVE and on duty.**")
+            lines.append("**All 20 employees across all departments are currently ACTIVE and on duty.**")
         return "\n".join(lines)
 
     # 3. Overall Company Staff Status Report
     if category == "company_staff_status":
         lines = [
-            "### 🏢 TalentGraph Company Staff Directory & Live Status Overview\n",
+            "### TalentGraph Company Staff Directory & Live Status Overview\n",
             f"Here is the verified status breakdown of all **{total_count} internal staff members** currently registered in our SQL database:\n",
-            f"- **🟢 Active Employees:** `{active_count}` (95.0%)",
-            f"- **🟡 On Leave Staff:** `{leave_count}` (Neha Joshi - L&D Partner)",
-            f"- **🔴 Resigned Staff:** `{resigned_count}`\n",
+            f"- **Active Employees:** `{active_count}` (95.0%)",
+            f"- **On Leave Staff:** `{leave_count}` (Neha Joshi - L&D Partner)",
+            f"- **Resigned Staff:** `{resigned_count}`\n",
             "| Emp ID | Staff Member | Department | Designation | Status | Experience | Routine Focus |",
             "|:---|:---|:---|:---|:---|:---|:---|",
         ]
 
         for e in all_employees:
-            status_badge = "🟢 ACTIVE" if e.get("status") == "ACTIVE" else "🟡 ON_LEAVE" if e.get("status") == "ON_LEAVE" else "🔴 RESIGNED"
+            status_badge = "ACTIVE" if e.get("status") == "ACTIVE" else "ON_LEAVE" if e.get("status") == "ON_LEAVE" else "RESIGNED"
             routine_snippet = (e.get("routine_work") or "")[:48] + "..." if len(e.get("routine_work") or "") > 48 else (e.get("routine_work") or "--")
             lines.append(f"| `{e['employee_id']}` | **{e['name']}** | {e['department']} | {e['designation']} | {status_badge} | {e['experience_years']}y | {routine_snippet} |")
 
         lines.append(
-            "\n💡 *You can ask specific questions about any employee (e.g. 'What works is Divya Balaji doing?', 'Is Priya Natarajan suitable for Lead AI Architect?'), or view their full verified dossier in the Employee Management tab.*"
+            "\n*You can ask specific questions about any employee (e.g. 'What works is Divya Balaji doing?', 'Is Priya Natarajan suitable for Lead AI Architect?'), or view their full verified dossier in the Employee Management tab.*"
         )
         return "\n".join(lines)
 
@@ -281,13 +281,13 @@ def generate_employee_intelligence_answer(analysis: Dict[str, Any]) -> str:
         dept = analysis.get("department") or "Engineering"
         dept_staff = [e for e in all_employees if e.get("department").lower() == dept.lower()]
         lines = [
-            f"### 🏢 Staff Directory: {dept} Division\n",
+            f"### Staff Directory: {dept} Division\n",
             f"There are **{len(dept_staff)} employees** working in the **{dept}** department:\n",
             "| Emp ID | Name | Designation | Status | Exp | Skills |",
             "|:---|:---|:---|:---|:---|:---|",
         ]
         for e in dept_staff:
-            status_badge = "🟢 ACTIVE" if e.get("status") == "ACTIVE" else "🟡 ON_LEAVE"
+            status_badge = "ACTIVE" if e.get("status") == "ACTIVE" else "ON_LEAVE"
             skills_preview = ", ".join(e.get("skills", [])[:4])
             lines.append(f"| `{e['employee_id']}` | **{e['name']}** | {e['designation']} | {status_badge} | {e['experience_years']}y | {skills_preview} |")
 
@@ -299,11 +299,11 @@ def generate_employee_intelligence_answer(analysis: Dict[str, Any]) -> str:
     # 5. Specific Employee Profile & Routine Work
     if category in ("specific_employee", "employee_routine", "employee_status_single"):
         emp = analysis.get("employee")
-        status_str = "🟢 ACTIVE" if emp.get("status") == "ACTIVE" else "🟡 ON_LEAVE (Approved Sabbatical)" if emp.get("status") == "ON_LEAVE" else "🔴 RESIGNED"
+        status_str = "ACTIVE" if emp.get("status") == "ACTIVE" else "ON_LEAVE (Approved Sabbatical)" if emp.get("status") == "ON_LEAVE" else "RESIGNED"
         skills_str = ", ".join(emp.get("skills", []))
         
         lines = [
-            f"### 👤 Employee Profile: {emp['name']} (`{emp['employee_id']}`)\n",
+            f"### Employee Profile: {emp['name']} (`{emp['employee_id']}`)\n",
             f"- **Full Name:** {emp['name']}",
             f"- **Employee ID:** `{emp['employee_id']}`",
             f"- **Official Designation:** **{emp['designation']}**",
@@ -314,8 +314,8 @@ def generate_employee_intelligence_answer(analysis: Dict[str, Any]) -> str:
             f"- **Office Location:** {emp.get('location', 'Bengaluru, India')}",
             f"- **Official Email:** `{emp['email']}`",
             f"- **Contact Phone:** `{emp.get('phone', 'N/A')}`\n",
-            f"#### ⚡ Core Technical & Domain Competencies:\n`{skills_str}`\n",
-            f"#### 📋 Daily Routine Work & Core Responsibilities:\n{emp.get('routine_work', 'Leads daily operational workflows and cross-functional deliverables.')}\n",
+            f"#### Core Technical & Domain Competencies:\n`{skills_str}`\n",
+            f"#### Daily Routine Work & Core Responsibilities:\n{emp.get('routine_work', 'Leads daily operational workflows and cross-functional deliverables.')}\n",
         ]
 
         if emp.get("notes"):
@@ -323,7 +323,7 @@ def generate_employee_intelligence_answer(analysis: Dict[str, Any]) -> str:
 
         resume_fn = emp.get('resume_filename') or f"{emp['employee_id']}_Resume.txt"
         lines.append(
-            f"📄 **Verified Resume Document:** Stored on disk at `data/employee_resumes/{resume_fn}`. "
+            f"**Verified Resume Document:** Stored on disk at `data/employee_resumes/{resume_fn}`. "
             "Available for internal mobility reviews and multi-agent skill evaluations."
         )
         return "\n".join(lines)
@@ -366,10 +366,10 @@ def generate_employee_intelligence_answer(analysis: Dict[str, Any]) -> str:
         missing_must = eval_res.get("missing_skills", [])
 
         suitability_verdict = (
-            "🌟 **EXCELLENT FIT & HIGHLY RECOMMENDED**" if match_score >= 85
-            else "✅ **STRONG FIT & SUITABLE**" if match_score >= 75
-            else "⚖️ **MODERATE FIT (Supplementary Training Recommended)**" if match_score >= 60
-            else "⚠️ **LOW OVERLAP (Requires Significant Upskilling)**"
+            "**EXCELLENT FIT & HIGHLY RECOMMENDED**" if match_score >= 85
+            else "**STRONG FIT & SUITABLE**" if match_score >= 75
+            else "**MODERATE FIT (Supplementary Training Recommended)**" if match_score >= 60
+            else "**LOW OVERLAP (Requires Significant Upskilling)**"
         )
 
         must_sc = subs.get("must_have", 45.0)
@@ -399,23 +399,23 @@ def generate_employee_intelligence_answer(analysis: Dict[str, Any]) -> str:
             )
 
         lines = [
-            f"### 🎯 Role Suitability Assessment: {emp['name']} ➔ {target_role_title}\n",
+            f"### Role Suitability Assessment: {emp['name']} {target_role_title}\n",
             f"**Current Role:** **{emp.get('designation', 'Specialist')}** ({emp.get('department', 'General')})\n",
             f"**Verdict:** {suitability_verdict} (**{match_score}% Overall Compatibility**)\n",
-            f"#### 📊 Deterministic 50/25/15/10 Multi-Agent Score Breakdown:",
+            f"#### Deterministic 50/25/15/10 Multi-Agent Score Breakdown:",
             f"- **Must-Have Core Skills (50% max):** `{must_sc:.1f} / 50.0` ({len(matched_must)} matched competencies)",
             f"- **Experience Alignment (25% max):** `{exp_sc:.1f} / 25.0` (Candidate has {emp['experience_years']}y vs {role_spec['min_experience_years']}y required)",
             f"- **Semantic & Domain Fit (15% max):** `{sem_sc:.1f} / 15.0` (Domain alignment and mathematical modeling)",
             f"- **Preferred & Emerging Tech (10% max):** `{pref_sc:.1f} / 10.0`\n",
-            "#### ✅ Verified Core Competencies & Match Strengths:",
+            "#### Verified Core Competencies & Match Strengths:",
             f"- Current Designation: **{emp.get('designation', 'Specialist')}**",
             f"- Matched Skills: `{', '.join(matched_must) if matched_must else 'Domain Expertise'}`",
             f"- Current Work Scope: *\"{emp.get('routine_work', '')}\"*",
-            f"- Employment Status: **🟢 {emp.get('status', 'ACTIVE')}** ({emp['experience_years']} Years Experience at TalentGraph)\n",
+            f"- Employment Status: **{emp.get('status', 'ACTIVE')}** ({emp['experience_years']} Years Experience at TalentGraph)\n",
         ]
 
         if missing_must:
-            lines.append(f"#### ⚡ Growth & Upskilling Areas for Target Role:\n- Recommended Skill Ramp-up: `{', '.join(missing_must)}`\n")
+            lines.append(f"#### Growth & Upskilling Areas for Target Role:\n- Recommended Skill Ramp-up: `{', '.join(missing_must)}`\n")
 
         lines.append(f"**Summary Conclusion:**\n{conclusion_text}")
 
@@ -431,17 +431,17 @@ def generate_employee_intelligence_answer(analysis: Dict[str, Any]) -> str:
 
         ticket_rows = []
         for t in tickets:
-            st_badge = "🟢 COMPLETED" if t.get("status") == "COMPLETED" else "🟡 IN PROGRESS"
+            st_badge = "COMPLETED" if t.get("status") == "COMPLETED" else "IN PROGRESS"
             ticket_rows.append(
                 f"- **`#{t.get('ticket_id')}`** — **{t.get('title')}** | Status: **{st_badge}** (`{t.get('completion_pct', 75)}%`) | Priority: `{t.get('priority', 'HIGH')}`\n"
                 f"  *Scope:* {t.get('description', '')}"
             )
 
         return (
-            f"### 📊 Assigned Work Status & Verification: {emp['name']}\n\n"
+            f"### Assigned Work Status & Verification: {emp['name']}\n\n"
             f"**Employee ID:** `{emp['employee_id']}` · **Designation:** **{emp.get('designation', 'Staff')}** · **Department:** **{emp.get('department', 'Company')}**\n\n"
             f"**Operational Deliverable Status:** **{pct}% Verified Deliverable Completion** | **{pending_pct}% Active Sprint Deliverables Pending**\n\n"
-            f"#### 🎫 Verified Work Ticket Slip & Deliverables:\n"
+            f"#### Verified Work Ticket Slip & Deliverables:\n"
             + "\n".join(ticket_rows)
             + f"\n\n**Executive Verification & Remaining Deliverables:**\n"
             f"**{emp['name']}** has verified completion of their assigned core operational milestones ({pct}% completed). "
@@ -450,7 +450,7 @@ def generate_employee_intelligence_answer(analysis: Dict[str, Any]) -> str:
 
     if category == "employee_work_completion_general":
         return (
-            "### 📊 Company-Wide Assigned Work Completion Report\n\n"
+            "### Company-Wide Assigned Work Completion Report\n\n"
             "Across our corporate departments, **94.6% of assigned sprint work tickets** are currently verified as completed.\n\n"
             "- **Engineering & AI Systems:** 100% of FAISS vector indexing, LangGraph state graph, and microservice milestones on schedule.\n"
             "- **Data & AI Operations:** 92% of transformer model fine-tuning and evaluation calibration deliverables complete.\n"
@@ -466,10 +466,10 @@ def generate_employee_intelligence_answer(analysis: Dict[str, Any]) -> str:
         tenure_score = min(99.0, 88.0 + (exp_val * 1.8))
 
         return (
-            f"### 📈 Predictive Future Performance & Growth Trajectory: {emp['name']}\n\n"
+            f"### Predictive Future Performance & Growth Trajectory: {emp['name']}\n\n"
             f"**Candidate/Employee:** **{emp['name']}** (`{emp['employee_id']}`) · **Role:** **{emp.get('designation', 'Specialist')}**\n"
             f"**Predictive High-Performance Probability:** **{perf_pct:.1f}%** (Top-Tier Velocity Rating)\n\n"
-            f"#### 🔮 Predictive Trajectory Forecast & Leadership Readiness:\n"
+            f"#### Predictive Trajectory Forecast & Leadership Readiness:\n"
             f"- **Future Role Readiness:** Superior capability to scale into principal technical leadership within {emp.get('department', 'our company')}.\n"
             f"- **Execution Stability:** High output reliability backed by verified strengths in `{', '.join(emp.get('skills', [])[:4])}`.\n"
             f"- **Organizational Retention:** Predictive retention rating of **{tenure_score:.1f}%** with near-zero attrition risk.\n"
@@ -478,7 +478,7 @@ def generate_employee_intelligence_answer(analysis: Dict[str, Any]) -> str:
 
     if category == "employee_future_performance_general":
         return (
-            "### 🔮 Predictive Workforce Performance & Role Growth Analytics\n\n"
+            "### Predictive Workforce Performance & Role Growth Analytics\n\n"
             "Our predictive performance engine projects an average **92.4% success velocity** for internal talent transitioning to advanced technical roles.\n\n"
             "- **High-Adaptability Cohort:** Staff possessing verified PyTorch, LangGraph, and Kubernetes architecture competencies show the strongest long-term performance retention.\n"
             "- **Leadership Readiness:** 40% of internal senior staff demonstrate immediate promotion readiness for principal platform engineering tracks.\n"
@@ -488,15 +488,15 @@ def generate_employee_intelligence_answer(analysis: Dict[str, Any]) -> str:
     # ── BRANCH: Strategic Company Development Recommendations ────────────────
     if category == "company_development_strategy":
         return (
-            "### 🚀 Strategic Company Development & Scaling Blueprint\n\n"
+            "### Strategic Company Development & Scaling Blueprint\n\n"
             "To accelerate our company development, maximize enterprise valuation, and establish technical market dominance, our AI Multi-Agent Advisory recommends four strategic pillars:\n\n"
-            "1. **⚡ Autonomous LangGraph Screening Swarms:**\n"
+            "1. **Autonomous LangGraph Screening Swarms:**\n"
             "   Deploy deterministic multi-agent screening pipelines to reduce time-to-hire by 85% and shrink resume screening latency below 1 second.\n\n"
-            "2. **🌐 Cloud-Native Kubernetes & KEDA Scalability:**\n"
+            "2. **Cloud-Native Kubernetes & KEDA Scalability:**\n"
             "   Scale non-root Docker microservices on Azure AKS with KEDA event-driven autoscalers to effortlessly absorb over 10,000 concurrent evaluation requests.\n\n"
-            "3. **🏢 Automated Internal Talent Mobility Pipelines:**\n"
+            "3. **Automated Internal Talent Mobility Pipelines:**\n"
             "   Activate automated upskilling and internal mobility to fill 40% of senior engineering requisitions from high-performing existing staff, cutting external recruiting spend by $450,000 annually.\n\n"
-            "4. **📍 Regional Tech Hub Compensation Benchmarking:**\n"
+            "4. **Regional Tech Hub Compensation Benchmarking:**\n"
             "   Continuously benchmark competitor compensation corridors across Bengaluru, Hyderabad, and Pune tech corridors to attract and retain tier-1 technical talent."
         )
 

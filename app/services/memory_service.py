@@ -243,7 +243,7 @@ class AdvancedMemoryEngine:
                 ],
                 "troubleshooting_ideas": [
                     "Azure OpenAI rate limit 429 throttling: Implement exponential backoff with jitter and configure multi-deployment load balancing across East US and West Europe.",
-                    "Connecting TalentGraph to Azure Copilot: Export LangGraph agents as OpenAPI 3.0 tool endpoints for seamless consumption by Microsoft 365 Copilot or custom Azure Copilot agents.",
+                    "Connecting TalentGraph to Azure Copilot: Export LangGraph agents as OpenAPI 3.0 tool endpoints for direct consumption by Microsoft 365 Copilot or custom Azure Copilot agents.",
                 ],
             },
         }
@@ -322,19 +322,19 @@ class AdvancedMemoryEngine:
         )
 
         detailed_markdown = (
-            f"### 🏆 Candidate Cohort Comparative Performance Analysis\n\n"
+            f"### Candidate Cohort Comparative Performance Analysis\n\n"
             f"Our multi-agent evaluation evaluated {len(sorted_cands)} candidates using the deterministic **50/25/15/10 scoring engine**:\n\n"
-            f"#### 🥇 Best Performer: **{best.name}** ({best_score:.1f}% Match)\n"
+            f"#### Best Performer: **{best.name}** ({best_score:.1f}% Match)\n"
             f"- **Rank:** #1 in Cohort\n"
             f"- **Experience:** {getattr(best, 'experience_years', 6.0)} Years\n"
             f"- **Core Strengths:** {best_skills}\n"
             f"- **Recruiter Recommendation:** **OFFER EXTENDED** — Demonstrates complete production mastery.\n\n"
-            f"#### ⚠️ Lowest / Worst Performer: **{worst.name}** ({worst_score:.1f}% Match)\n"
+            f"#### Lowest / Worst Performer: **{worst.name}** ({worst_score:.1f}% Match)\n"
             f"- **Rank:** #{len(sorted_cands)} in Cohort\n"
             f"- **Experience:** {getattr(worst, 'experience_years', 3.0)} Years\n"
             f"- **Key Gaps:** {worst_gaps or 'Lacks advanced production prerequisites'}\n"
             f"- **Recruiter Recommendation:** **HOLD / REQUIRE UPSKILLING** — Missing must-have competencies for Senior role.\n\n"
-            f"#### 📊 Full Ranked Leaderboard:\n\n"
+            f"#### Full Ranked Leaderboard:\n\n"
             f"| Rank | Candidate | Compatibility Score | Experience | Key Strengths | Primary Gaps |\n"
             f"| :--- | :--- | :---: | :---: | :--- | :--- |\n"
         )
@@ -433,14 +433,14 @@ class AdvancedMemoryEngine:
         )
 
         markdown_text = (
-            f"### 💡 Architectural & Operational Solutions for Problem: *\"{problem_query}\"*\n\n"
+            f"### Architectural & Operational Solutions for Problem: *\"{problem_query}\"*\n\n"
             f"Our multi-agent system evaluated this problem against enterprise engineering and recruitment patterns:\n\n"
         )
         for idea in ideas:
-            markdown_text += f"#### ⚡ {idea['title']}\n{idea['details']}\n\n"
+            markdown_text += f"#### {idea['title']}\n{idea['details']}\n\n"
 
         markdown_text += (
-            "#### 🛠️ Recommended Cloud & Container Architecture Blueprint:\n"
+            "#### Recommended Cloud & Container Architecture Blueprint:\n"
             "```text\n"
             "[Client UI / Voice HUD]\n"
             "        │ (HTTPS / WebSocket / SSE)\n"

@@ -35,7 +35,7 @@ async def get_current_user(
     """
     Extract current authenticated user.
     If a Bearer token is provided, decodes the JWT and validates tenant consistency.
-    If no token is supplied, returns a default tenant-scoped recruiter user for seamless local development.
+    If no token is supplied, returns a default tenant-scoped recruiter user for direct local development.
     """
     if credentials and credentials.credentials:
         payload = decode_access_token(credentials.credentials)

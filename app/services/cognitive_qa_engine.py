@@ -9,7 +9,7 @@ Provides advanced intelligence for both the AI Voice Assistant and AI Chat:
 4. Future job suitability and HR career ideas based on performance and domain analysis.
 5. Dynamic comparative candidate analysis.
 6. Multi-domain jobs and internships with Live Co-Active Hiring guidance.
-7. Seamless Azure OpenAI / Gemini / OpenAI LLM integration with contextual grounding.
+7. Direct Azure OpenAI / Gemini / OpenAI LLM integration with contextual grounding.
 """
 
 from __future__ import annotations
@@ -174,7 +174,7 @@ class CognitiveHRService:
                 "experience_req": "5+ Years",
                 "stipend_or_ctc": "₹28,00,000 - ₹42,00,000",
                 "openings": 4,
-                "status": "🟢 Live Co-Active Hiring",
+                "status": "Live Co-Active Hiring",
             },
             "Lead Data Scientist": {
                 "domain": "data_scientist",
@@ -182,7 +182,7 @@ class CognitiveHRService:
                 "experience_req": "4+ Years",
                 "stipend_or_ctc": "₹24,00,000 - ₹38,00,000",
                 "openings": 3,
-                "status": "🟢 Live Co-Active Hiring",
+                "status": "Live Co-Active Hiring",
             },
             "Staff Cloud Infrastructure & DevOps Architect": {
                 "domain": "cloud_devops",
@@ -190,7 +190,7 @@ class CognitiveHRService:
                 "experience_req": "6+ Years",
                 "stipend_or_ctc": "₹32,00,000 - ₹50,00,000",
                 "openings": 2,
-                "status": "🟢 Live Co-Active Hiring",
+                "status": "Live Co-Active Hiring",
             },
             "Full-Stack AI Application Engineer": {
                 "domain": "software_engineer",
@@ -198,7 +198,7 @@ class CognitiveHRService:
                 "experience_req": "3+ Years",
                 "stipend_or_ctc": "₹20,00,000 - ₹34,00,000",
                 "openings": 5,
-                "status": "🟢 Live Co-Active Hiring",
+                "status": "Live Co-Active Hiring",
             },
             "Generative AI & Autonomous Agent Research Intern": {
                 "domain": "genai_internship",
@@ -206,7 +206,7 @@ class CognitiveHRService:
                 "experience_req": "Pre-Final / Final Year Students (PPO Track)",
                 "stipend_or_ctc": "₹1,10,000 / month (Paid Campus Internship + Full PPO Option)",
                 "openings": 8,
-                "status": "🎓 Live Co-Active Campus Hiring",
+                "status": "Live Co-Active Campus Hiring",
             },
             "Applied Data Science & Machine Learning Intern": {
                 "domain": "datascience_internship",
@@ -214,7 +214,7 @@ class CognitiveHRService:
                 "experience_req": "Graduating Cohorts (B.Tech / M.Tech / MS)",
                 "stipend_or_ctc": "₹85,00,00 / month (Paid Internship)",
                 "openings": 6,
-                "status": "🎓 Live Co-Active Campus Hiring",
+                "status": "Live Co-Active Campus Hiring",
             },
         }
 

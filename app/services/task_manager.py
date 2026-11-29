@@ -712,10 +712,10 @@ class TaskManager:
 
                     if not target_entity and unknown_candidate_query:
                         final_text = (
-                            f"### ⚠️ Candidate / Employee Not Found\n\n"
+                            f"### Candidate / Employee Not Found\n\n"
                             f"There is no candidate or employee registered in our system with the name **'{unknown_candidate_query}'**.\n\n"
                             f"TalentGraph does not assume or default to other candidates (such as Dr. Sarah Lin or generic AI engineers) when a specific person is requested.\n\n"
-                            f"💡 **Recommended Next Step:**\n"
+                            f"**Recommended Next Step:**\n"
                             f"- Check the spelling of the name.\n"
                             f"- Or upload their resume document (PDF, DOCX, or TXT) in the **Batch Talent Ranking** tab to screen, parse, and benchmark them against active corporate roles."
                         )
@@ -813,10 +813,10 @@ class TaskManager:
                             job_title=active_job_title,
                         )
                         final_text = (
-                            f"### 🛡️ Executive HR Decision: **{ret_eval['verdict']}**\n\n"
+                            f"### Executive HR Decision: **{ret_eval['verdict']}**\n\n"
                             f"**Regarding your inquiry:** *\"{user_message}\"*\n\n"
                             f"{ret_eval['speech_text']}\n\n"
-                            f"#### 🏛️ HR Retention Analysis & Recovery Protocol:\n"
+                            f"#### HR Retention Analysis & Recovery Protocol:\n"
                             f"- **Recommended Action:** `{ret_eval['decision']}`\n"
                             f"- **DPDP & SOC2 Compliance Policy:** {ret_eval['recovery_policy']}\n"
                             f"- **Human-in-the-Loop Governance:** TalentGraph never auto-deletes candidate records. "
@@ -833,15 +833,15 @@ class TaskManager:
                             employee_list=emp_list,
                         )
                         final_text = (
-                            f"### 📋 Verified Work Slip & Deliverables: **{work_res['entity_name']}**\n\n"
+                            f"### Verified Work Slip & Deliverables: **{work_res['entity_name']}**\n\n"
                             f"**Role & Department:** {work_res['role']} ({work_res['department']})\n\n"
-                            f"#### ✅ 1. Particular Work Completed:\n"
+                            f"#### 1. Particular Work Completed:\n"
                             f"{work_res['work_completed']}\n\n"
                             f"#### ⏳ 2. Still Pending Work & Open Milestones:\n"
                             f"{work_res['pending_work']}\n\n"
-                            f"#### 🟢 3. Active Status & Operational Velocity:\n"
+                            f"#### 3. Active Status & Operational Velocity:\n"
                             f"{work_res['active_status']}\n\n"
-                            f"#### 💡 Executive HR Synthesis:\n"
+                            f"#### Executive HR Synthesis:\n"
                             f"{work_res['speech_text']}"
                         )
 
@@ -853,15 +853,15 @@ class TaskManager:
                             target_role=active_job_title,
                         )
                         final_text = (
-                            f"### 🔮 Predictive Career Trajectory & Future Suitability: **{fut_res['entity_name']}**\n\n"
+                            f"### Predictive Career Trajectory & Future Suitability: **{fut_res['entity_name']}**\n\n"
                             f"**Target Role:** {fut_res['target_role']} ({fut_res['target_domain'].replace('_', ' ').title()})\n"
                             f"**Projected Future Compatibility Score:** **{fut_res['future_compatibility_score']}%**\n\n"
-                            f"#### 📈 Growth Trajectory & Retention Forecast:\n"
+                            f"#### Growth Trajectory & Retention Forecast:\n"
                             f"- **Career Trajectory:** {fut_res['trajectory']}\n"
                             f"- **Attrition Probability:** {fut_res['attrition_risk']}\n"
                             f"- **Strengths Aligned:** {', '.join(fut_res['strengths_aligned']) if fut_res['strengths_aligned'] else 'Solid foundational competencies'}\n"
                             f"- **Growth & Upskilling Focus:** {', '.join(fut_res['growth_areas']) if fut_res['growth_areas'] else 'Advanced leadership track'}\n\n"
-                            f"#### 💡 Strategic HR Ideas & Next Steps:\n"
+                            f"#### Strategic HR Ideas & Next Steps:\n"
                             f"{fut_res['hr_ideas']}\n\n"
                             f"*{fut_res['speech_text']}*"
                         )
@@ -874,13 +874,13 @@ class TaskManager:
                             dom_rows.append(f"| **{dom['category']}** | {dom['title']} | {dom['openings']} | {dom['experience_level']} | `{', '.join(dom['skills'][:3])}` | {dom['compensation']} |")
                         table_md = "\n".join(dom_rows)
                         final_text = (
-                            f"### 🌐 Live Co-Active Hiring: Requisitions & Campus Internships\n\n"
+                            f"### Live Co-Active Hiring: Requisitions & Campus Internships\n\n"
                             f"{dom_info['speech_text']}\n\n"
-                            f"#### 🏛️ Active Enterprise Requisitions (Status: 🟢 LIVE CO-ACTIVE HIRING)\n\n"
+                            f"#### Active Enterprise Requisitions (Status: LIVE CO-ACTIVE HIRING)\n\n"
                             f"| Domain | Role Title | Openings | Level | Key Tech Stack | Compensation / Stipend |\n"
                             f"|---|---|---|---|---|---|\n"
                             f"{table_md}\n\n"
-                            f"> 🟢 **Co-Active Hiring Mode**: Multi-agent screening pipelines, resume parsers, and recruiter interview gateways are running simultaneously across all domains."
+                            f"> **Co-Active Hiring Mode**: Multi-agent screening pipelines, resume parsers, and recruiter interview gateways are running simultaneously across all domains."
                         )
 
                     elif is_compare:
@@ -913,22 +913,22 @@ class TaskManager:
                         dom_info = memory_svc.query_domain_knowledge(user_message)
                         if dom_info:
                             c_list = "\n".join(f"- **{c.split(':')[0] if ':' in c else 'Concept'}**: {c}" for c in dom_info["concepts"])
-                            t_list = "\n".join(f"- ⚡ **Troubleshooting**: {t}" for t in dom_info["troubleshooting_ideas"])
+                            t_list = "\n".join(f"- **Troubleshooting**: {t}" for t in dom_info["troubleshooting_ideas"])
                             final_text = (
-                                f"### 🌐 Enterprise Cloud & Systems Architecture: **{dom_info['domain'].replace('_', ' ').upper()}**\n\n"
+                                f"### Enterprise Cloud & Systems Architecture: **{dom_info['domain'].replace('_', ' ').upper()}**\n\n"
                                 f"**Summary:** {dom_info['summary']}\n\n"
-                                f"#### 🏛️ Core Architectural Patterns & Concepts:\n"
+                                f"#### Core Architectural Patterns & Concepts:\n"
                                 f"{c_list}\n\n"
-                                f"#### 🛠️ Production Performance & Problem Resolution:\n"
+                                f"#### Production Performance & Problem Resolution:\n"
                                 f"{t_list}\n\n"
-                                f"#### 🔗 Integration with TalentGraph Multi-Agent Stack:\n"
+                                f"#### Integration with TalentGraph Multi-Agent Stack:\n"
                                 f"- **Containerization:** Non-root Python 3.11/3.12 multi-stage Docker builds.\n"
                                 f"- **Orchestration:** Kubernetes HPA + KEDA event scaling based on queue depth.\n"
                                 f"- **Azure Copilot Integration:** LangGraph agents exposed as secure OpenAPI 3.0 endpoints for Microsoft 365 Copilot and Azure AI Studio."
                             )
                         else:
                             final_text = (
-                                "### 🌐 Cloud, Docker, Kubernetes & Azure Copilot Architecture\n\n"
+                                "### Cloud, Docker, Kubernetes & Azure Copilot Architecture\n\n"
                                 "TalentGraph is engineered with enterprise cloud resilience:\n\n"
                                 "1. **Docker Containerization**: Multi-stage minimal builds, non-root execution, cgroups v2 limits.\n"
                                 "2. **Kubernetes (AKS/EKS)**: Pod auto-scaling (HPA), KEDA event-driven queue scalers for LLM inference.\n"
@@ -939,7 +939,7 @@ class TaskManager:
                     elif is_routing_or_arch:
                         rec_summary = "Synthesized multi-agent architecture and LangGraph routing specification"
                         final_text = (
-                            "### 🌐 Multi-Agent Pipeline & LangGraph Routing Architecture\n\n"
+                            "### Multi-Agent Pipeline & LangGraph Routing Architecture\n\n"
                             "TalentGraph executes a deterministic **LangGraph StateGraph** that enforces enterprise reliability, zero hallucinations, and strict Human-in-the-Loop governance:\n\n"
                             "1. **Orchestrator Agent**: Receives candidate input, performs prompt-injection sanitization, and maps execution steps across sub-agents.\n"
                             "2. **Resume Parser & NLP Extractor**: Deconstructs PDF/DOCX resumes, maps technical entities against our ontology (PyTorch, LangGraph, FastAPI, Docker), and standardizes competencies.\n"
@@ -951,7 +951,7 @@ class TaskManager:
                     elif is_cohort_or_rank:
                         rec_summary = "Synthesized candidate leaderboard and compatibility analysis"
                         final_text = (
-                            "### 🏆 Current Candidate Cohort Evaluation\n\n"
+                            "### Current Candidate Cohort Evaluation\n\n"
                             "The active pool for **Senior AI/ML Platform Engineer** has been screened across 4 deterministic criteria:\n\n"
                             "- **Dr. Sarah Lin (Rank #1 — 88.5% Match)**: 6 yrs experience. Full production depth in PyTorch, LangGraph, Transformers, FastAPI, and Docker.\n"
                             "- **Alex Vance (Rank #2 — 72.3% Match)**: 4.5 yrs experience. Strong Scikit-learn and Docker proficiency; missing Transformers & multi-agent systems.\n"
@@ -968,9 +968,9 @@ class TaskManager:
                     else:
                         rec_summary = "Synthesized comprehensive TalentGraph intelligence response"
                         final_text = (
-                            f"### 💡 Multi-Agent Intelligence Advisory\n\n"
+                            f"### Multi-Agent Intelligence Advisory\n\n"
                             f"**Regarding your query:** *\"{user_message}\"*\n\n"
-                            f"#### 🌐 Strategic Analysis & Executive Guidance:\n"
+                            f"#### Strategic Analysis & Executive Guidance:\n"
                             f"1. **Enterprise Recruitment & Workforce Alignment:**\n"
                             f"   - TalentGraph coordinates multi-agent screening utilizing our deterministic **50/25/15/10 scoring engine** (50% must-have skills, 25% experience depth, 15% semantic 384-d vector embeddings, 10% preferred competencies).\n"
                             f"   - Internal staff governance in **Employee Management** is strictly isolated from external applicant pipelines to guarantee compliance with EU AI Act, SOC2, and DPDP guidelines.\n\n"
@@ -983,7 +983,7 @@ class TaskManager:
                             f"4. **Recommended Immediate Action:**\n"
                             f"   - **Inspect Internal Staff:** Navigate to **Employee Management** to query staff statuses, edit profiles, or review verified resumes.\n"
                             f"   - **Screen Candidate Resumes:** Open **ATS Analyzer** or **Batch Ranking** to evaluate incoming applicant cohorts.\n"
-                            f"   - **Voice Assistant:** Click 🎙️ Voice Assistant for hands-free recruiter reviews and voice-driven actions."
+                            f"   - **Voice Assistant:** Click Voice Assistant for hands-free recruiter reviews and voice-driven actions."
                         )
 
             # Azure OpenAI Career Intelligence Enrichment
@@ -1009,7 +1009,7 @@ class TaskManager:
                         if azure_response and len(azure_response.text.strip()) > 30:
                             final_text = (
                                 f"{final_text}\n\n"
-                                f"### 🎯 **Strategic Career & Interview Preparation**\n\n"
+                                f"### **Strategic Career & Interview Preparation**\n\n"
                                 f"{azure_response.text.strip()}\n"
                             )
                             rec_summary += " + strategic career insights"

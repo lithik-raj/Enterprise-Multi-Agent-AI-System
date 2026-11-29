@@ -130,7 +130,7 @@ _COMPANIES_DB = {
         headquarters="Bengaluru, Karnataka, India",
         founded="1981",
         key_technologies=["Java", "Python", "Infosys Topaz (AI)", "Cloud (AWS/Azure/GCP)", "Spring Boot", "SQL", "Microservices", "React"],
-        culture_highlights=["Global delivery model", "World-class Mysore training campus", "HackWithInfy innovation challenges"],
+        culture_highlights=["Global delivery model", "Comprehensive Mysore training campus", "HackWithInfy innovation challenges"],
         source_url="https://www.infosys.com/about",
     ),
     "tcs": CompanyProfile(
@@ -220,7 +220,7 @@ _COMPANIES_DB = {
         headquarters="Menlo Park, CA (Tech Hubs: Bengaluru, Hyderabad)",
         founded="2004",
         key_technologies=["PyTorch", "Python", "C++", "Distributed Systems", "LLMs", "Transformers"],
-        culture_highlights=["Move fast", "Open source leadership", "World-class compensation"],
+        culture_highlights=["Move fast", "Open source leadership", "Comprehensive compensation"],
         source_url="https://about.meta.com",
     ),
     "target technology partner": CompanyProfile(
@@ -288,7 +288,7 @@ _JOBS_DB = {
         title="Specialist Programmer (Digital Specialist Engineer)",
         company="Infosys",
         location="Bengaluru / Mysore / Hyderabad / Pune",
-        description="Elite engineering track at Infosys focused on building cutting-edge full-stack architectures, high-performance distributed systems, and Topaz AI platforms.",
+        description="Elite engineering track at Infosys focused on building modern full-stack architectures, high-performance distributed systems, and Topaz AI platforms.",
         required_skills=["Java", "Python", "Data Structures & Algorithms", "OOP Concepts", "SQL", "Problem Solving"],
         preferred_skills=["Spring Boot", "React", "Cloud Basics (AWS/Azure)", "Docker"],
         responsibilities=[
