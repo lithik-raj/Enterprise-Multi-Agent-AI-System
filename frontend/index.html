@@ -7,7 +7,7 @@
   <meta name="description" content="Enterprise Multi-Agent AI: World-class autonomous career & placement intelligence platform powered by LangGraph multi-agent swarms, FAISS vector RAG, and ML skill matching.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/styles.css?v=3.0">
 </head>
 <body>
@@ -68,13 +68,13 @@
       <!-- 1-Click Demo Credentials Quick Fill Pills -->
       <div class="auth-demo-pills" style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px; justify-content:center;">
         <button type="button" id="btn-fill-hr-admin" class="btn-demo-pill" title="Fill HR Admin Credentials">
-          <span>👤</span> <span>HR Admin (hr.admin@gmail.com)</span>
+          <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span> <span>HR Admin (hr.admin@gmail.com)</span>
         </button>
         <button type="button" id="btn-fill-recruiter" class="btn-demo-pill" title="Fill Recruiter Credentials">
-          <span>🎯</span> <span>Recruiter (recruiter@talentgraph.ai)</span>
+          <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span> <span>Recruiter (recruiter@talentgraph.ai)</span>
         </button>
         <button type="button" id="btn-copy-pass" class="btn-demo-pill" title="Copy Demo Password to Clipboard">
-          <span>📋</span> <span>Copy Password</span>
+          <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></svg></span> <span>Copy Password</span>
         </button>
       </div>
 
@@ -89,7 +89,7 @@
         <div class="auth-input-group">
           <label for="hr-login-email" class="auth-input-label">HR / Enterprise Email ID</label>
           <div class="auth-input-wrapper">
-            <span class="auth-input-icon">✉️</span>
+            <span class="auth-input-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>
             <input type="email" id="hr-login-email" class="auth-form-control" placeholder="hr.admin@gmail.com" value="hr.admin@gmail.com" required autocomplete="username">
           </div>
         </div>
@@ -100,10 +100,10 @@
             <span style="font-size:11px; color:var(--text-muted);">AES-256 Protected</span>
           </div>
           <div class="auth-input-wrapper">
-            <span class="auth-input-icon">🔑</span>
+            <span class="auth-input-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg></span>
             <input type="password" id="hr-login-password" class="auth-form-control" placeholder="Enter HR password" value="TalentGraph@2026" required autocomplete="current-password">
             <button type="button" id="hr-password-toggle-btn" class="auth-eye-btn" title="Show / Hide Password" aria-label="Toggle password visibility">
-              👁️
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
             </button>
           </div>
         </div>
@@ -117,9 +117,9 @@
         </div>
 
         <button type="submit" id="hr-login-submit-btn" class="btn-auth-submit">
-          <span class="submit-icon">🔓</span>
+          <span class="submit-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 9.9-1"/></svg></span>
           <span class="submit-text">Sign In &amp; Enter Dashboard</span>
-          <span class="submit-arrow">➔</span>
+          <span class="submit-arrow"></span>
         </button>
 
         <div id="hr-login-error" class="auth-error-banner" style="display:none; font-weight:600; text-align:center;"></div>
@@ -130,7 +130,7 @@
         <div class="auth-input-group">
           <label for="hr-signup-name" class="auth-input-label">Full Name</label>
           <div class="auth-input-wrapper">
-            <span class="auth-input-icon">👤</span>
+            <span class="auth-input-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
             <input type="text" id="hr-signup-name" class="auth-form-control" placeholder="e.g. Sarah Jenkins" required>
           </div>
         </div>
@@ -138,7 +138,7 @@
         <div class="auth-input-group">
           <label for="hr-signup-email" class="auth-input-label">Work Email ID</label>
           <div class="auth-input-wrapper">
-            <span class="auth-input-icon">✉️</span>
+            <span class="auth-input-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>
             <input type="email" id="hr-signup-email" class="auth-form-control" placeholder="e.g. recruiter@enterprise.com" required autocomplete="username">
           </div>
         </div>
@@ -149,7 +149,7 @@
             <span style="font-size:11px; color:var(--text-muted);">Min. 6 Characters</span>
           </div>
           <div class="auth-input-wrapper">
-            <span class="auth-input-icon">🔑</span>
+            <span class="auth-input-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg></span>
             <input type="password" id="hr-signup-password" class="auth-form-control" placeholder="Create secure password" required autocomplete="new-password">
           </div>
         </div>
@@ -157,7 +157,7 @@
         <div class="auth-input-group">
           <label for="hr-signup-role" class="auth-input-label">Enterprise Role</label>
           <div class="auth-input-wrapper">
-            <span class="auth-input-icon">🏷️</span>
+            <span class="auth-input-icon"></span>
             <select id="hr-signup-role" class="auth-form-control" style="background:#0f172a; color:#e2e8f0;">
               <option value="recruiter" selected>Technical Talent Recruiter</option>
               <option value="hr_manager">HR Hiring Manager</option>
@@ -167,9 +167,9 @@
         </div>
 
         <button type="submit" id="hr-signup-submit-btn" class="btn-auth-submit" style="margin-top:16px;">
-          <span class="submit-icon">✨</span>
+          <span class="submit-icon"></span>
           <span class="submit-text">Create Account &amp; Enter Dashboard</span>
-          <span class="submit-arrow">➔</span>
+          <span class="submit-arrow"></span>
         </button>
 
         <div id="hr-signup-error" class="auth-error-banner" style="display:none; font-weight:600; text-align:center; margin-top:12px;"></div>
@@ -179,13 +179,13 @@
       <!-- Trust & Security Badges -->
       <div class="auth-security-badges">
         <div class="auth-sec-badge">
-          <span>🔒</span> <span>AES-256 GCM</span>
+          <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span> <span>AES-256 GCM</span>
         </div>
         <div class="auth-sec-badge">
-          <span>🛡️</span> <span>Cross-Tenant Isolation</span>
+          <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span> <span>Cross-Tenant Isolation</span>
         </div>
         <div class="auth-sec-badge">
-          <span>⚡</span> <span>LangGraph Active</span>
+          <span></span> <span>LangGraph Active</span>
         </div>
       </div>
 
@@ -230,49 +230,49 @@
       <nav class="nav-menu">
         <!-- Primary Recruiter & Hiring Workflow (Clean, Sleek, Uncluttered) -->
         <div class="nav-item active" data-tab="dashboard" id="nav-dashboard">
-          <span class="icon">📊</span>
+          <span class="icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></span>
           <span class="label">Executive Dashboard</span>
         </div>
         <div class="nav-item" data-tab="batch-ranking" id="nav-batch-ranking">
-          <span class="icon">🏆</span>
+          <span class="icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg></span>
           <span class="label">Batch Talent Ranking</span>
-          <span class="badge-counter live-badge" style="background:linear-gradient(135deg, #10b981, #059669); color:#fff; font-size:9.5px; padding:1px 6px; border-radius:8px; font-weight:800;">HR HIRE</span>
+          <span class="badge-counter live-badge" style="background: #171b26; border: 1px solid rgba(237,237,237,0.12); color:#fff; font-size:9.5px; padding:1px 6px; border-radius:8px; font-weight:800;">HR HIRE</span>
         </div>
         <div class="nav-item" data-tab="employee-management" id="nav-employee-management">
-          <span class="icon">👥</span>
+          <span class="icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
           <span class="label">Employee Management</span>
-          <span class="badge-counter live-badge" style="background:linear-gradient(135deg, #ec4899, #8b5cf6); color:#fff; font-size:9.5px; padding:1px 6px; border-radius:8px; font-weight:800;">NEW</span>
+          <span class="badge-counter live-badge" style="background: #171b26; border: 1px solid rgba(237,237,237,0.12); color:#fff; font-size:9.5px; padding:1px 6px; border-radius:8px; font-weight:800;">NEW</span>
         </div>
         <div class="nav-item" data-tab="career-matcher" id="nav-career-matcher">
-          <span class="icon">🏢</span>
+          <span class="icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg></span>
           <span class="label">Competitor Talent &amp; Market</span>
           <span class="badge-counter live-badge" style="background:#10b981; color:#fff; font-size:9.5px; padding:1px 6px; border-radius:8px; font-weight:800;">BENCHMARK</span>
         </div>
         <div class="nav-item" data-tab="audit-trail" id="nav-audit-trail">
-          <span class="icon">📋</span>
+          <span class="icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></svg></span>
           <span class="label">HR Decisions &amp; Audit</span>
         </div>
         <div class="nav-item" data-tab="chat" id="nav-chat">
-          <span class="icon">🎙️</span>
+          <span class="icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg></span>
           <span class="label">AI Voice Assistant</span>
-          <span class="badge-counter live-badge" style="background:linear-gradient(135deg, #0284c7 0%, #8b5cf6 100%); color:#fff; font-size:9.5px; padding:1px 6px; border-radius:8px; font-weight:800;">VOICE AI</span>
+          <span class="badge-counter live-badge" style="background: #171b26; border: 1px solid rgba(237,237,237,0.12); color:#fff; font-size:9.5px; padding:1px 6px; border-radius:8px; font-weight:800;">VOICE AI</span>
         </div>
 
         <div class="nav-item" data-tab="recruiter" id="nav-recruiter">
-          <span class="icon">🎯</span>
+          <span class="icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span>
           <span class="label">TalentGraph Recruiter</span>
         </div>
         <div class="nav-item" data-tab="ats-expansion" id="nav-ats-expansion">
-          <span class="icon">🌐</span>
+          <span class="icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
           <span class="label">ATS &amp; Internal Mobility</span>
         </div>
         <div class="nav-item" data-tab="recovery" id="nav-recovery">
-          <span class="icon">📦</span>
+          <span class="icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></span>
           <span class="label">Rollback &amp; Recovery</span>
           <span class="badge-counter live-badge" style="background:#f43f5e; color:#fff; font-size:9.5px; padding:1px 6px; border-radius:8px; font-weight:800;" id="nav-recovery-count">2</span>
         </div>
         <div class="nav-item" data-tab="security-privacy" id="nav-security-privacy">
-          <span class="icon">🛡️</span>
+          <span class="icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
           <span class="label">AI Security &amp; Privacy</span>
           <span class="badge-counter live-badge" style="background:#10b981; color:#fff; font-size:9.5px; padding:1px 6px; border-radius:8px; font-weight:800;">ACTIVE</span>
         </div>
@@ -284,7 +284,7 @@
           <span>LangGraph &amp; FAISS Active</span>
         </div>
         <button type="button" id="sidebar-logout-btn" style="margin-top:10px; width:100%; display:flex; align-items:center; justify-content:center; gap:6px; background:rgba(244,63,94,0.1); border:1px solid rgba(244,63,94,0.28); color:#fb7185; border-radius:8px; padding:6px 10px; font-size:11.5px; font-weight:700; cursor:pointer; transition:all 0.2s;" title="Sign out of HR workstation">
-          <span>🚪</span> <span>Sign Out</span>
+          <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg></span> <span>Sign Out</span>
         </button>
       </div>
     </aside>
@@ -301,7 +301,7 @@
             <span class="voice-equalizer" id="topbar-voice-equalizer">
               <span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span>
             </span>
-            <span>🎙️ AI Voice Assistant</span>
+            <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg> AI Voice Assistant</span>
           </button>
           <!-- Azure OpenAI / LLM API Key Status & Config Pill -->
           <button type="button" class="azure-topbar-pill" id="azure-topbar-pill" title="Configure Azure OpenAI / LLM API Key & Model Settings">
@@ -313,9 +313,9 @@
             <span>API 200 OK</span>
           </div>
           <div class="hr-user-profile-pill" id="hr-topbar-profile" style="display:flex; align-items:center; gap:8px; background:rgba(255,255,255,0.06); padding:4px 10px; border-radius:20px; border:1px solid rgba(255,255,255,0.1);">
-            <span style="width:22px; height:22px; border-radius:50%; background:linear-gradient(135deg, #0284c7, #8b5cf6); display:flex; align-items:center; justify-content:center; font-size:10px; font-weight:800; color:#fff;">HR</span>
+            <span style="width:22px; height:22px; border-radius:50%; background: #171b26; border: 1px solid rgba(237,237,237,0.12); display:flex; align-items:center; justify-content:center; font-size:10px; font-weight:800; color:#fff;">HR</span>
             <span id="hr-topbar-email" style="font-size:11.5px; font-weight:600; color:#e2e8f0;">hr.admin@gmail.com</span>
-            <button type="button" id="topbar-logout-btn" title="Log Out from HR Portal" style="background:transparent; border:none; color:#fb7185; cursor:pointer; font-size:11px; padding:2px 6px; border-radius:4px; font-weight:700;">🚪 Sign Out</button>
+            <button type="button" id="topbar-logout-btn" title="Log Out from HR Portal" style="background:transparent; border:none; color:#fb7185; cursor:pointer; font-size:11px; padding:2px 6px; border-radius:4px; font-weight:700;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg> Sign Out</button>
           </div>
           <button class="btn-primary" data-action-tab="chat" id="header-new-task-btn">
             <span>+</span>
@@ -332,9 +332,9 @@
           <!-- Hero Banner -->
           <div class="hero-welcome">
             <div class="hero-title-row">
-              <h2 class="stylish-title">⚡ Enterprise Multi-Agent AI Intelligence Hub</h2>
+              <h2 class="stylish-title">Enterprise Multi-Agent AI Intelligence Hub</h2>
               <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
-                <div class="hero-time-estimate-pill">⚡ Speed: Instant (&lt;1s) Multi-Agent Analysis</div>
+                <div class="hero-time-estimate-pill">Speed: Instant (&lt;1s) Multi-Agent Analysis</div>
                 <div class="hero-badge-live">
                   <span class="pulse-dot"></span>
                   <span>LangGraph &amp; FAISS Online</span>
@@ -348,17 +348,17 @@
             <!-- Fast 1-Click Action & Speed Stage Tracker -->
             <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:14px; margin:16px 0 10px 0; padding:12px 16px; background:rgba(0,0,0,0.25); border-radius:var(--radius-md); border:1px solid rgba(56,189,248,0.2);">
               <div>
-                <span style="font-size:12.5px; font-weight:700; color:#fff; display:block;">⚡ Rapid Applicant Screening Wizard</span>
+                <span style="font-size:12.5px; font-weight:700; color:#fff; display:block;">Rapid Applicant Screening Wizard</span>
                 <span style="font-size:11.5px; color:var(--text-muted);">Screen candidate profile against enterprise requisitions in &lt;1 second</span>
               </div>
               <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
                 <button type="button" class="btn-fast-start" id="hero-fast-match-btn">
-                  <span>⚡</span>
+                  <span></span>
                   <span>Start Instant Candidate Screen (&lt;1s)</span>
-                  <span>➔</span>
+                  <span></span>
                 </button>
                 <button type="button" class="btn-primary" data-action-tab="career-matcher" style="padding:8px 14px; font-size:12.5px; font-weight:700; border-radius:var(--radius-sm); display:flex; align-items:center; gap:6px;">
-                  <span>🏢</span>
+                  <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg></span>
                   <span>Competitor Market Intelligence</span>
                 </button>
               </div>
@@ -376,7 +376,7 @@
             <!-- Real-Time Connecting Motion Diagram -->
             <div class="motion-diagram-container">
               <div class="diagram-header">
-                <span class="diagram-title">🔄 Live Multi-Agent Execution Pipeline &amp; Signal Flow</span>
+                <span class="diagram-title">Live Multi-Agent Execution Pipeline &amp; Signal Flow</span>
                 <span style="font-size:11px; color:var(--text-muted); font-family:var(--font-mono);">Click an agent to inspect</span>
               </div>
 
@@ -388,43 +388,43 @@
               <!-- Connecting Motion Agent Cards -->
               <div class="live-motion-pipeline" id="live-motion-pipeline">
                 <div class="agent-motion-card active-node" data-agent-inspect="orchestrator">
-                  <div class="agent-node-icon">🧠</div>
+                  <div class="agent-node-icon"></div>
                   <div class="agent-node-title">Orchestrator</div>
                   <div class="agent-node-sub">LangGraph StateGraph</div>
                   <span class="agent-node-pill">Supervisor</span>
                 </div>
                 <div class="agent-motion-card" data-agent-inspect="research_agent">
-                  <div class="agent-node-icon">🔍</div>
+                  <div class="agent-node-icon"></div>
                   <div class="agent-node-title">Research Agent</div>
                   <div class="agent-node-sub">Company &amp; Jobs</div>
                   <span class="agent-node-pill">Tool Calling</span>
                 </div>
                 <div class="agent-motion-card" data-agent-inspect="nlp_agent">
-                  <div class="agent-node-icon">📑</div>
+                  <div class="agent-node-icon"></div>
                   <div class="agent-node-title">NLP Agent</div>
                   <div class="agent-node-sub">spaCy &amp; Ontology</div>
                   <span class="agent-node-pill">Skill Extraction</span>
                 </div>
                 <div class="agent-motion-card" data-agent-inspect="ml_agent">
-                  <div class="agent-node-icon">📊</div>
+                  <div class="agent-node-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>
                   <div class="agent-node-title">ML Agent</div>
                   <div class="agent-node-sub">TF-IDF &amp; Scikit-Learn</div>
                   <span class="agent-node-pill">Score: 82%</span>
                 </div>
                 <div class="agent-motion-card" data-agent-inspect="rag_agent">
-                  <div class="agent-node-icon">📚</div>
+                  <div class="agent-node-icon"></div>
                   <div class="agent-node-title">RAG Agent</div>
                   <div class="agent-node-sub">FAISS IndexFlatL2</div>
                   <span class="agent-node-pill">MiniLM-L6-v2</span>
                 </div>
                 <div class="agent-motion-card" data-agent-inspect="recommendation_agent">
-                  <div class="agent-node-icon">⚡</div>
+                  <div class="agent-node-icon"></div>
                   <div class="agent-node-title">Recommendation</div>
                   <div class="agent-node-sub">Curriculum Synthesis</div>
                   <span class="agent-node-pill">Roadmaps</span>
                 </div>
                 <div class="agent-motion-card" data-agent-inspect="evaluation_agent">
-                  <div class="agent-node-icon">🛡️</div>
+                  <div class="agent-node-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
                   <div class="agent-node-title">Evaluation</div>
                   <div class="agent-node-sub">Quality &amp; Safety</div>
                   <span class="agent-node-pill">HITL Ready</span>
@@ -437,7 +437,7 @@
           <div class="job-radar-container">
             <div class="radar-header-row">
               <div class="radar-title-group">
-                <span style="font-size:24px;">📡</span>
+                <span style="font-size:24px;"></span>
                 <div>
                   <h3 style="font-size:16px; font-weight:800; color:#fff;">Live Autonomous Job Radar &amp; Talent Scanner</h3>
                   <p style="font-size:12px; color:var(--text-muted);">Real-time semantic matching of candidate profiles against active MNC role criteria</p>
@@ -468,7 +468,7 @@
               <div class="radar-cards-col" id="radar-cards-col">
                 <div class="radar-card" data-company="IBM">
                   <div class="radar-card-top">
-                    <span class="radar-card-company">🏢 IBM</span>
+                    <span class="radar-card-company"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg> IBM</span>
                     <span class="radar-match-score">94% Match</span>
                   </div>
                   <div class="radar-card-role">Associate System Engineer (₹4.5 - ₹5.5 LPA)</div>
@@ -479,7 +479,7 @@
 
                 <div class="radar-card" data-company="Infosys">
                   <div class="radar-card-top">
-                    <span class="radar-card-company">🏢 Infosys</span>
+                    <span class="radar-card-company"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg> Infosys</span>
                     <span class="radar-match-score">89% Match</span>
                   </div>
                   <div class="radar-card-role">Digital Specialist Engineer (₹6.25 - ₹6.5 LPA)</div>
@@ -490,7 +490,7 @@
 
                 <div class="radar-card" data-company="DeepTech">
                   <div class="radar-card-top">
-                    <span class="radar-card-company">⚡ DeepTech Labs</span>
+                    <span class="radar-card-company">DeepTech Labs</span>
                     <span class="radar-match-score">96% Match</span>
                   </div>
                   <div class="radar-card-role">Generative AI &amp; Agentic Systems Engineer (₹12 - ₹18 LPA)</div>
@@ -501,7 +501,7 @@
 
                 <div class="radar-card" data-company="Google">
                   <div class="radar-card-top">
-                    <span class="radar-card-company">🌐 Google</span>
+                    <span class="radar-card-company"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg> Google</span>
                     <span class="radar-match-score">82% Match</span>
                   </div>
                   <div class="radar-card-role">Software Engineering Resident (L3 Entry Track)</div>
@@ -524,7 +524,7 @@
           <!-- Executive "Why Each System Exists" Explainer Panel -->
           <div class="explainer-section">
             <div class="explainer-title-bar">
-              <h3 style="font-size:15px; font-weight:800; color:#fff;">💡 Platform Architecture &amp; Why Each System Exists</h3>
+              <h3 style="font-size:15px; font-weight:800; color:#fff;">Platform Architecture &amp; Why Each System Exists</h3>
               <span style="font-size:12px; color:var(--text-muted); font-family:var(--font-mono);">Plain-English executive reference</span>
             </div>
 
@@ -532,49 +532,49 @@
               <div class="explainer-card">
                 <span class="explainer-why-pill">Why is this here?</span>
                 <div class="explainer-card-head">
-                  <div class="explainer-icon-circle">🧠</div>
+                  <div class="explainer-icon-circle"></div>
                   <div class="explainer-name">ML Model Lab (Scikit-Learn)</div>
                 </div>
                 <p class="explainer-desc">
                   Calculates an objective mathematical match score (0–100%) between your resume and job requirements using TF-IDF cosine distance and skill-overlap ratios, eliminating human recruiter bias.
                 </p>
-                <div class="explainer-metric-tip">⚡ Run speed: ~0.08s · Zero hallucination</div>
+                <div class="explainer-metric-tip">Run speed: ~0.08s · Zero hallucination</div>
               </div>
 
               <div class="explainer-card">
                 <span class="explainer-why-pill">Why is this here?</span>
                 <div class="explainer-card-head">
-                  <div class="explainer-icon-circle">📚</div>
+                  <div class="explainer-icon-circle"></div>
                   <div class="explainer-name">Knowledge Base (FAISS RAG)</div>
                 </div>
                 <p class="explainer-desc">
                   Stores your uploaded resumes, syllabus, and MNC interview criteria in dense 384-dimensional vector chunks. The AI queries this verified memory vault to cite real evidence instead of guessing.
                 </p>
-                <div class="explainer-metric-tip">📚 Dense L2 Vector Space · Exact Source Proofs</div>
+                <div class="explainer-metric-tip">Dense L2 Vector Space · Exact Source Proofs</div>
               </div>
 
               <div class="explainer-card">
                 <span class="explainer-why-pill">Why is this here?</span>
                 <div class="explainer-card-head">
-                  <div class="explainer-icon-circle">🔄</div>
+                  <div class="explainer-icon-circle"></div>
                   <div class="explainer-name">7 Specialized Agent Swarm</div>
                 </div>
                 <p class="explainer-desc">
                   Instead of 1 generic chatbot, 7 autonomous specialists (Orchestrator, Research, NLP, ML, RAG, Recommendation, Evaluation) deliberate simultaneously like an expert corporate hiring panel.
                 </p>
-                <div class="explainer-metric-tip">🤖 StateGraph Directed Flow · Real Tool Execution</div>
+                <div class="explainer-metric-tip">StateGraph Directed Flow · Real Tool Execution</div>
               </div>
 
               <div class="explainer-card">
                 <span class="explainer-why-pill">Why is this here?</span>
                 <div class="explainer-card-head">
-                  <div class="explainer-icon-circle">✋</div>
+                  <div class="explainer-icon-circle"></div>
                   <div class="explainer-name">Human-in-the-Loop Gate</div>
                 </div>
                 <p class="explainer-desc">
                   Guarantees safety and governance: No consequential external actions (such as sending applications or outbound emails) can execute without your explicit review and sign-off.
                 </p>
-                <div class="explainer-metric-tip">🛡️ Operator Override · 100% Audit Logging</div>
+                <div class="explainer-metric-tip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> Operator Override · 100% Audit Logging</div>
               </div>
             </div>
           </div>
@@ -583,7 +583,7 @@
           <div class="launchpad-grid">
             <div class="launchpad-card">
               <div class="launchpad-header">
-                <div class="launchpad-icon">💬</div>
+                <div class="launchpad-icon"></div>
                 <div>
                   <div class="launchpad-title">Interactive AI Agent Assistant</div>
                   <div class="launchpad-desc">Ask free-form questions, analyze learning roadmaps, and watch autonomous agent reasoning stream live in real time.</div>
@@ -591,14 +591,14 @@
               </div>
               <button class="launchpad-btn primary" data-action-tab="chat">
                 <span>Open AI Chat Console</span>
-                <span>➔</span>
+                <span></span>
               </button>
             </div>
 
 
             <div class="launchpad-card">
               <div class="launchpad-header">
-                <div class="launchpad-icon">🏆</div>
+                <div class="launchpad-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg></div>
                 <div>
                   <div class="launchpad-title">Batch Talent Intelligence</div>
                   <div class="launchpad-desc">Rank multi-candidate cohorts, inspect skill-overlap percentiles, and export production analytics to CSV.</div>
@@ -606,7 +606,7 @@
               </div>
               <button class="launchpad-btn secondary" data-action-tab="batch-ranking">
                 <span>View Leaderboards</span>
-                <span>➔</span>
+                <span></span>
               </button>
             </div>
           </div>
@@ -616,7 +616,7 @@
             <div class="metric-card">
               <div class="metric-header">
                 <span class="metric-title">Active Agents</span>
-                <span class="metric-icon">🤖</span>
+                <span class="metric-icon"></span>
               </div>
               <div class="metric-value">7</div>
               <div class="metric-sub">Orchestrator, NLP, ML, RAG, Eval...</div>
@@ -624,7 +624,7 @@
             <div class="metric-card">
               <div class="metric-header">
                 <span class="metric-title">Total Tasks</span>
-                <span class="metric-icon">⚡</span>
+                <span class="metric-icon"></span>
               </div>
               <div class="metric-value" id="stat-tasks">--</div>
               <div class="metric-sub">Executed Workflows</div>
@@ -632,7 +632,7 @@
             <div class="metric-card">
               <div class="metric-header">
                 <span class="metric-title">Completed Workflows</span>
-                <span class="metric-icon">✓</span>
+                <span class="metric-icon"></span>
               </div>
               <div class="metric-value" id="stat-completed" style="color:var(--accent-emerald);">--</div>
               <div class="metric-sub">Evaluated &amp; Grounded</div>
@@ -640,7 +640,7 @@
             <div class="metric-card">
               <div class="metric-header">
                 <span class="metric-title">Knowledge Base</span>
-                <span class="metric-icon">📚</span>
+                <span class="metric-icon"></span>
               </div>
               <div class="metric-value" id="stat-docs">--</div>
               <div class="metric-sub">Indexed Documents</div>
@@ -648,7 +648,7 @@
             <div class="metric-card">
               <div class="metric-header">
                 <span class="metric-title">Pending Approvals</span>
-                <span class="metric-icon">✋</span>
+                <span class="metric-icon"></span>
               </div>
               <div class="metric-value" id="stat-approvals" style="color:var(--accent-amber);">--</div>
               <div class="metric-sub">Human-in-the-Loop Gate</div>
@@ -658,7 +658,7 @@
           <!-- Recent Tasks Table -->
           <div class="panel">
             <div class="panel-header">
-              <h3 class="panel-title">🕒 Recent Multi-Agent Task Executions</h3>
+              <h3 class="panel-title">Recent Multi-Agent Task Executions</h3>
             </div>
             <div style="overflow-x:auto;">
               <table class="data-table">
@@ -698,17 +698,17 @@
               <!-- Chat Model Status Banner & Key Config Action -->
               <div class="chat-model-banner" style="display:flex; justify-content:space-between; align-items:center; padding:10px 16px; border-bottom:1px solid rgba(255,255,255,0.08); background:rgba(0,0,0,0.22); flex-wrap:wrap; gap:8px;">
                 <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
-                  <span class="chat-model-badge" id="chat-model-badge">⚡ Azure OpenAI Ready</span>
+                  <span class="chat-model-badge" id="chat-model-badge">Azure OpenAI Ready</span>
                   <span class="chat-model-details" id="chat-model-details" style="font-size:12px; color:var(--text-muted);">Offline / Connect API key for GPT-4o career advice</span>
                 </div>
                 <button type="button" class="btn-outline" id="chat-configure-azure-btn" style="padding:4px 10px; font-size:11.5px; border-radius:6px;">
-                  ⚙️ Configure Azure AI
+                  Configure Azure AI
                 </button>
               </div>
 
               <div class="chat-messages" id="chat-messages">
                 <div class="chat-message assistant">
-                  <div class="chat-avatar">🤖</div>
+                  <div class="chat-avatar"></div>
                   <div class="chat-bubble">
                     <strong>Enterprise Multi-Agent Decision Assistant Ready.</strong><br>
                     Ask me anything about jobs, internships, company interview rounds, technical preparation roadmaps, or evaluate a job description against your resume.
@@ -719,19 +719,19 @@
               <!-- Input bar (Clean ChatGPT Style) -->
               <div class="chat-input-bar">
                 <div class="prompt-suggestions">
-                  <div class="prompt-chip" data-prompt="Compare candidates: Who is the best performer and who is the worst performer in our cohort?">🏆 Compare Best &amp; Worst Performers</div>
-                  <div class="prompt-chip" data-prompt="Give me architectural ideas to solve pipeline latency and scaling problems using Docker and Kubernetes.">⚡ Ideas for Problem: Latency &amp; Scaling (K8s/Docker)</div>
-                  <div class="prompt-chip" data-prompt="How do we connect Azure Copilot and Cloud architecture to enhance our multi-agent model?">☁️ Azure Copilot &amp; Cloud Integration</div>
-                  <div class="prompt-chip" data-prompt="Which companies offer top internships in Bengaluru for Python and AI?">💼 Top AI Internships in Bengaluru</div>
-                  <div class="prompt-chip" data-prompt="Similar job companies list me upon my resume with matching tech stacks.">🏢 Companies for My Resume</div>
-                  <div class="prompt-chip" data-prompt="What skills are required to place at IBM and Infosys? Explain hiring rounds and packages.">💡 Placement Syllabus &amp; Rounds</div>
-                  <div class="prompt-chip" data-prompt="Is there facility of games at IBM for refreshment? What type of games are there?">🎮 Workplace &amp; Recreation Amenities</div>
+                  <div class="prompt-chip" data-prompt="Compare candidates: Who is the best performer and who is the worst performer in our cohort?"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg> Compare Best &amp; Worst Performers</div>
+                  <div class="prompt-chip" data-prompt="Give me architectural ideas to solve pipeline latency and scaling problems using Docker and Kubernetes.">Ideas for Problem: Latency &amp; Scaling (K8s/Docker)</div>
+                  <div class="prompt-chip" data-prompt="How do we connect Azure Copilot and Cloud architecture to enhance our multi-agent model?">Azure Copilot &amp; Cloud Integration</div>
+                  <div class="prompt-chip" data-prompt="Which companies offer top internships in Bengaluru for Python and AI?">Top AI Internships in Bengaluru</div>
+                  <div class="prompt-chip" data-prompt="Similar job companies list me upon my resume with matching tech stacks."><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg> Companies for My Resume</div>
+                  <div class="prompt-chip" data-prompt="What skills are required to place at IBM and Infosys? Explain hiring rounds and packages.">Placement Syllabus &amp; Rounds</div>
+                  <div class="prompt-chip" data-prompt="Is there facility of games at IBM for refreshment? What type of games are there?">Workplace &amp; Recreation Amenities</div>
                 </div>
                 <div class="chat-input-row">
                   <input type="text" id="chat-input" class="chat-input" placeholder="Message Enterprise Multi-Agent AI (e.g. Find ML internships in Bangalore, review my resume...)" autocomplete="off">
                   <button class="btn-primary" id="chat-send-btn">
                     <span>Send</span>
-                    <span style="font-size:14px;">➔</span>
+                    <span style="font-size:14px;"></span>
                   </button>
                 </div>
               </div>
@@ -747,7 +747,7 @@
         <section class="view-section" id="section-batch-ranking">
           <!-- Plain-English How-to-Use Guide -->
           <div class="feature-guide-card">
-            <div class="guide-badge">📖 How to Use Batch Talent Ranking</div>
+            <div class="guide-badge">How to Use Batch Talent Ranking</div>
             <h4>High-Throughput Candidate Screening &amp; Cohort Skill Analytics</h4>
             <p>
               Designed for enterprise campus recruitment drives and talent acquisition teams. Batch Ranking screens dozens of technical resumes concurrently against a single target job specification using <strong>Scikit-Learn TF-IDF cosine distance</strong>, producing a ranked leaderboard and pinpointing shared skill shortages across candidate cohorts.
@@ -756,7 +756,7 @@
               <div class="guide-step-item">
                 <span class="guide-step-num">1</span>
                 <div>
-                  <strong>Load Batch Candidates:</strong> Click <em>"🚀 Load Demo Batch"</em> below to evaluate 4 pre-configured candidate profiles against the Senior AI/ML Engineer role.
+                  <strong>Load Batch Candidates:</strong> Click <em>"Load Demo Batch"</em> below to evaluate 4 pre-configured candidate profiles against the Senior AI/ML Engineer role.
                 </div>
               </div>
               <div class="guide-step-item">
@@ -774,19 +774,19 @@
               <div class="guide-step-item">
                 <span class="guide-step-num">4</span>
                 <div>
-                  <strong>Export Results:</strong> Click <em>"📥 Export CSV"</em> to download complete candidate scores and missing skill lists for ATS ingestion.
+                  <strong>Export Results:</strong> Click <em>"Export CSV"</em> to download complete candidate scores and missing skill lists for ATS ingestion.
                 </div>
               </div>
             </div>
-          <!-- 🚀 AUTONOMOUS HR CANDIDATE INGESTION & AUTO-SCREENING HUB -->
+          <!-- AUTONOMOUS HR CANDIDATE INGESTION & AUTO-SCREENING HUB -->
           <div class="hr-automation-card" id="hr-automation-hub" style="margin-bottom:20px;">
             <div class="hr-automation-header">
               <div class="hr-auto-title-wrap">
                 <div style="display:flex; align-items:center; gap:8px; margin-bottom:6px;">
-                  <span class="hr-auto-badge">⚡ 1-CLICK END-TO-END HR AUTOMATION</span>
+                  <span class="hr-auto-badge">1-CLICK END-TO-END HR AUTOMATION</span>
                   <span class="hr-zero-key-badge">Zero API Keys Required</span>
                 </div>
-                <h3 class="hr-auto-title">🚀 Autonomous Employee &amp; Candidate Ingestion Hub</h3>
+                <h3 class="hr-auto-title">Autonomous Employee &amp; Candidate Ingestion Hub</h3>
                 <p class="hr-auto-desc">
                   Effortless candidate processing for HR. Drag &amp; drop any resume document (PDF, DOCX, TXT) or paste credentials to run autonomous OCR parsing, FAISS vector indexing, requisition matching, automated decision proposals, and personalized email drafting in under 2 seconds.
                 </p>
@@ -809,7 +809,7 @@
                 <!-- Dropzone for Resume Upload -->
                 <div class="hr-auto-dropzone" id="hr-resume-dropzone">
                   <input type="file" id="hr-resume-file-input" accept=".pdf,.docx,.txt,.md" style="display:none;">
-                  <div style="font-size:30px; margin-bottom:4px;">📄</div>
+                  <div style="font-size:30px; margin-bottom:4px;"></div>
                   <div style="font-weight:700; color:#fff; font-size:13px;" id="hr-file-status-text">
                     Drag &amp; drop resume file (PDF, DOCX, TXT), or <span style="color:var(--accent-cyan); text-decoration:underline; cursor:pointer;" id="hr-file-browse-btn">browse computer</span>
                   </div>
@@ -830,12 +830,12 @@
                       Target Requisition Role:
                     </label>
                     <select id="hr-cand-role-select" class="ats-select" style="width:100%; box-sizing:border-box;">
-                      <option value="Senior AI/ML Platform Engineer">Senior AI/ML Platform Engineer [🟢 Live Co-Active Hiring]</option>
-                      <option value="Staff Data Scientist & Advanced Analytics">Staff Data Scientist &amp; Advanced Analytics [🟢 Live Co-Active Hiring]</option>
-                      <option value="Staff Cloud Infrastructure & DevOps Architect">Staff Cloud Infrastructure &amp; DevOps Architect [🟢 Live Co-Active Hiring]</option>
-                      <option value="Full-Stack SDE & AI Application Engineer">Full-Stack SDE &amp; AI Application Engineer [🟢 Live Co-Active Hiring]</option>
-                      <option value="2026 AI Research & Engineering Campus Internship">2026 AI Research &amp; Engineering Campus Internship [🟢 Live Co-Active Hiring]</option>
-                      <option value="Data Science & Machine Learning Campus Internship">Data Science &amp; Machine Learning Campus Internship [🟢 Live Co-Active Hiring]</option>
+                      <option value="Senior AI/ML Platform Engineer">Senior AI/ML Platform Engineer [Live Co-Active Hiring]</option>
+                      <option value="Staff Data Scientist & Advanced Analytics">Staff Data Scientist &amp; Advanced Analytics [Live Co-Active Hiring]</option>
+                      <option value="Staff Cloud Infrastructure & DevOps Architect">Staff Cloud Infrastructure &amp; DevOps Architect [Live Co-Active Hiring]</option>
+                      <option value="Full-Stack SDE & AI Application Engineer">Full-Stack SDE &amp; AI Application Engineer [Live Co-Active Hiring]</option>
+                      <option value="2026 AI Research & Engineering Campus Internship">2026 AI Research &amp; Engineering Campus Internship [Live Co-Active Hiring]</option>
+                      <option value="Data Science & Machine Learning Campus Internship">Data Science &amp; Machine Learning Campus Internship [Live Co-Active Hiring]</option>
                     </select>
                   </div>
                 </div>
@@ -853,19 +853,19 @@
                 <!-- 1-Click Candidate Samples for HR to test instantly -->
                 <div class="hr-quick-sample-row" style="margin-top:10px; display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
                   <span style="font-size:11px; color:var(--text-muted); font-weight:700;">1-Click Sample Resumes:</span>
-                  <button type="button" class="btn-chip" id="hr-sample-lead-btn">⚡ AI Platform Lead</button>
-                  <button type="button" class="btn-chip" id="hr-sample-cloud-btn">☁️ Cloud Architect</button>
-                  <button type="button" class="btn-chip" id="hr-sample-grad-btn">🎓 GenAI Researcher</button>
+                  <button type="button" class="btn-chip" id="hr-sample-lead-btn">AI Platform Lead</button>
+                  <button type="button" class="btn-chip" id="hr-sample-cloud-btn">Cloud Architect</button>
+                  <button type="button" class="btn-chip" id="hr-sample-grad-btn">GenAI Researcher</button>
                 </div>
 
                 <!-- Action Button & Options -->
                 <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-top:14px; padding-top:10px; border-top:1px solid rgba(255,255,255,0.08);">
                   <label style="display:flex; align-items:center; gap:8px; font-size:12px; color:var(--text-secondary); cursor:pointer;">
                     <input type="checkbox" id="hr-auto-decide-checkbox" checked style="accent-color:#10b981;">
-                    <span>⚡ Automatically formulate official hiring recommendation &amp; email draft</span>
+                    <span>Automatically formulate official hiring recommendation &amp; email draft</span>
                   </label>
-                  <button type="button" class="btn-primary" id="hr-run-automation-btn" style="padding:10px 22px; font-weight:800; font-size:13px; display:inline-flex; align-items:center; gap:8px; background:linear-gradient(135deg, #0284c7 0%, #059669 100%);">
-                    <span>🚀</span> <span>Run 1-Click Complete HR Automation</span>
+                  <button type="button" class="btn-primary" id="hr-run-automation-btn" style="padding:10px 22px; font-weight:800; font-size:13px; display:inline-flex; align-items:center; gap:8px; background: #171b26; border: 1px solid rgba(237,237,237,0.12);">
+                    <span></span> <span>Run 1-Click Complete HR Automation</span>
                   </button>
                 </div>
               </div>
@@ -874,7 +874,7 @@
               <div class="hr-auto-output-col" id="hr-auto-output-col">
                 <!-- Initial Empty State -->
                 <div class="hr-auto-empty-state" id="hr-auto-empty-state">
-                  <div style="font-size:38px; margin-bottom:8px;">🤖</div>
+                  <div style="font-size:38px; margin-bottom:8px;"></div>
                   <h4 style="font-size:15px; color:#fff; font-weight:800; margin-bottom:4px;">Awaiting Candidate Intake</h4>
                   <p style="font-size:12px; color:var(--text-secondary); max-width:300px; margin:0 auto; line-height:1.5;">
                     Upload a resume file on the left or select a 1-click sample profile, then click <strong>Run 1-Click Complete HR Automation</strong> to watch the full multi-agent pipeline execute.
@@ -883,7 +883,7 @@
 
                 <!-- Live Pipeline Progress Tracker -->
                 <div class="hr-pipeline-progress" id="hr-pipeline-progress" style="display:none;">
-                  <h4 style="font-size:13px; font-weight:800; color:var(--accent-cyan); margin-bottom:10px;">⚡ Multi-Agent Pipeline Running...</h4>
+                  <h4 style="font-size:13px; font-weight:800; color:var(--accent-cyan); margin-bottom:10px;">Multi-Agent Pipeline Running...</h4>
                   <div class="hr-pipe-step" id="hp-step-1"><span>⏳</span> <span>1. NLP Parsing &amp; Skill Extraction</span></div>
                   <div class="hr-pipe-step" id="hp-step-2"><span>⏳</span> <span>2. Knowledge Base &amp; FAISS Vector Indexing</span></div>
                   <div class="hr-pipe-step" id="hp-step-3"><span>⏳</span> <span>3. Multi-Agent ML Compatibility Match (50/25/15/10)</span></div>
@@ -928,19 +928,19 @@
           <!-- Actions Bar -->
           <div class="batch-actions-bar">
             <button class="btn-load-demo" id="batch-load-demo-btn">
-              <span>🚀</span>
+              <span></span>
               <span>Load Demo Batch</span>
             </button>
-            <button class="btn-load-demo" id="batch-load-pool-btn" style="background:linear-gradient(135deg, #10b981 0%, #059669 100%); color:#fff; border:none; box-shadow:0 0 12px rgba(16,185,129,0.3);">
-              <span>⚡</span>
+            <button class="btn-load-demo" id="batch-load-pool-btn" style="background: #171b26; border: 1px solid rgba(237,237,237,0.12); color:#fff; border:none; box-shadow:0 0 12px rgba(16,185,129,0.3);">
+              <span></span>
               <span>Load 10 Real Candidates (Diverse Pool)</span>
             </button>
-            <button class="btn-load-demo" id="batch-sync-kb-btn" style="background:linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color:#fff; border:none; box-shadow:0 0 12px rgba(99,102,241,0.35);" title="Store and index all candidate resumes into the FAISS Knowledge Database">
-              <span>📚</span>
+            <button class="btn-load-demo" id="batch-sync-kb-btn" style="background: #171b26; border: 1px solid rgba(237,237,237,0.12); color:#fff; border:none; box-shadow:0 0 12px rgba(99,102,241,0.35);" title="Store and index all candidate resumes into the FAISS Knowledge Database">
+              <span></span>
               <span>Sync All Resumes to Knowledge Base</span>
             </button>
             <button class="btn-export" id="batch-export-csv-btn" disabled>
-              <span>📥</span>
+              <span></span>
               <span>Export CSV</span>
             </button>
           </div>
@@ -948,26 +948,26 @@
           <!-- Leaderboard Panel -->
           <div class="panel">
             <div class="panel-header">
-              <h3 class="panel-title">🏆 AI-Ranked Candidate Leaderboard</h3>
+              <h3 class="panel-title"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg> AI-Ranked Candidate Leaderboard</h3>
               <span class="badge-role" id="batch-leaderboard-badge">No Data</span>
             </div>
 
             <!-- Candidate Status Folder Pills -->
             <div class="cand-folder-nav" style="display:flex; align-items:center; gap:8px; padding:10px 16px; background:rgba(255,255,255,0.02); border-bottom:1px solid rgba(255,255,255,0.06); flex-wrap:wrap;">
-              <span style="font-size:11.5px; font-weight:700; color:var(--text-muted); text-transform:uppercase; letter-spacing:0.5px; margin-right:4px;">📁 Folders:</span>
+              <span style="font-size:11.5px; font-weight:700; color:var(--text-muted); text-transform:uppercase; letter-spacing:0.5px; margin-right:4px;">Folders:</span>
               <button type="button" class="cand-folder-tab active" data-folder="all" id="cand-folder-all" style="padding:4px 12px; font-size:12px; font-weight:600; border-radius:6px; background:rgba(56,189,248,0.15); border:1px solid rgba(56,189,248,0.4); color:var(--accent-cyan); cursor:pointer; display:inline-flex; align-items:center; gap:6px;">
-                <span>📁 All Cohort Candidates</span> <span class="folder-count-pill" id="cand-count-all" style="background:rgba(56,189,248,0.25); padding:1px 6px; border-radius:10px; font-size:10.5px;">0</span>
+                <span>All Cohort Candidates</span> <span class="folder-count-pill" id="cand-count-all" style="background:rgba(56,189,248,0.25); padding:1px 6px; border-radius:10px; font-size:10.5px;">0</span>
               </button>
               <button type="button" class="cand-folder-tab" data-folder="pending" id="cand-folder-pending" style="padding:4px 12px; font-size:12px; font-weight:600; border-radius:6px; background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.1); color:var(--text-secondary); cursor:pointer; display:inline-flex; align-items:center; gap:6px;">
                 <span>⏳ Pending Review &amp; Screening</span> <span class="folder-count-pill" id="cand-count-pending" style="background:rgba(255,255,255,0.08); padding:1px 6px; border-radius:10px; font-size:10.5px;">0</span>
               </button>
               <button type="button" class="cand-folder-tab" data-folder="completed" id="cand-folder-completed" style="padding:4px 12px; font-size:12px; font-weight:600; border-radius:6px; background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.1); color:var(--text-secondary); cursor:pointer; display:inline-flex; align-items:center; gap:6px;">
-                <span>✅ Completed Decisions &amp; Performance</span> <span class="folder-count-pill" id="cand-count-completed" style="background:rgba(255,255,255,0.08); padding:1px 6px; border-radius:10px; font-size:10.5px;">0</span>
+                <span>Completed Decisions &amp; Performance</span> <span class="folder-count-pill" id="cand-count-completed" style="background:rgba(255,255,255,0.08); padding:1px 6px; border-radius:10px; font-size:10.5px;">0</span>
               </button>
             </div>
 
             <div id="batch-leaderboard-empty" style="text-align:center; padding:40px 20px; color:var(--text-muted);">
-              <div style="font-size:48px; margin-bottom:12px;">🏆</div>
+              <div style="font-size:48px; margin-bottom:12px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg></div>
               <div style="font-weight:600; color:var(--text-secondary); margin-bottom:6px;">No Batch Ranking Loaded</div>
               <div style="font-size:13px;">Click "Load Demo Batch" above to see the pre-seeded leaderboard, or submit a new batch via the API.</div>
             </div>
@@ -977,7 +977,7 @@
           <!-- Skill Gap Frequency -->
           <div class="panel" id="batch-skill-gap-panel" style="display:none;">
             <div class="panel-header">
-              <h3 class="panel-title">⚠️ Top Missing Skills Across All Candidates</h3>
+              <h3 class="panel-title">Top Missing Skills Across All Candidates</h3>
             </div>
             <div id="batch-skill-gap-chart" style="display:flex; flex-direction:column; gap:8px;"></div>
           </div>
@@ -987,7 +987,7 @@
         <section class="view-section" id="section-employee-management">
           <!-- Plain-English How-to-Use Guide -->
           <div class="feature-guide-card">
-            <div class="guide-badge">📖 Employee Management &amp; Directory Guide</div>
+            <div class="guide-badge">Employee Management &amp; Directory Guide</div>
             <h4>Internal Staff Lifecycle, Role Administration &amp; Safe Record Governance</h4>
             <p>
               Manage active internal company employees, roles, departments, competencies, and optional resumes. 
@@ -1026,7 +1026,7 @@
             <div class="metric-card">
               <div class="metric-header">
                 <span class="metric-title">Active Employees</span>
-                <span class="metric-icon">👥</span>
+                <span class="metric-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
               </div>
               <div class="metric-value" id="emp-stat-total" style="color:var(--accent-cyan);">--</div>
               <div class="metric-sub" id="emp-stat-active-sub">Company Staff</div>
@@ -1034,7 +1034,7 @@
             <div class="metric-card">
               <div class="metric-header">
                 <span class="metric-title">Departments</span>
-                <span class="metric-icon">🏢</span>
+                <span class="metric-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg></span>
               </div>
               <div class="metric-value" id="emp-stat-depts" style="color:var(--accent-emerald);">--</div>
               <div class="metric-sub">Functional Divisions</div>
@@ -1050,7 +1050,7 @@
             <div class="metric-card">
               <div class="metric-header">
                 <span class="metric-title">Top Competency</span>
-                <span class="metric-icon">⚡</span>
+                <span class="metric-icon"></span>
               </div>
               <div class="metric-value" id="emp-stat-top-skill" style="color:var(--accent-amber); font-size:20px;">--</div>
               <div class="metric-sub">Key Internal Skill</div>
@@ -1061,24 +1061,24 @@
           <div class="panel">
             <div class="panel-header" style="flex-wrap:wrap; gap:12px;">
               <div>
-                <h3 class="panel-title">👥 Company Staff Directory</h3>
+                <h3 class="panel-title"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> Company Staff Directory</h3>
                 <span style="font-size:12px; color:var(--text-muted);" id="emp-directory-count-badge">Loading employee records...</span>
               </div>
               <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
                 <!-- View Mode Switcher: Desktop Card View (Default) vs Table View -->
                 <div class="emp-view-toggle-wrap" style="display:inline-flex; background:rgba(15,23,42,0.8); border:1px solid rgba(255,255,255,0.12); border-radius:8px; padding:2px;">
                   <button type="button" class="emp-view-btn active" id="emp-toggle-cards-btn" title="Desktop Card Grid Mode (Full Box Visibility Guarantee)" style="display:inline-flex; align-items:center; gap:5px; padding:5px 11px; font-size:11.5px; font-weight:700; border:none; border-radius:6px; cursor:pointer; background:#0284c7; color:#fff; transition:all 0.2s;">
-                    <span>🗂️</span> <span>Desktop Cards</span>
+                    <span></span> <span>Desktop Cards</span>
                   </button>
                   <button type="button" class="emp-view-btn" id="emp-toggle-table-btn" title="Table Mode" style="display:inline-flex; align-items:center; gap:5px; padding:5px 11px; font-size:11.5px; font-weight:700; border:none; border-radius:6px; cursor:pointer; background:transparent; color:var(--text-secondary); transition:all 0.2s;">
-                    <span>📋</span> <span>Table</span>
+                    <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></svg></span> <span>Table</span>
                   </button>
                 </div>
                 <button type="button" class="btn-primary" id="emp-open-add-btn" style="padding:7px 14px; font-size:12.5px;">
-                  <span>➕</span> <span>Add New Employee</span>
+                  <span></span> <span>Add New Employee</span>
                 </button>
                 <button type="button" class="btn-outline" id="emp-export-csv-btn" style="padding:7px 12px; font-size:12.5px;">
-                  <span>📥</span> <span>Export CSV</span>
+                  <span></span> <span>Export CSV</span>
                 </button>
                 <button type="button" class="btn-outline" id="emp-refresh-btn" style="padding:7px 12px; font-size:12.5px;">
                   <span>↻</span> <span>Refresh</span>
@@ -1089,13 +1089,13 @@
             <!-- Search and Filter Controls -->
             <div class="emp-filter-bar">
               <div class="emp-search-wrap">
-                <span class="emp-search-icon">🔍</span>
+                <span class="emp-search-icon"></span>
                 <input type="text" id="emp-search-input" placeholder="Search by name, employee ID, email, or skill (e.g. PyTorch, EMP-1001)..." class="emp-search-field">
-                <button type="button" id="emp-search-clear-btn" class="emp-clear-btn" style="display:none;" title="Clear search">✕</button>
+                <button type="button" id="emp-search-clear-btn" class="emp-clear-btn" style="display:none;" title="Clear search"></button>
               </div>
               <div class="emp-dropdown-group">
                 <select id="emp-dept-filter" class="emp-select-filter">
-                  <option value="all">🏢 All Departments</option>
+                  <option value="all"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg> All Departments</option>
                   <option value="Engineering">Engineering</option>
                   <option value="Data &amp; AI">Data &amp; AI</option>
                   <option value="DevOps &amp; Cloud">DevOps &amp; Cloud</option>
@@ -1103,10 +1103,10 @@
                   <option value="Human Resources">Human Resources</option>
                 </select>
                 <select id="emp-desig-filter" class="emp-select-filter">
-                  <option value="all">🎯 All Designations</option>
+                  <option value="all"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg> All Designations</option>
                 </select>
                 <select id="emp-status-filter" class="emp-select-filter">
-                  <option value="all">📊 All Statuses</option>
+                  <option value="all"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg> All Statuses</option>
                   <option value="ACTIVE">Active Staff</option>
                   <option value="ON_LEAVE">On Leave</option>
                   <option value="RESIGNED">Resigned</option>
@@ -1149,7 +1149,7 @@
               </table>
 
               <div id="emp-table-empty" style="display:none; text-align:center; padding:40px 20px; color:var(--text-muted);">
-                <div style="font-size:36px; margin-bottom:8px;">👥</div>
+                <div style="font-size:36px; margin-bottom:8px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
                 <div style="font-size:15px; font-weight:700; color:var(--text-secondary); margin-bottom:4px;">No Matching Employees Found</div>
                 <div style="font-size:12.5px;">Try adjusting your search criteria or filter options, or add a new employee.</div>
               </div>
@@ -1161,7 +1161,7 @@
         <section class="view-section" id="section-audit-trail">
           <!-- Plain-English How-to-Use Guide -->
           <div class="feature-guide-card">
-            <div class="guide-badge">📖 How to Use Audit Trail</div>
+            <div class="guide-badge">How to Use Audit Trail</div>
             <h4>Enterprise Observability &amp; Guardrail Compliance Ledger</h4>
             <p>
               The <strong>Audit Trail</strong> provides an immutable chronological log of every autonomous action performed by the platform. Designed for enterprise governance (SOC2, ISO 27001, HIPAA), it records API invocations, multi-agent decisions, RAG vector searches, and safety guardrail blocks.
@@ -1192,7 +1192,7 @@
             <div class="metric-card">
               <div class="metric-header">
                 <span class="metric-title">Total Events</span>
-                <span class="metric-icon">📋</span>
+                <span class="metric-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></svg></span>
               </div>
               <div class="metric-value" id="audit-stat-total" style="color:var(--accent-cyan);">--</div>
               <div class="metric-sub">System Activity Records</div>
@@ -1200,7 +1200,7 @@
             <div class="metric-card">
               <div class="metric-header">
                 <span class="metric-title">API Calls</span>
-                <span class="metric-icon">🌐</span>
+                <span class="metric-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
               </div>
               <div class="metric-value" id="audit-stat-api" style="color:var(--accent-indigo);">--</div>
               <div class="metric-sub">HTTP Request Events</div>
@@ -1208,7 +1208,7 @@
             <div class="metric-card">
               <div class="metric-header">
                 <span class="metric-title">Agent Executions</span>
-                <span class="metric-icon">🤖</span>
+                <span class="metric-icon"></span>
               </div>
               <div class="metric-value" id="audit-stat-agent" style="color:var(--accent-emerald);">--</div>
               <div class="metric-sub">Workflow Pipeline Runs</div>
@@ -1216,7 +1216,7 @@
             <div class="metric-card">
               <div class="metric-header">
                 <span class="metric-title">Security Events</span>
-                <span class="metric-icon">🔒</span>
+                <span class="metric-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
               </div>
               <div class="metric-value" id="audit-stat-security" style="color:var(--accent-amber);">--</div>
               <div class="metric-sub">Guardrail Interventions</div>
@@ -1225,7 +1225,7 @@
 
           <div class="panel">
             <div class="panel-header">
-              <h3 class="panel-title">📋 System Observability &amp; Audit Timeline</h3>
+              <h3 class="panel-title"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></svg> System Observability &amp; Audit Timeline</h3>
               <button class="btn-outline" id="audit-refresh-btn" style="padding:4px 12px; font-size:12px;">↻ Refresh</button>
             </div>
 
@@ -1241,7 +1241,7 @@
 
             <div class="audit-timeline" id="audit-timeline-container">
               <div style="text-align:center; padding:30px 20px; color:var(--text-muted);">
-                <div style="font-size:32px; margin-bottom:8px;">📋</div>
+                <div style="font-size:32px; margin-bottom:8px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></svg></div>
                 <div style="font-size:13px;">Loading audit trail events...</div>
               </div>
             </div>
@@ -1257,8 +1257,8 @@
               <div class="career-header-text">
                 <div style="display:flex; align-items:center; gap:10px; margin-bottom:8px; flex-wrap:wrap;">
                   <span class="career-badge-live"><span class="pulse-dot" style="display:inline-block; width:8px; height:8px; background:#10b981; border-radius:50%; box-shadow:0 0 10px #10b981;"></span> TALENT MARKET INTELLIGENCE</span>
-                  <span class="career-badge-verified">✓ Enterprise Compensation Corridors</span>
-                  <span class="career-badge-geo">📍 Regional Tech Hub Benchmarking</span>
+                  <span class="career-badge-verified">Enterprise Compensation Corridors</span>
+                  <span class="career-badge-geo">Regional Tech Hub Benchmarking</span>
                 </div>
                 <h2 style="font-size:24px; font-weight:800; color:#fff; letter-spacing:-0.5px; margin-bottom:6px;">
                   Competitor Talent Market Intelligence &amp; Compensation Benchmarking
@@ -1270,7 +1270,7 @@
 
               <div class="career-header-metrics">
                 <button type="button" class="btn-toggle-wide-layout" id="cm-toggle-wide-btn" title="Toggle full-screen wide view for job cards">
-                  <span id="cm-wide-icon">⛶</span> <span id="cm-wide-text">Full Width View</span>
+                  <span id="cm-wide-icon"></span> <span id="cm-wide-text">Full Width View</span>
                 </button>
                 <div class="career-metric-pill">
                   <span class="career-metric-num" id="cm-stat-locations">9</span>
@@ -1305,15 +1305,15 @@
                   <!-- Quick Sample Loaders -->
                   <div class="career-quick-samples">
                     <span style="font-size:11.5px; color:var(--text-muted); font-weight:600;">1-Click Benchmark Profiles:</span>
-                    <button type="button" class="btn-chip" id="cm-sample-ai-btn">⚡ AI/ML Systems Lead (Lateral Benchmark)</button>
-                    <button type="button" class="btn-chip" id="cm-sample-intern-btn">🎓 GenAI Research Fellow (Campus Benchmark)</button>
-                    <button type="button" class="btn-chip" id="cm-sample-sde-btn">⚡ Cloud Distributed Systems (Rival Tech Hub)</button>
+                    <button type="button" class="btn-chip" id="cm-sample-ai-btn">AI/ML Systems Lead (Lateral Benchmark)</button>
+                    <button type="button" class="btn-chip" id="cm-sample-intern-btn">GenAI Research Fellow (Campus Benchmark)</button>
+                    <button type="button" class="btn-chip" id="cm-sample-sde-btn">Cloud Distributed Systems (Rival Tech Hub)</button>
                   </div>
 
                   <!-- File Upload Box -->
                   <div class="career-upload-zone" id="cm-dropzone">
                     <input type="file" id="cm-file-input" accept=".pdf,.docx,.txt,.md" style="display:none;">
-                    <div style="font-size:28px; margin-bottom:4px;">📄</div>
+                    <div style="font-size:28px; margin-bottom:4px;"></div>
                     <div style="font-size:12.5px; font-weight:700; color:#fff;" id="cm-file-status">Drag &amp; drop resume file, or <span style="color:var(--accent-cyan); cursor:pointer; text-decoration:underline;" id="cm-file-trigger">browse computer</span></div>
                     <div style="font-size:11px; color:var(--text-muted); margin-top:2px;">Supports PDF, DOCX, TXT, Markdown (Parsed via dense RAG Loader)</div>
                   </div>
@@ -1330,13 +1330,13 @@
                   <!-- Auto-Detected Domain, Location & Skills Live Signal -->
                   <div class="career-detected-bar" id="cm-detected-bar" style="display:none;">
                     <div class="detected-chip" id="cm-detected-domain-chip" style="background:rgba(139,92,246,0.18); border-color:rgba(139,92,246,0.4); color:#c4b5fd;">
-                      <span class="det-icon">🧠</span> <span id="cm-detected-domain-text">Domain: Detecting Domain...</span>
+                      <span class="det-icon"></span> <span id="cm-detected-domain-text">Domain: Detecting Domain...</span>
                     </div>
                     <div class="detected-chip" id="cm-detected-loc-chip">
-                      <span class="det-icon">📍</span> <span id="cm-detected-loc-text">Location: Detecting...</span>
+                      <span class="det-icon"></span> <span id="cm-detected-loc-text">Location: Detecting...</span>
                     </div>
                     <div class="detected-chip" id="cm-detected-skills-chip">
-                      <span class="det-icon">⚡</span> <span id="cm-detected-skills-text">Skills: 0 detected</span>
+                      <span class="det-icon"></span> <span id="cm-detected-skills-text">Skills: 0 detected</span>
                     </div>
                   </div>
                 </div>
@@ -1354,17 +1354,17 @@
                   <!-- Opportunity Type Selector (Jobs vs Internships) -->
                   <div class="career-opportunity-type-picker" style="margin-bottom:14px;">
                     <label style="font-size:11.5px; font-weight:700; color:var(--text-secondary); display:block; margin-bottom:6px;">
-                      🎯 Hiring Track &amp; Seniority Level:
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg> Hiring Track &amp; Seniority Level:
                     </label>
                     <div class="opportunity-toggle-group" id="cm-opp-type-group">
                       <button type="button" class="opp-toggle-btn active" data-opp="all">
-                        <span class="btn-icon">🌟</span> <span>All Levels</span>
+                        <span class="btn-icon"></span> <span>All Levels</span>
                       </button>
                       <button type="button" class="opp-toggle-btn" data-opp="job">
-                        <span class="btn-icon">💼</span> <span>Full-Time / Lateral</span>
+                        <span class="btn-icon"></span> <span>Full-Time / Lateral</span>
                       </button>
                       <button type="button" class="opp-toggle-btn" data-opp="internship">
-                        <span class="btn-icon">🎓</span> <span>Campus / University</span>
+                        <span class="btn-icon"></span> <span>Campus / University</span>
                       </button>
                     </div>
                   </div>
@@ -1387,7 +1387,7 @@
                   <!-- Work Mode & Target Domain Filters Row -->
                   <div class="career-controls-row" style="margin-top:14px;">
                     <div class="career-form-group">
-                      <label for="cm-work-mode" style="font-size:11.5px; font-weight:700; color:var(--text-secondary);">💼 Work Mode Policy Alignment:</label>
+                      <label for="cm-work-mode" style="font-size:11.5px; font-weight:700; color:var(--text-secondary);">Work Mode Policy Alignment:</label>
                       <select id="cm-work-mode" class="career-select">
                         <option value="any">Any Mode (Remote + Hybrid + On-Site)</option>
                         <option value="remote">100% Remote Only</option>
@@ -1397,9 +1397,9 @@
                     </div>
 
                     <div class="career-form-group">
-                      <label for="cm-target-domain" style="font-size:11.5px; font-weight:700; color:var(--text-secondary);">🧠 Competitor Domain Track Benchmark:</label>
+                      <label for="cm-target-domain" style="font-size:11.5px; font-weight:700; color:var(--text-secondary);">Competitor Domain Track Benchmark:</label>
                       <select id="cm-target-domain" class="career-select">
-                        <option value="auto">⚡ Auto-Detect from Resume Domain</option>
+                        <option value="auto">Auto-Detect from Resume Domain</option>
                         <option value="genai">Generative AI &amp; Autonomous Agents</option>
                         <option value="ai_ml">AI / Machine Learning Systems</option>
                         <option value="software_engineer">Software Development (Full-Stack &amp; Cloud)</option>
@@ -1422,7 +1422,7 @@
                 <!-- STEP 3: Action Match Trigger Button -->
                 <div style="margin-top:16px; display:flex; gap:10px;">
                   <button type="button" class="btn-primary" id="cm-match-btn" style="flex:1; padding:12px 18px; font-size:13.5px; font-weight:800;">
-                    <span>⚡</span> <span>Run Competitor Market Intelligence &amp; Comp Benchmark</span>
+                    <span></span> <span>Run Competitor Market Intelligence &amp; Comp Benchmark</span>
                   </button>
                   <button type="button" class="btn-outline" id="cm-reset-btn" style="padding:12px 14px;">Reset</button>
                 </div>
@@ -1436,7 +1436,7 @@
                 <div class="career-results-topbar">
                   <div>
                     <h3 style="font-size:16px; font-weight:800; color:#fff;" id="cm-results-headline">
-                      🏢 Competitor Talent Density, Campus Facilities &amp; Compensation Benchmarks
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg> Competitor Talent Density, Campus Facilities &amp; Compensation Benchmarks
                     </h3>
                     <p style="font-size:12px; color:var(--text-secondary);" id="cm-results-subhead">
                       Live competitor talent intelligence with real corporate campus photography, exact tech park addresses, skill overlap, and verified compensation ranges.
@@ -1452,7 +1452,7 @@
                 <!-- Live Candidate Domain Indicator Banner -->
                 <div class="candidate-domain-strip" id="cm-domain-banner" style="display:none;">
                   <div style="display:flex; align-items:center; gap:8px;">
-                    <span style="font-size:16px;">🎯</span>
+                    <span style="font-size:16px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span>
                     <div>
                       <span style="font-size:11px; text-transform:uppercase; letter-spacing:0.5px; color:var(--accent-cyan); font-weight:800; display:block;">Candidate Domain Classification</span>
                       <strong id="cm-domain-name" style="color:#fff; font-size:13px;">Generative AI &amp; Autonomous Agents</strong>
@@ -1467,7 +1467,7 @@
                 <div class="active-companies-photo-strip" id="cm-companies-strip">
                   <div class="strip-header">
                     <div style="display:flex; align-items:center; gap:6px;">
-                      <span style="font-size:13px;">🏢</span>
+                      <span style="font-size:13px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg></span>
                       <span class="strip-title">Rival Corporate Campuses &amp; Engineering Headquarters:</span>
                     </div>
                     <span class="strip-sub">Click any competitor to inspect talent corridor &amp; compensation</span>
@@ -1482,14 +1482,14 @@
                   <div class="results-filter-row-top">
                     <div class="results-type-pills" id="cm-results-filter-pills">
                       <span class="filter-pills-label">View:</span>
-                      <button type="button" class="type-pill-btn active" data-filter="all">🌟 All Levels</button>
-                      <button type="button" class="type-pill-btn" data-filter="job">💼 Full-Time / Lateral</button>
-                      <button type="button" class="type-pill-btn" data-filter="internship">🎓 Campus / University</button>
+                      <button type="button" class="type-pill-btn active" data-filter="all">All Levels</button>
+                      <button type="button" class="type-pill-btn" data-filter="job">Full-Time / Lateral</button>
+                      <button type="button" class="type-pill-btn" data-filter="internship">Campus / University</button>
                     </div>
                   </div>
                   <div class="results-filter-row-bottom">
                     <div class="search-mini-wrap">
-                      <span class="search-mini-icon">🔍</span>
+                      <span class="search-mini-icon"></span>
                       <input type="text" id="cm-search-filter" class="search-mini-input" placeholder="Search company, skill (e.g. PyTorch, FAISS), role, campus, or address...">
                     </div>
                     <select id="cm-sort-select" class="sort-mini-select">
@@ -1508,12 +1508,12 @@
                   <div>
                     <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; flex-wrap:wrap; gap:8px;">
                       <div style="display:flex; align-items:center; gap:8px;">
-                        <span style="font-size:12.5px; font-weight:700; color:#fff; text-transform:uppercase; letter-spacing:0.5px;">🏢 Live Market Requisitions</span>
+                        <span style="font-size:12.5px; font-weight:700; color:#fff; text-transform:uppercase; letter-spacing:0.5px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg> Live Market Requisitions</span>
                         <span style="font-size:11px; color:var(--text-muted);">(Full Width Mode)</span>
                       </div>
                       <div style="display:flex; align-items:center; gap:8px;">
                         <button type="button" class="btn-outline cm-toggle-bench-btn" id="cm-toggle-pinned-bench-btn" style="padding:4px 10px; font-size:11.5px; border-color:rgba(56,189,248,0.35); color:var(--accent-cyan); display:inline-flex; align-items:center; gap:5px;">
-                          <span>📌</span> <span id="cm-toggle-bench-label">Show Pinned Bench (0)</span>
+                          <span></span> <span id="cm-toggle-bench-label">Show Pinned Bench (0)</span>
                         </button>
                         <span style="font-size:11px; color:var(--text-muted);">Click "Pin Benchmark" on any card to compare</span>
                       </div>
@@ -1521,14 +1521,14 @@
                     <div class="company-matches-grid" id="cm-matches-container">
                       <!-- Empty initial state with visual hint -->
                       <div class="cm-empty-state">
-                        <div style="font-size:44px; margin-bottom:12px;">🏢</div>
+                        <div style="font-size:44px; margin-bottom:12px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg></div>
                         <h4 style="font-size:16px; font-weight:700; color:#fff; margin-bottom:6px;">Ready for Competitor Talent &amp; Compensation Benchmarking</h4>
                         <p style="font-size:12.5px; color:var(--text-secondary); max-width:440px; margin:0 auto 16px auto; line-height:1.5;">
                           Upload an applicant resume or select a benchmark profile on the left, pick target tech corridors, and run intelligence analysis to inspect competitor compensation, exact tech park addresses, and skill overlap.
                         </p>
                         <div style="display:flex; justify-content:center; gap:10px; flex-wrap:wrap;">
-                          <button type="button" class="btn-primary" id="cm-empty-intern-trigger">🎓 Load Campus Fellow Sample</button>
-                          <button type="button" class="btn-outline" id="cm-empty-sample-trigger">⚡ Load AI/ML Systems Lead Sample</button>
+                          <button type="button" class="btn-primary" id="cm-empty-intern-trigger">Load Campus Fellow Sample</button>
+                          <button type="button" class="btn-outline" id="cm-empty-sample-trigger">Load AI/ML Systems Lead Sample</button>
                         </div>
                       </div>
                     </div>
@@ -1538,13 +1538,13 @@
                   <div class="pinned-benchmarks-panel" id="cm-pinned-benchmarks-column" style="display:none; background:rgba(15,23,42,0.85); border:1px solid rgba(56,189,248,0.35); border-radius:12px; padding:16px; box-shadow:0 8px 32px rgba(0,0,0,0.35); backdrop-filter:blur(10px);">
                     <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; border-bottom:1px solid rgba(255,255,255,0.08); padding-bottom:10px;">
                       <div style="display:flex; align-items:center; gap:8px;">
-                        <span style="font-size:16px;">📌</span>
+                        <span style="font-size:16px;"></span>
                         <h4 style="font-size:13px; font-weight:800; color:#fff; margin:0; text-transform:uppercase; letter-spacing:0.5px;">Pinned Benchmarks Bench</h4>
                       </div>
                       <div style="display:flex; align-items:center; gap:8px;">
                         <span id="cm-pinned-count-badge" style="font-size:11px; font-family:var(--font-mono); font-weight:800; padding:2px 8px; border-radius:10px; background:rgba(56,189,248,0.18); color:var(--accent-cyan); border:1px solid rgba(56,189,248,0.35);">0 Pinned</span>
                         <button type="button" id="cm-close-pinned-bench-btn" class="cm-close-bench-btn" title="Close Pinned Bench to view Job Description in Full Width" style="background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); color:#cbd5e1; border-radius:6px; padding:3px 8px; font-size:11.5px; cursor:pointer; font-weight:700;">
-                          ✕ Close
+                          Close
                         </button>
                       </div>
                     </div>
@@ -1552,7 +1552,7 @@
                     <!-- Dynamic Pinned Cards Container -->
                     <div id="cm-pinned-cards-list" style="display:flex; flex-direction:column; gap:10px;">
                       <div class="cm-pinned-empty" id="cm-pinned-empty-placeholder" style="text-align:center; padding:32px 14px; color:var(--text-muted); font-size:12px; border:1px dashed rgba(255,255,255,0.12); border-radius:8px;">
-                        <div style="font-size:28px; margin-bottom:6px;">📌</div>
+                        <div style="font-size:28px; margin-bottom:6px;"></div>
                         <strong style="color:var(--text-secondary); display:block; margin-bottom:4px;">No Benchmarks Pinned Yet</strong>
                         <span>Click the <strong>"Pin Benchmark"</strong> button on any rival requisition to compare compensation, campus addresses, and skill overlap in this separate column.</span>
                       </div>
@@ -1570,11 +1570,11 @@
           <div class="recruiter-header-banner">
             <div>
               <div style="display:flex; align-items:center; gap:10px; margin-bottom:6px;">
-                <span style="font-size:24px;">🎯</span>
+                <span style="font-size:24px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span>
                 <h2 style="font-size:20px; font-weight:800; font-family:var(--font-display); color:#fff; letter-spacing:-0.02em;">
                   TalentGraph Recruiter Command Center
                 </h2>
-                <span class="live-badge" style="background:linear-gradient(135deg,#00f0ff,#8b5cf6); color:#030712; font-size:10.5px; font-weight:800; padding:2px 8px; border-radius:10px;">ENTERPRISE MNC</span>
+                <span class="live-badge" style="background: #171b26; border: 1px solid rgba(237,237,237,0.12); color:#030712; font-size:10.5px; font-weight:800; padding:2px 8px; border-radius:10px;">ENTERPRISE MNC</span>
               </div>
               <p style="font-size:12.5px; color:var(--text-secondary); max-width:680px; line-height:1.5;">
                 Orchestrate multi-agent candidate screening with deterministic 50/25/15/10 weighting, factual citation verification, DEI bias-masking, and Human-in-the-Loop decision governance.
@@ -1595,27 +1595,27 @@
               <!-- Fast Requisition Selector -->
               <div>
                 <select id="recruiter-job-selector" class="recruiter-req-selector">
-                  <option value="flipkart-ai-recsys">Flipkart (Bellandur, Bengaluru) · Lead AI Platform &amp; RecSys Architect [🟢 Live Co-Active Hiring]</option>
-                  <option value="swiggy-dispatch-ml">Swiggy (Koramangala, Bengaluru) · Staff Real-Time Dispatch &amp; ML Routing Engineer [🟢 Live Co-Active Hiring]</option>
-                  <option value="razorpay-fintech-sre">Razorpay (Koramangala, Bengaluru) · Staff Fintech Cloud Infrastructure &amp; SRE Lead [🟢 Live Co-Active Hiring]</option>
-                  <option value="cred-fullstack-ai">CRED (Indiranagar, Bengaluru) · Senior Full-Stack AI &amp; Microservices Engineer [🟢 Live Co-Active Hiring]</option>
-                  <option value="zerodha-trading-systems">Zerodha (JP Nagar, Bengaluru) · High-Throughput Trading Systems &amp; Distributed Systems SDE [🟢 Live Co-Active Hiring]</option>
-                  <option value="phonepe-security-dpdp">PhonePe (Bellandur, Bengaluru) · Principal Security &amp; DPDP Compliance Governance Architect [🟢 Live Co-Active Hiring]</option>
-                  <option value="infosys-topaz-agentic">Infosys Topaz (Electronic City, Bengaluru) · Generative AI &amp; Autonomous Agent Specialist [🟢 Live Co-Active Hiring]</option>
-                  <option value="wipro-ai360-datascience">Wipro AI360 (Sarjapur, Bengaluru) · Staff Data Scientist &amp; Enterprise Analytics Lead [🟢 Live Co-Active Hiring]</option>
-                  <option value="google-deep-learning">Google India (Old Airport Road, Bengaluru) · Senior Deep Learning Research Scientist [🟢 Live Co-Active Hiring]</option>
-                  <option value="amazon-cloud-devops">Amazon India (World Trade Center, Bengaluru) · Staff Cloud Infrastructure &amp; DevOps Architect [🟢 Live Co-Active Hiring]</option>
-                  <option value="microsoft-agentic-systems">Microsoft India (Outer Ring Road, Bengaluru) · Lead Azure Multi-Agent Systems Engineer [🟢 Live Co-Active Hiring]</option>
-                  <option value="inmobi-streaming-pipeline">InMobi (Indiranagar, Bengaluru) · Big Data &amp; Real-Time Streaming Pipeline Architect [🟢 Live Co-Active Hiring]</option>
-                  <option value="myntra-cv-search">Myntra (Koramangala, Bengaluru) · Computer Vision &amp; Fashion Search AI Engineer [🟢 Live Co-Active Hiring]</option>
-                  <option value="ola-edge-ai">Ola Electric (Koramangala, Bengaluru) · Autonomous Systems &amp; Edge AI Engineer [🟢 Live Co-Active Hiring]</option>
-                  <option value="tcs-cloud-transformation">TCS (Whitefield, Bengaluru) · Enterprise Cloud Transformation &amp; Microservices Lead [🟢 Live Co-Active Hiring]</option>
-                  <option value="campus-intern-research">TalentGraph Labs (Bengaluru Hub) · 2026 AI Research &amp; Engineering Campus Internship [🟢 Live Co-Active Hiring]</option>
+                  <option value="flipkart-ai-recsys">Flipkart (Bellandur, Bengaluru) · Lead AI Platform &amp; RecSys Architect [Live Co-Active Hiring]</option>
+                  <option value="swiggy-dispatch-ml">Swiggy (Koramangala, Bengaluru) · Staff Real-Time Dispatch &amp; ML Routing Engineer [Live Co-Active Hiring]</option>
+                  <option value="razorpay-fintech-sre">Razorpay (Koramangala, Bengaluru) · Staff Fintech Cloud Infrastructure &amp; SRE Lead [Live Co-Active Hiring]</option>
+                  <option value="cred-fullstack-ai">CRED (Indiranagar, Bengaluru) · Senior Full-Stack AI &amp; Microservices Engineer [Live Co-Active Hiring]</option>
+                  <option value="zerodha-trading-systems">Zerodha (JP Nagar, Bengaluru) · High-Throughput Trading Systems &amp; Distributed Systems SDE [Live Co-Active Hiring]</option>
+                  <option value="phonepe-security-dpdp">PhonePe (Bellandur, Bengaluru) · Principal Security &amp; DPDP Compliance Governance Architect [Live Co-Active Hiring]</option>
+                  <option value="infosys-topaz-agentic">Infosys Topaz (Electronic City, Bengaluru) · Generative AI &amp; Autonomous Agent Specialist [Live Co-Active Hiring]</option>
+                  <option value="wipro-ai360-datascience">Wipro AI360 (Sarjapur, Bengaluru) · Staff Data Scientist &amp; Enterprise Analytics Lead [Live Co-Active Hiring]</option>
+                  <option value="google-deep-learning">Google India (Old Airport Road, Bengaluru) · Senior Deep Learning Research Scientist [Live Co-Active Hiring]</option>
+                  <option value="amazon-cloud-devops">Amazon India (World Trade Center, Bengaluru) · Staff Cloud Infrastructure &amp; DevOps Architect [Live Co-Active Hiring]</option>
+                  <option value="microsoft-agentic-systems">Microsoft India (Outer Ring Road, Bengaluru) · Lead Azure Multi-Agent Systems Engineer [Live Co-Active Hiring]</option>
+                  <option value="inmobi-streaming-pipeline">InMobi (Indiranagar, Bengaluru) · Big Data &amp; Real-Time Streaming Pipeline Architect [Live Co-Active Hiring]</option>
+                  <option value="myntra-cv-search">Myntra (Koramangala, Bengaluru) · Computer Vision &amp; Fashion Search AI Engineer [Live Co-Active Hiring]</option>
+                  <option value="ola-edge-ai">Ola Electric (Koramangala, Bengaluru) · Autonomous Systems &amp; Edge AI Engineer [Live Co-Active Hiring]</option>
+                  <option value="tcs-cloud-transformation">TCS (Whitefield, Bengaluru) · Enterprise Cloud Transformation &amp; Microservices Lead [Live Co-Active Hiring]</option>
+                  <option value="campus-intern-research">TalentGraph Labs (Bengaluru Hub) · 2026 AI Research &amp; Engineering Campus Internship [Live Co-Active Hiring]</option>
                 </select>
               </div>
 
               <button type="button" class="btn-primary" id="recruiter-screen-btn" style="padding:10px 18px; font-weight:700;">
-                <span>⚡</span>
+                <span></span>
                 <span>Run Agent Screen</span>
               </button>
             </div>
@@ -1628,7 +1628,7 @@
               <!-- Job Criteria Card -->
               <div class="mnc-glow-card" style="padding:18px; margin-bottom:18px;">
                 <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
-                  <span style="font-size:13px; font-weight:700; color:#fff; text-transform:uppercase; letter-spacing:0.5px;">📋 Requisition Criteria &amp; Weights</span>
+                  <span style="font-size:13px; font-weight:700; color:#fff; text-transform:uppercase; letter-spacing:0.5px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></svg> Requisition Criteria &amp; Weights</span>
                   <span style="font-size:11px; font-family:var(--font-mono); color:var(--accent-cyan);">Strict 50/25/15/10 Rule</span>
                 </div>
                 <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; font-size:12px; margin-bottom:12px;">
@@ -1653,7 +1653,7 @@
 
               <!-- Shortlist Container -->
               <div style="margin-bottom:12px; display:flex; justify-content:space-between; align-items:center;">
-                <h3 style="font-size:14px; font-weight:700; color:#fff;">🏆 Ranked Candidate Shortlist</h3>
+                <h3 style="font-size:14px; font-weight:700; color:#fff;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg> Ranked Candidate Shortlist</h3>
                 <span id="shortlist-count-badge" style="font-size:11.5px; color:var(--text-muted); font-family:var(--font-mono);">3 Candidates Evaluated</span>
               </div>
 
@@ -1670,7 +1670,7 @@
                   <div>
                     <div style="display:flex; align-items:center; gap:10px;">
                       <h3 id="panel-candidate-name" style="font-size:18px; font-weight:800; color:#fff;">Alex Mercer</h3>
-                      <span class="critic-verified-pill" id="panel-critic-badge">✓ Critic Verified</span>
+                      <span class="critic-verified-pill" id="panel-critic-badge">Critic Verified</span>
                     </div>
                     <div id="panel-candidate-subtitle" style="font-size:12.5px; color:var(--text-secondary); margin-top:4px;">
                       Senior AI Architect · 7.5 Years Experience · San Francisco, CA
@@ -1682,7 +1682,7 @@
                 <!-- Match Formula Breakdown -->
                 <div style="margin-bottom:20px;">
                   <h4 style="font-size:13px; font-weight:700; color:#fff; margin-bottom:12px; text-transform:uppercase; letter-spacing:0.4px;">
-                    📊 Match Formula Scoring Breakdown
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg> Match Formula Scoring Breakdown
                   </h4>
 
                   <div class="breakdown-row">
@@ -1721,7 +1721,7 @@
                 <!-- Factual Critic Citations Box -->
                 <div style="margin-bottom:20px;">
                   <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
-                    <span style="font-size:12px; font-weight:700; color:#fff;">🛡️ Critic-Audited Factual Evidence</span>
+                    <span style="font-size:12px; font-weight:700; color:#fff;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> Critic-Audited Factual Evidence</span>
                     <span style="font-size:11px; color:#34d399; font-family:var(--font-mono);">0 Hallucinations Detected</span>
                   </div>
                   <div class="critic-quote-box" id="panel-critic-quote">
@@ -1735,7 +1735,7 @@
                 <!-- Human-in-the-Loop Decision Console -->
                 <div class="hitl-action-container">
                   <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
-                    <span style="font-size:13px; font-weight:800; color:#fff;">✋ Human Decision Required (HITL)</span>
+                    <span style="font-size:13px; font-weight:800; color:#fff;">Human Decision Required (HITL)</span>
                     <span style="font-size:11px; color:var(--accent-amber); font-weight:700;">System Never Auto-Decides</span>
                   </div>
                   <p style="font-size:12px; color:var(--text-muted); margin-bottom:12px; line-height:1.4;">
@@ -1744,13 +1744,13 @@
 
                   <div class="hitl-buttons-group">
                     <button type="button" class="btn-hitl-approve" id="btn-hitl-approve">
-                      ✓ Approve Candidate
+                      Approve Candidate
                     </button>
                     <button type="button" class="btn-hitl-hold" id="btn-hitl-hold">
                       ⏸ Place on Hold
                     </button>
                     <button type="button" class="btn-hitl-reject" id="btn-hitl-reject">
-                      ✕ Decline
+                      Decline
                     </button>
                   </div>
 
@@ -1765,7 +1765,7 @@
                   <div id="hitl-decision-status-banner-box" style="margin-bottom:12px; display:none;"></div>
 
                   <button type="button" class="btn-primary" id="btn-submit-hitl" style="width:100%; padding:10px; font-weight:700;">
-                    <span>🔒</span>
+                    <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
                     <span>Commit Official Recruiter Decision</span>
                   </button>
                 </div>
@@ -1773,8 +1773,8 @@
                 <!-- Communicator AI Email Draft Box -->
                 <div style="margin-top:20px; padding:16px; background:rgba(0,0,0,0.3); border:1px solid var(--border-subtle); border-radius:var(--radius-md);">
                   <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
-                    <span style="font-size:12px; font-weight:700; color:#fff;">✉️ Communicator AI: Personalized Outreach Draft</span>
-                    <button type="button" class="btn-xs-glass" id="btn-copy-email">📋 Copy Draft</button>
+                    <span style="font-size:12px; font-weight:700; color:#fff;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> Communicator AI: Personalized Outreach Draft</span>
+                    <button type="button" class="btn-xs-glass" id="btn-copy-email"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></svg> Copy Draft</button>
                   </div>
                   <div style="font-size:11.5px; color:var(--text-muted); margin-bottom:6px;">
                     Subject: <strong id="email-draft-subject" style="color:#fff;">Interview Invitation: Lead AI Platform Architect with Microsoft Azure Team</strong>
@@ -1795,10 +1795,10 @@ We would love to invite you to a 45-minute technical conversation with our platf
         <!-- 15. ENTERPRISE ATS INTEGRATIONS & INTERNAL MOBILITY (PHASE 5) -->
         <section class="view-section" id="section-ats-expansion">
           <!-- ATS Header Banner -->
-          <div class="recruiter-header-banner" style="background:linear-gradient(135deg, rgba(16,185,129,0.12) 0%, rgba(56,189,248,0.12) 100%);">
+          <div class="recruiter-header-banner" style="background: #171b26; border: 1px solid rgba(237,237,237,0.12);">
             <div>
               <div style="display:flex; align-items:center; gap:10px; margin-bottom:6px;">
-                <span style="font-size:24px;">🌐</span>
+                <span style="font-size:24px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
                 <h2 style="font-size:20px; font-weight:800; font-family:var(--font-display); color:#fff; letter-spacing:-0.02em;">
                   Enterprise ATS &amp; Internal Talent Mobility Hub
                 </h2>
@@ -1811,11 +1811,11 @@ We would love to invite you to a 45-minute technical conversation with our platf
 
             <div style="display:flex; gap:10px; flex-wrap:wrap;">
               <button type="button" class="btn-primary" id="btn-sync-all-ats" style="padding:10px 16px; font-weight:700;">
-                <span>⚡</span>
+                <span></span>
                 <span>Sync All ATS Providers</span>
               </button>
               <button type="button" class="btn-outline" id="btn-export-ats-decisions" style="padding:10px 16px;">
-                <span>🔄</span>
+                <span></span>
                 <span>Export Decisions to ATS</span>
               </button>
             </div>
@@ -1827,7 +1827,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
             <div class="ats-provider-card">
               <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
                 <div style="display:flex; align-items:center; gap:8px;">
-                  <span style="font-size:20px;">🌱</span>
+                  <span style="font-size:20px;"></span>
                   <h4 style="font-size:15px; font-weight:700; color:#fff;">Greenhouse ATS</h4>
                 </div>
                 <span class="critic-verified-pill" style="font-size:10px;">CONNECTED</span>
@@ -1848,7 +1848,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
             <div class="ats-provider-card">
               <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
                 <div style="display:flex; align-items:center; gap:8px;">
-                  <span style="font-size:20px;">⚖️</span>
+                  <span style="font-size:20px;"></span>
                   <h4 style="font-size:15px; font-weight:700; color:#fff;">Lever Postings &amp; Hire</h4>
                 </div>
                 <span class="critic-verified-pill" style="font-size:10px;">CONNECTED</span>
@@ -1869,7 +1869,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
             <div class="ats-provider-card">
               <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
                 <div style="display:flex; align-items:center; gap:8px;">
-                  <span style="font-size:20px;">🏢</span>
+                  <span style="font-size:20px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg></span>
                   <h4 style="font-size:15px; font-weight:700; color:#fff;">Workday HCM Enterprise</h4>
                 </div>
                 <span class="critic-verified-pill" style="font-size:10px;">CONNECTED</span>
@@ -1891,7 +1891,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
           <div class="mnc-glow-card" style="padding:22px; margin-bottom:20px;">
             <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
               <div>
-                <h3 style="font-size:16px; font-weight:800; color:#fff;">📥 Live Synchronized ATS Candidate Pipeline</h3>
+                <h3 style="font-size:16px; font-weight:800; color:#fff;">Live Synchronized ATS Candidate Pipeline</h3>
                 <p style="font-size:12px; color:var(--text-secondary); margin-top:2px;">
                   Active candidate applicant records retrieved via Greenhouse, Lever, and Workday enterprise connectors.
                 </p>
@@ -1907,7 +1907,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
           <div class="mnc-glow-card" style="padding:22px;">
             <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px;">
               <div>
-                <h3 style="font-size:16px; font-weight:800; color:#fff;">🏢 Enterprise Internal Talent Pool &amp; Skill Benchmark Analytics</h3>
+                <h3 style="font-size:16px; font-weight:800; color:#fff;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg> Enterprise Internal Talent Pool &amp; Skill Benchmark Analytics</h3>
                 <p style="font-size:12.5px; color:var(--text-secondary); margin-top:2px;">
                   Autonomous talent analytics for HR leaders evaluating internal candidate benchmarks against open senior requisitions.
                 </p>
@@ -1935,8 +1935,8 @@ We would love to invite you to a 45-minute technical conversation with our platf
                   <strong>Valid Business Reason:</strong> Top 5% contributor with 94% stack alignment for Lead AI Architect. Internal redeployment saves $45,000 in agency recruitment fees, achieves productive ramp-up within 14 days, and retains core architectural knowledge.
                 </div>
                 <div style="display:flex; gap:8px; margin-top:8px;">
-                  <button type="button" class="btn-xs-glass btn-mobility-transfer" data-employee="Vikram Rao" style="background:#10b981; color:#fff; font-weight:700;">✓ Approve Internal Transfer</button>
-                  <button type="button" class="btn-xs-glass btn-mobility-interview" data-employee="Vikram Rao">📅 Schedule Transition Screen</button>
+                  <button type="button" class="btn-xs-glass btn-mobility-transfer" data-employee="Vikram Rao" style="background:#10b981; color:#fff; font-weight:700;">Approve Internal Transfer</button>
+                  <button type="button" class="btn-xs-glass btn-mobility-interview" data-employee="Vikram Rao">Schedule Transition Screen</button>
                 </div>
               </div>
 
@@ -1957,8 +1957,8 @@ We would love to invite you to a 45-minute technical conversation with our platf
                   <strong>Valid Business Reason:</strong> Exceptional distributed backend track record (78% direct match). Targeted 3-month upskilling pathway in LangGraph StateGraph enables seamless promotion without cultural onboarding friction.
                 </div>
                 <div style="display:flex; gap:8px; margin-top:8px;">
-                  <button type="button" class="btn-xs-glass btn-mobility-transfer" data-employee="Chloe Dubois" style="background:#0284c7; color:#fff; font-weight:700;">🎓 Assign Upskilling Track</button>
-                  <button type="button" class="btn-xs-glass btn-mobility-interview" data-employee="Chloe Dubois">📅 Schedule Mentorship</button>
+                  <button type="button" class="btn-xs-glass btn-mobility-transfer" data-employee="Chloe Dubois" style="background:#0284c7; color:#fff; font-weight:700;">Assign Upskilling Track</button>
+                  <button type="button" class="btn-xs-glass btn-mobility-interview" data-employee="Chloe Dubois">Schedule Mentorship</button>
                 </div>
               </div>
 
@@ -1979,8 +1979,8 @@ We would love to invite you to a 45-minute technical conversation with our platf
                   <strong>Valid Business Reason:</strong> Proven Kubernetes and infrastructure automation expertise. Redeployment into AI Platform Reliability ensures 99.99% uptime for high-throughput model serving.
                 </div>
                 <div style="display:flex; gap:8px; margin-top:8px;">
-                  <button type="button" class="btn-xs-glass btn-mobility-transfer" data-employee="Marcus Vance" style="background:#d97706; color:#fff; font-weight:700;">✓ Approve Redeployment</button>
-                  <button type="button" class="btn-xs-glass btn-mobility-interview" data-employee="Marcus Vance">📋 Performance Review</button>
+                  <button type="button" class="btn-xs-glass btn-mobility-transfer" data-employee="Marcus Vance" style="background:#d97706; color:#fff; font-weight:700;">Approve Redeployment</button>
+                  <button type="button" class="btn-xs-glass btn-mobility-interview" data-employee="Marcus Vance"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></svg> Performance Review</button>
                 </div>
               </div>
             </div>
@@ -1990,7 +1990,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
         <section class="view-section" id="section-recovery">
           <!-- Plain-English How-to-Use Guide -->
           <div class="feature-guide-card">
-            <div class="guide-badge">📦 Rollback &amp; Recovery Vault Guide</div>
+            <div class="guide-badge"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg> Rollback &amp; Recovery Vault Guide</div>
             <h4>Safe Recycle Bin with Guaranteed 7-Day File Retention &amp; 1-Click Rollback</h4>
             <p>
               When candidates or employee records are removed, they are safely relocated to this <strong>Rollback and Recovery</strong> vault. 
@@ -2012,7 +2012,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
               <div class="guide-step-item">
                 <span class="guide-step-num">3</span>
                 <div>
-                  <strong>Protected Permanent Purge:</strong> Click <em>"🗑️ Permanently Delete"</em> to open the mandatory <em>"Are you sure you want to delete it?"</em> confirmation safeguard.
+                  <strong>Protected Permanent Purge:</strong> Click <em>"Permanently Delete"</em> to open the mandatory <em>"Are you sure you want to delete it?"</em> confirmation safeguard.
                 </div>
               </div>
             </div>
@@ -2023,7 +2023,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
             <div class="metric-card">
               <div class="metric-header">
                 <span class="metric-title">Archived in Vault</span>
-                <span class="metric-icon">📦</span>
+                <span class="metric-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></span>
               </div>
               <div class="metric-value" id="rcv-stat-count" data-testid="rcv-stat-count" style="color:var(--accent-rose);"><span id="rcv-stat-total">0</span> Items</div>
               <div class="metric-sub" style="display:flex; gap:8px; font-size:11.5px; align-items:center;">
@@ -2043,7 +2043,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
             <div class="metric-card">
               <div class="metric-header">
                 <span class="metric-title">Compliance Standard</span>
-                <span class="metric-icon">🛡️</span>
+                <span class="metric-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
               </div>
               <div class="metric-value" style="color:var(--accent-emerald); font-size:18px;">DPDP / GDPR</div>
               <div class="metric-sub">Right to Erasure Enforced</div>
@@ -2051,7 +2051,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
             <div class="metric-card">
               <div class="metric-header">
                 <span class="metric-title">Rollback Reliability</span>
-                <span class="metric-icon">⚡</span>
+                <span class="metric-icon"></span>
               </div>
               <div class="metric-value" style="color:var(--accent-indigo); font-size:24px;">100%</div>
               <div class="metric-sub">Loss-Free Snapshot Restore</div>
@@ -2062,7 +2062,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
           <div class="panel">
             <div class="panel-header" style="flex-wrap:wrap; gap:12px;">
               <div>
-                <h3 class="panel-title">📦 Rollback and Recovery Folder (Trash &amp; 7-Day Retention Vault)</h3>
+                <h3 class="panel-title"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg> Rollback and Recovery Folder (Trash &amp; 7-Day Retention Vault)</h3>
                 <span style="font-size:12px; color:var(--text-muted);" id="rcv-table-subhead">Manage soft-deleted candidates and files held safely in 7-day retention</span>
               </div>
               <div style="display:flex; align-items:center; gap:8px;">
@@ -2091,7 +2091,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
                 </tbody>
               </table>
               <div id="rcv-empty-placeholder" style="display:none; text-align:center; padding:48px 20px; color:var(--text-muted);">
-                <div style="font-size:36px; margin-bottom:8px;">✨</div>
+                <div style="font-size:36px; margin-bottom:8px;"></div>
                 <div style="font-weight:700; color:#fff; margin-bottom:4px;">Rollback and Recovery Vault is Clean</div>
                 <div style="font-size:12.5px;">No soft-deleted candidates or documents currently in the 7-day retention buffer.</div>
               </div>
@@ -2103,7 +2103,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
         <section class="view-section" id="section-security-privacy">
           <!-- Plain-English Guide -->
           <div class="feature-guide-card">
-            <div class="guide-badge" style="background:rgba(16,185,129,0.2); color:#34d399; border-color:rgba(16,185,129,0.4);">🛡️ Autonomous AI Security &amp; Safety Agent</div>
+            <div class="guide-badge" style="background:rgba(16,185,129,0.2); color:#34d399; border-color:rgba(16,185,129,0.4);"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> Autonomous AI Security &amp; Safety Agent</div>
             <h4>Candidate Document Security, PII Masking &amp; Data Privacy Shield</h4>
             <p>
               TalentGraph deploys an autonomous <strong>Safety and Security Agent</strong> to protect all uploaded candidate documents, employee resumes, and recruitment data. All records are shielded with automated PII masking, cryptographic SHA-256 integrity checks, AES-256 vault encryption, and continuous prompt-injection defense.
@@ -2116,7 +2116,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
             <div class="ats-provider-card" style="border-color:rgba(16,185,129,0.35);">
               <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
                 <div style="display:flex; align-items:center; gap:8px;">
-                  <span style="font-size:22px;">🔒</span>
+                  <span style="font-size:22px;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
                   <h4 style="font-size:15px; font-weight:700; color:#fff;">PII Masking &amp; Redaction</h4>
                 </div>
                 <span class="critic-verified-pill" style="font-size:10px;">ACTIVE SHIELD</span>
@@ -2125,10 +2125,10 @@ We would love to invite you to a 45-minute technical conversation with our platf
                 Autonomous regex and NLP scanner automatically strips Aadhaar, SSN, personal phone numbers, emails, and home addresses before vector indexing.
               </p>
               <div style="background:rgba(0,0,0,0.3); padding:8px 12px; border-radius:6px; font-family:var(--font-mono); font-size:11px; color:#34d399; margin-bottom:12px;">
-                ✓ 100% PII Guardrails Active
+                100% PII Guardrails Active
               </div>
               <button type="button" class="btn-outline" id="sec-tool-pii-btn" data-legacy-id="sec-inspect-pii-btn" style="width:100%; font-size:12px; padding:7px;">
-                👁️ View Redacted PII Sample
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg> View Redacted PII Sample
               </button>
             </div>
 
@@ -2136,7 +2136,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
             <div class="ats-provider-card" style="border-color:rgba(56,189,248,0.35);">
               <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
                 <div style="display:flex; align-items:center; gap:8px;">
-                  <span style="font-size:22px;">🛡️</span>
+                  <span style="font-size:22px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
                   <h4 style="font-size:15px; font-weight:700; color:#fff;">Prompt Injection Defense</h4>
                 </div>
                 <span class="critic-verified-pill" style="font-size:10px;">ENFORCING</span>
@@ -2145,10 +2145,10 @@ We would love to invite you to a 45-minute technical conversation with our platf
                 Strict untrusted input filtering treats all resume text as untrusted. Scans and neutralizes adversarial instructions, jailbreaks, and hidden unicode overrides.
               </p>
               <div style="background:rgba(0,0,0,0.3); padding:8px 12px; border-radius:6px; font-family:var(--font-mono); font-size:11px; color:var(--accent-cyan); margin-bottom:12px;">
-                ✓ Adversarial Risk Score: 0.00 (Safe)
+                Adversarial Risk Score: 0.00 (Safe)
               </div>
               <button type="button" class="btn-outline" id="sec-tool-inject-btn" data-legacy-id="sec-run-injection-scan-btn" style="width:100%; font-size:12px; padding:7px;">
-                🔍 Run Injection Defense Check
+                Run Injection Defense Check
               </button>
             </div>
 
@@ -2156,7 +2156,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
             <div class="ats-provider-card" style="border-color:rgba(99,102,241,0.35);">
               <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
                 <div style="display:flex; align-items:center; gap:8px;">
-                  <span style="font-size:22px;">🔐</span>
+                  <span style="font-size:22px;"></span>
                   <h4 style="font-size:15px; font-weight:700; color:#fff;">AES-256 Document Vault</h4>
                 </div>
                 <span class="critic-verified-pill" style="font-size:10px;">ENCRYPTED</span>
@@ -2165,10 +2165,10 @@ We would love to invite you to a 45-minute technical conversation with our platf
                 Candidate resumes and employee contracts stored with AES-256 encryption at rest. Every uploaded document is verified with immutable SHA-256 checksums.
               </p>
               <div style="background:rgba(0,0,0,0.3); padding:8px 12px; border-radius:6px; font-family:var(--font-mono); font-size:11px; color:#a78bfa; margin-bottom:12px;">
-                ✓ SHA-256 Tamper Check: Verified
+                SHA-256 Tamper Check: Verified
               </div>
               <button type="button" class="btn-outline" id="sec-tool-tamper-btn" data-legacy-id="sec-verify-hashes-btn" style="width:100%; font-size:12px; padding:7px;">
-                🔒 Verify Document Hashes
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Verify Document Hashes
               </button>
             </div>
 
@@ -2176,7 +2176,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
             <div class="ats-provider-card" style="border-color:rgba(245,158,11,0.35);">
               <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
                 <div style="display:flex; align-items:center; gap:8px;">
-                  <span style="font-size:22px;">📜</span>
+                  <span style="font-size:22px;"></span>
                   <h4 style="font-size:15px; font-weight:700; color:#fff;">DPDP &amp; GDPR Shield</h4>
                 </div>
                 <span class="critic-verified-pill" style="font-size:10px;">COMPLIANT</span>
@@ -2185,10 +2185,10 @@ We would love to invite you to a 45-minute technical conversation with our platf
                 Implements candidate consent capture, 7-day retention soft-delete rules, purpose limitation checks, and Right to Erasure compliance logging.
               </p>
               <div style="background:rgba(0,0,0,0.3); padding:8px 12px; border-radius:6px; font-family:var(--font-mono); font-size:11px; color:#fde047; margin-bottom:12px;">
-                ✓ 7-Day Soft-Delete Vault Active
+                7-Day Soft-Delete Vault Active
               </div>
               <button type="button" class="btn-outline" id="sec-tool-purge-btn" data-legacy-id="sec-run-dpdp-audit-btn" style="width:100%; font-size:12px; padding:7px;">
-                📋 Export Compliance Audit
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></svg> Export Compliance Audit
               </button>
             </div>
           </div>
@@ -2198,10 +2198,10 @@ We would love to invite you to a 45-minute technical conversation with our platf
             <div class="panel-header" style="justify-content:space-between;">
               <div style="display:flex; align-items:center; gap:8px;">
                 <span class="pulse-dot" style="background:#10b981;"></span>
-                <h3 class="panel-title">🛡️ AI Security Agent Live Diagnostic Console</h3>
+                <h3 class="panel-title"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> AI Security Agent Live Diagnostic Console</h3>
               </div>
               <button type="button" class="btn-primary" id="sec-run-full-audit-btn" style="padding:6px 14px; font-size:12px;">
-                ⚡ Run Complete Platform Security Audit
+                Run Complete Platform Security Audit
               </button>
             </div>
             <pre id="sec-audit-terminal" style="background:#030712; color:#38bdf8; font-family:var(--font-mono); font-size:12px; line-height:1.6; padding:16px; border-radius:8px; border:1px solid rgba(56,189,248,0.2); max-height:260px; overflow-y:auto; margin:0;">
@@ -2224,10 +2224,10 @@ We would love to invite you to a 45-minute technical conversation with our platf
     <div class="modal-content-card">
       <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; border-bottom:1px solid var(--border-subtle); padding-bottom:12px;">
         <div style="display:flex; align-items:center; gap:8px;">
-          <span style="font-size:20px;">📄</span>
+          <span style="font-size:20px;"></span>
           <h3 id="modal-doc-title" style="font-size:16px; font-weight:700; color:#fff;">Document Preview</h3>
         </div>
-        <button type="button" class="btn-outline" id="modal-close-btn" style="padding:4px 10px; font-size:14px;">✕</button>
+        <button type="button" class="btn-outline" id="modal-close-btn" style="padding:4px 10px; font-size:14px;"></button>
       </div>
 
       <div style="margin-bottom:14px;">
@@ -2245,7 +2245,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
       </div>
 
       <div style="display:flex; justify-content:flex-end; gap:10px; margin-top:16px;">
-        <button type="button" class="btn-primary" id="modal-match-btn">🎯 Analyze in Skill Matcher</button>
+        <button type="button" class="btn-primary" id="modal-match-btn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg> Analyze in Skill Matcher</button>
         <button type="button" class="btn-outline" id="modal-dismiss-btn">Close</button>
       </div>
     </div>
@@ -2256,10 +2256,10 @@ We would love to invite you to a 45-minute technical conversation with our platf
     <div class="modal-content-card" style="max-width:540px;">
       <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; border-bottom:1px solid var(--border-subtle); padding-bottom:12px;">
         <div style="display:flex; align-items:center; gap:8px;">
-          <span style="font-size:22px;">⚡</span>
+          <span style="font-size:22px;"></span>
           <h3 style="font-size:16px; font-weight:700; color:#fff;">Connect Azure OpenAI Service</h3>
         </div>
-        <button type="button" class="btn-outline" id="azure-modal-close-btn" style="padding:4px 10px; font-size:14px;">✕</button>
+        <button type="button" class="btn-outline" id="azure-modal-close-btn" style="padding:4px 10px; font-size:14px;"></button>
       </div>
 
       <p style="font-size:12.5px; color:var(--text-secondary); line-height:1.5; margin-bottom:14px;">
@@ -2273,7 +2273,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
           </label>
           <div style="position:relative;">
             <input type="password" id="azure-modal-key" class="form-control" placeholder="Paste your Azure OpenAI API key (e.g. 32-char hex string)" style="width:100%; padding:9px 40px 9px 12px; background:rgba(0,0,0,0.35); border:1px solid var(--border-subtle); border-radius:var(--radius-sm); color:#fff; font-family:var(--font-mono); font-size:12.5px;">
-            <button type="button" id="azure-modal-toggle-key-visibility" style="position:absolute; right:8px; top:50%; transform:translateY(-50%); background:none; border:none; color:var(--text-muted); cursor:pointer; font-size:14px;">👁️</button>
+            <button type="button" id="azure-modal-toggle-key-visibility" style="position:absolute; right:8px; top:50%; transform:translateY(-50%); background:none; border:none; color:var(--text-muted); cursor:pointer; font-size:14px;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></button>
           </div>
         </div>
 
@@ -2310,7 +2310,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
       <div id="azure-modal-status-box" style="display:none; padding:10px 12px; border-radius:var(--radius-sm); margin-bottom:14px; font-size:12px; line-height:1.4;"></div>
 
       <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;">
-        <button type="button" class="btn-outline" id="azure-modal-test-btn" style="padding:7px 14px; font-size:12.5px;">⚡ Test Ping</button>
+        <button type="button" class="btn-outline" id="azure-modal-test-btn" style="padding:7px 14px; font-size:12.5px;">Test Ping</button>
         <div style="display:flex; gap:10px;">
           <button type="button" class="btn-outline" id="azure-modal-cancel-btn">Cancel</button>
           <button type="button" class="btn-primary" id="azure-modal-save-btn">Save &amp; Connect</button>
@@ -2324,21 +2324,21 @@ We would love to invite you to a 45-minute technical conversation with our platf
     <div class="voice-modal-card">
       <div class="voice-header">
         <div style="display:flex; align-items:center; gap:12px;">
-          <div class="voice-avatar-circle">🎙️</div>
+          <div class="voice-avatar-circle"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg></div>
           <div>
             <h3 style="font-size:16px; font-weight:800; color:#fff; margin:0 0 3px 0;">TalentGraph Voice Assistant</h3>
             <div style="display:flex; align-items:center; gap:8px;">
-              <span class="voice-male-badge">🎙️ Voice Engine Active</span>
+              <span class="voice-male-badge"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg> Voice Engine Active</span>
               <span style="font-size:11px; color:var(--text-muted);" id="voice-detected-name">Natural Voice Synthesizer</span>
             </div>
           </div>
         </div>
-        <button type="button" class="btn-icon" id="voice-modal-close-btn" style="background:transparent; border:none; color:var(--text-muted); font-size:20px; cursor:pointer;">✕</button>
+        <button type="button" class="btn-icon" id="voice-modal-close-btn" style="background:transparent; border:none; color:var(--text-muted); font-size:20px; cursor:pointer;"></button>
       </div>
 
       <div class="voice-dialogue-box" id="voice-dialogue-content">
         <p style="margin:0; color:var(--text-secondary);">
-          👋 <strong>Hello! I am your AI Recruiter Voice Assistant.</strong><br>
+          <strong>Hello! I am your AI Recruiter Voice Assistant.</strong><br>
           I can analyze candidate resumes, evaluate match rationales, explain scores, filter competitor talent corridors, and execute HR decisions hands-free.
         </p>
       </div>
@@ -2347,13 +2347,13 @@ We would love to invite you to a 45-minute technical conversation with our platf
       <div style="margin-bottom:14px;">
         <div style="font-size:11px; font-weight:700; color:var(--text-muted); text-transform:uppercase; margin-bottom:6px;">Quick Voice Commands:</div>
         <div style="display:flex; flex-wrap:wrap; gap:6px;">
-          <button type="button" class="voice-quick-chip" data-voice-query="Who is the top candidate in the batch?">👑 Top Candidate</button>
-          <button type="button" class="voice-quick-chip" data-voice-query="Did Priya complete assigned work?">✅ Work Completed Status</button>
-          <button type="button" class="voice-quick-chip" data-voice-query="Will Vikram perform well in the future for this role?">🔮 Future Performance Forecast</button>
-          <button type="button" class="voice-quick-chip" data-voice-query="What else can we do to develop our company?">🚀 Develop Our Company</button>
-          <button type="button" class="voice-quick-chip" data-voice-query="Tell me about Dr. Sarah Lin's profile and match score">📑 Summarize Top Pick</button>
-          <button type="button" class="voice-quick-chip" data-voice-query="What are the main skill gaps in this cohort?">⚡ Missing Skills</button>
-          <button type="button" class="voice-quick-chip" data-voice-query="Why is candidate score calculated like this?">🎯 Explain Score</button>
+          <button type="button" class="voice-quick-chip" data-voice-query="Who is the top candidate in the batch?">Top Candidate</button>
+          <button type="button" class="voice-quick-chip" data-voice-query="Did Priya complete assigned work?">Work Completed Status</button>
+          <button type="button" class="voice-quick-chip" data-voice-query="Will Vikram perform well in the future for this role?">Future Performance Forecast</button>
+          <button type="button" class="voice-quick-chip" data-voice-query="What else can we do to develop our company?">Develop Our Company</button>
+          <button type="button" class="voice-quick-chip" data-voice-query="Tell me about Dr. Sarah Lin's profile and match score">Summarize Top Pick</button>
+          <button type="button" class="voice-quick-chip" data-voice-query="What are the main skill gaps in this cohort?">Missing Skills</button>
+          <button type="button" class="voice-quick-chip" data-voice-query="Why is candidate score calculated like this?"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg> Explain Score</button>
           <button type="button" class="voice-quick-chip" data-voice-query="Shortlist candidate Dr. Sarah Lin">⭐ Shortlist Top Pick</button>
         </div>
       </div>
@@ -2367,7 +2367,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
       <!-- Live Controls Row -->
       <div class="voice-controls-row">
         <button type="button" class="btn-mic-pulse" id="voice-mic-btn">
-          <span id="voice-mic-icon">🎤</span>
+          <span id="voice-mic-icon"></span>
           <span id="voice-mic-label">Speak to Assistant</span>
         </button>
 
@@ -2375,7 +2375,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
           <div class="voice-equalizer" id="voice-modal-equalizer">
             <span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span>
           </div>
-          <button type="button" class="btn-outline" id="voice-speak-repeat-btn" style="font-size:12px; padding:6px 12px;">🔊 Speak</button>
+          <button type="button" class="btn-outline" id="voice-speak-repeat-btn" style="font-size:12px; padding:6px 12px;">Speak</button>
           <button type="button" class="btn-outline" id="voice-stop-btn" style="font-size:12px; padding:6px 12px; color:#fb7185; border-color:rgba(244,63,94,0.3);">⏹️ Stop</button>
         </div>
       </div>
@@ -2390,7 +2390,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
           <h3 style="font-size:16px; font-weight:800; color:#fff; margin:0 0 3px 0;">Human-in-the-Loop Decision</h3>
           <span style="font-size:11.5px; color:var(--accent-cyan); font-weight:600;" id="hr-modal-cand-headline">Candidate Review</span>
         </div>
-        <button type="button" class="btn-icon" id="hr-decision-close-btn" style="background:transparent; border:none; color:var(--text-muted); font-size:20px; cursor:pointer;">✕</button>
+        <button type="button" class="btn-icon" id="hr-decision-close-btn" style="background:transparent; border:none; color:var(--text-muted); font-size:20px; cursor:pointer;"></button>
       </div>
 
       <div style="display:flex; flex-direction:column; gap:12px; margin-bottom:16px;">
@@ -2398,9 +2398,9 @@ We would love to invite you to a 45-minute technical conversation with our platf
           <label style="font-size:11.5px; font-weight:700; color:var(--text-secondary); display:block; margin-bottom:5px;">Hiring Action</label>
           <div style="display:flex; gap:8px; flex-wrap:wrap;" id="hr-action-choice-group">
             <button type="button" class="btn-hr-action btn-hr-shortlist active" data-decision="SHORTLIST">⭐ Shortlist</button>
-            <button type="button" class="btn-hr-action btn-hr-interview" data-decision="INTERVIEW">📅 Schedule Interview</button>
-            <button type="button" class="btn-hr-action btn-hr-hire" data-decision="HIRE">🎉 Extend Offer</button>
-            <button type="button" class="btn-hr-action btn-hr-reject" data-decision="REJECT">❌ Reject</button>
+            <button type="button" class="btn-hr-action btn-hr-interview" data-decision="INTERVIEW">Schedule Interview</button>
+            <button type="button" class="btn-hr-action btn-hr-hire" data-decision="HIRE">Extend Offer</button>
+            <button type="button" class="btn-hr-action btn-hr-reject" data-decision="REJECT">Reject</button>
           </div>
         </div>
 
@@ -2423,17 +2423,17 @@ We would love to invite you to a 45-minute technical conversation with our platf
       </div>
 
       <div style="display:flex; justify-content:space-between; align-items:center; border-top:1px solid rgba(255,255,255,0.08); padding-top:14px;">
-        <span style="font-size:11px; color:var(--text-muted);">🔒 Logs immutable decision with trace ID</span>
+        <span style="font-size:11px; color:var(--text-muted);"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Logs immutable decision with trace ID</span>
         <div style="display:flex; gap:10px;">
           <button type="button" class="btn-outline" id="hr-decision-cancel-btn">Cancel</button>
-          <button type="button" class="btn-primary" id="hr-decision-confirm-btn" style="background:linear-gradient(135deg, #10b981 0%, #059669 100%);">✓ Submit &amp; Record Decision</button>
+          <button type="button" class="btn-primary" id="hr-decision-confirm-btn" style="background: #171b26; border: 1px solid rgba(237,237,237,0.12);">Submit &amp; Record Decision</button>
         </div>
       </div>
     </div>
   </div>
 
   <!-- ══════════════════════════════════════════════════════════════════════
-       👥 EMPLOYEE MANAGEMENT MODALS (Phase 25)
+       <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> EMPLOYEE MANAGEMENT MODALS (Phase 25)
        ══════════════════════════════════════════════════════════════════════ -->
 
   <!-- 1. Add Employee Modal -->
@@ -2441,13 +2441,13 @@ We would love to invite you to a 45-minute technical conversation with our platf
     <div class="modal-content-card" style="max-width:680px; max-height:90vh; overflow-y:auto;">
       <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; border-bottom:1px solid rgba(255,255,255,0.08); padding-bottom:12px;">
         <div style="display:flex; align-items:center; gap:10px;">
-          <span style="font-size:24px;">➕</span>
+          <span style="font-size:24px;"></span>
           <div>
             <h3 style="font-size:17px; font-weight:800; color:#fff; margin:0 0 3px 0;">Add New Company Employee</h3>
             <span style="font-size:11.5px; color:var(--text-muted);">Strict duplicate validation on Employee ID &amp; Email</span>
           </div>
         </div>
-        <button type="button" class="btn-outline" id="modal-add-emp-close-btn" style="padding:4px 10px; font-size:14px;">✕</button>
+        <button type="button" class="btn-outline" id="modal-add-emp-close-btn" style="padding:4px 10px; font-size:14px;"></button>
       </div>
 
       <form id="form-add-employee">
@@ -2547,11 +2547,11 @@ We would love to invite you to a 45-minute technical conversation with our platf
         <!-- Optional Resume Upload Zone -->
         <div style="margin-bottom:16px;">
           <label style="font-size:11.5px; font-weight:700; color:var(--text-secondary); display:block; margin-bottom:4px;">
-            📄 Optional Resume / CV Document (PDF, DOCX, TXT)
+            Optional Resume / CV Document (PDF, DOCX, TXT)
           </label>
           <div class="emp-resume-dropzone" id="add-emp-resume-dropzone">
             <input type="file" id="add-emp-resume-file" accept=".pdf,.docx,.txt,.md" style="display:none;">
-            <div style="font-size:24px; margin-bottom:4px;">📁</div>
+            <div style="font-size:24px; margin-bottom:4px;"></div>
             <div style="font-size:12px; color:#fff; font-weight:700;" id="add-emp-file-text">
               Click to browse or drag &amp; drop employee resume file
             </div>
@@ -2564,11 +2564,11 @@ We would love to invite you to a 45-minute technical conversation with our platf
         <div id="add-emp-error-box" style="display:none; padding:10px 14px; background:rgba(244,63,94,0.15); border:1px solid rgba(244,63,94,0.4); border-radius:var(--radius-sm); color:#fb7185; font-size:12.5px; margin-bottom:14px;"></div>
 
         <div style="display:flex; justify-content:space-between; align-items:center; border-top:1px solid rgba(255,255,255,0.08); padding-top:14px;">
-          <span style="font-size:11px; color:var(--text-muted);">🔒 Changes committed to SQL database &amp; audit trail</span>
+          <span style="font-size:11px; color:var(--text-muted);"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Changes committed to SQL database &amp; audit trail</span>
           <div style="display:flex; gap:10px;">
             <button type="button" class="btn-outline" id="modal-add-emp-cancel-btn">Cancel</button>
-            <button type="submit" class="btn-primary" id="modal-add-emp-submit-btn" style="background:linear-gradient(135deg, #0284c7 0%, #2563eb 100%);">
-              <span>💾</span> <span>Save Employee</span>
+            <button type="submit" class="btn-primary" id="modal-add-emp-submit-btn" style="background: #171b26; border: 1px solid rgba(237,237,237,0.12);">
+              <span></span> <span>Save Employee</span>
             </button>
           </div>
         </div>
@@ -2581,13 +2581,13 @@ We would love to invite you to a 45-minute technical conversation with our platf
     <div class="modal-content-card" style="max-width:680px; max-height:90vh; overflow-y:auto;">
       <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; border-bottom:1px solid rgba(255,255,255,0.08); padding-bottom:12px;">
         <div style="display:flex; align-items:center; gap:10px;">
-          <span style="font-size:24px;">✏️</span>
+          <span style="font-size:24px;"></span>
           <div>
             <h3 style="font-size:17px; font-weight:800; color:#fff; margin:0 0 3px 0;">Edit Employee Record</h3>
             <span style="font-size:11.5px; color:var(--text-muted);" id="edit-emp-header-sub">Update designation, department, skills, and details</span>
           </div>
         </div>
-        <button type="button" class="btn-outline" id="modal-edit-emp-close-btn" style="padding:4px 10px; font-size:14px;">✕</button>
+        <button type="button" class="btn-outline" id="modal-edit-emp-close-btn" style="padding:4px 10px; font-size:14px;"></button>
       </div>
 
       <form id="form-edit-employee">
@@ -2696,11 +2696,11 @@ We would love to invite you to a 45-minute technical conversation with our platf
         <div id="edit-emp-error-box" style="display:none; padding:10px 14px; background:rgba(244,63,94,0.15); border:1px solid rgba(244,63,94,0.4); border-radius:var(--radius-sm); color:#fb7185; font-size:12.5px; margin-bottom:14px;"></div>
 
         <div style="display:flex; justify-content:space-between; align-items:center; border-top:1px solid rgba(255,255,255,0.08); padding-top:14px;">
-          <span style="font-size:11px; color:var(--text-muted);">🛡️ Detailed diff logged to immutable audit trail</span>
+          <span style="font-size:11px; color:var(--text-muted);"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> Detailed diff logged to immutable audit trail</span>
           <div style="display:flex; gap:10px;">
             <button type="button" class="btn-outline" id="modal-edit-emp-cancel-btn">Cancel</button>
-            <button type="submit" class="btn-primary" id="modal-edit-emp-submit-btn" style="background:linear-gradient(135deg, #10b981 0%, #059669 100%);">
-              <span>💾</span> <span>Save Changes</span>
+            <button type="submit" class="btn-primary" id="modal-edit-emp-submit-btn" style="background: #171b26; border: 1px solid rgba(237,237,237,0.12);">
+              <span></span> <span>Save Changes</span>
             </button>
           </div>
         </div>
@@ -2721,15 +2721,15 @@ We would love to invite you to a 45-minute technical conversation with our platf
                     <div>
                       <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
                         <h3 class="job-modal-company" id="cm-modal-company">Google</h3>
-                        <span class="verified-tick" title="Verified Actively Hiring Employer">✓</span>
+                        <span class="verified-tick" title="Verified Actively Hiring Employer"></span>
                         <span class="job-modal-req-code" id="cm-modal-req-code">CODE: REQ-GOOG-01</span>
                       </div>
                       <div class="job-modal-dept" id="cm-modal-dept">Cloud AI &amp; Search Infrastructure · Full-Time</div>
                     </div>
                   </div>
                   <div class="job-modal-header-right">
-                    <span class="job-modal-urgency-tag" id="cm-modal-urgency">🔥 Critical Requisition</span>
-                    <button type="button" class="job-modal-close-btn" id="cm-modal-close-btn" title="Close Full Screen View">✕</button>
+                    <span class="job-modal-urgency-tag" id="cm-modal-urgency">Critical Requisition</span>
+                    <button type="button" class="job-modal-close-btn" id="cm-modal-close-btn" title="Close Full Screen View"></button>
                   </div>
                 </div>
 
@@ -2740,7 +2740,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
                     <div class="job-modal-photo-frame">
                       <img src="" alt="Corporate Campus" class="job-modal-campus-img" id="cm-modal-campus-img" referrerpolicy="no-referrer">
                       <div class="job-modal-campus-overlay">
-                        <span class="job-modal-hub-badge" id="cm-modal-hub">📍 Bengaluru Tech Park</span>
+                        <span class="job-modal-hub-badge" id="cm-modal-hub">Bengaluru Tech Park</span>
                         <span class="job-modal-score-badge" id="cm-modal-score">92% Match</span>
                       </div>
                     </div>
@@ -2785,14 +2785,14 @@ We would love to invite you to a 45-minute technical conversation with our platf
                     <!-- Action Buttons for HR Recruiter -->
                     <div class="job-modal-actions">
                       <button type="button" class="btn-primary" id="cm-modal-benchmark-btn">
-                        <span>📊</span> <span>Pin Competitor Benchmark</span>
+                        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></span> <span>Pin Competitor Benchmark</span>
                       </button>
                       <button type="button" class="btn-outline" id="cm-modal-sourcing-note-btn">
-                        <span>📝</span> <span>Record Sourcing Note</span>
+                        <span></span> <span>Record Sourcing Note</span>
                       </button>
                     </div>
                     <div class="talent-privacy-shield" style="margin-top:10px; font-size:11px; color:#34d399; line-height:1.4; display:flex; align-items:flex-start; gap:6px; background:rgba(16,185,129,0.08); padding:8px 10px; border-radius:6px; border:1px solid rgba(16,185,129,0.25);">
-                      <span style="font-size:13px;">🛡️</span>
+                      <span style="font-size:13px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
                       <span><strong>Enterprise Recruiter Privacy:</strong> Direct job applying links of rival companies are restricted. Displaying company name, matching compatibility, and regional compensation corridors for talent intelligence only.</span>
                     </div>
                   </div>
@@ -2801,7 +2801,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
                   <div class="job-modal-main">
                     <div class="job-modal-title-row">
                       <h2 class="job-modal-title" id="cm-modal-title">Senior Autonomous Multi-Agent AI Engineer</h2>
-                      <span class="job-modal-opp-badge" id="cm-modal-opp-badge">💼 Full-Time Role</span>
+                      <span class="job-modal-opp-badge" id="cm-modal-opp-badge">Full-Time Role</span>
                     </div>
 
                     <!-- Recommendation Insight Box -->
@@ -2812,14 +2812,14 @@ We would love to invite you to a 45-minute technical conversation with our platf
 
                     <!-- Section: Required Skills & Competencies -->
                     <div class="job-modal-section">
-                      <h4 class="job-modal-section-title">✅ Matched Technical Skills</h4>
+                      <h4 class="job-modal-section-title">Matched Technical Skills</h4>
                       <div class="skills-chips-flow" id="cm-modal-matched-skills">
                         <!-- Populated dynamically -->
                       </div>
                     </div>
 
                     <div class="job-modal-section">
-                      <h4 class="job-modal-section-title text-rose">⚡ Missing / Competitor Expansion Gaps</h4>
+                      <h4 class="job-modal-section-title text-rose">Missing / Competitor Expansion Gaps</h4>
                       <div class="skills-chips-flow" id="cm-modal-missing-skills">
                         <!-- Populated dynamically -->
                       </div>
@@ -2827,7 +2827,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
 
                     <!-- Section: Role Responsibilities -->
                     <div class="job-modal-section">
-                      <h4 class="job-modal-section-title">📋 Key Role Responsibilities &amp; Scope</h4>
+                      <h4 class="job-modal-section-title"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></svg> Key Role Responsibilities &amp; Scope</h4>
                       <ul class="job-modal-bullet-list" id="cm-modal-responsibilities">
                         <!-- Populated dynamically -->
                       </ul>
@@ -2835,7 +2835,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
 
                     <!-- Section: Required vs Preferred Qualifications -->
                     <div class="job-modal-section">
-                      <h4 class="job-modal-section-title">🎓 Technical Qualifications &amp; Tech Stack</h4>
+                      <h4 class="job-modal-section-title">Technical Qualifications &amp; Tech Stack</h4>
                       <div class="job-modal-qual-grid">
                         <div>
                           <strong style="font-size:12px; color:var(--text-secondary); display:block; margin-bottom:4px;">Core Requirements:</strong>
@@ -2867,7 +2867,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
             </div>
           </div>
         </div>
-        <button type="button" class="btn-outline" id="modal-view-emp-close-btn" style="padding:4px 10px; font-size:14px;">✕</button>
+        <button type="button" class="btn-outline" id="modal-view-emp-close-btn" style="padding:4px 10px; font-size:14px;"></button>
       </div>
 
       <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:16px; background:rgba(255,255,255,0.02); padding:14px; border-radius:var(--radius-md); border:1px solid rgba(255,255,255,0.06);">
@@ -2919,18 +2919,18 @@ We would love to invite you to a 45-minute technical conversation with our platf
         <span style="font-size:11.5px; font-weight:700; color:var(--text-secondary); text-transform:uppercase; display:block; margin-bottom:8px;">Verified Corporate Resume (Saved to data/employee_resumes/)</span>
         <div style="background:rgba(0,0,0,0.3); border:1px solid rgba(255,255,255,0.08); border-radius:var(--radius-sm); padding:12px 14px; display:flex; justify-content:space-between; align-items:center;">
           <div style="display:flex; align-items:center; gap:8px;">
-            <span style="font-size:18px;">📄</span>
+            <span style="font-size:18px;"></span>
             <div>
               <div id="view-emp-resume-filename" style="color:#fff; font-weight:600; font-size:12.5px;">EMP-1001_Resume.txt</div>
-              <div style="font-size:11px; color:var(--accent-emerald);">✓ Stored on disk for multi-agent HR analysis</div>
+              <div style="font-size:11px; color:var(--accent-emerald);">Stored on disk for multi-agent HR analysis</div>
             </div>
           </div>
           <div style="display:flex; gap:8px;">
-            <button type="button" class="btn-primary" id="view-emp-open-resume-btn" style="padding:4px 12px; font-size:11.5px; background:linear-gradient(135deg,#0284c7,#2563eb);">
-              <span>📄</span> <span>View Full Resume</span>
+            <button type="button" class="btn-primary" id="view-emp-open-resume-btn" style="padding:4px 12px; font-size:11.5px; background: #171b26; border: 1px solid rgba(237,237,237,0.12);">
+              <span></span> <span>View Full Resume</span>
             </button>
             <a id="view-emp-resume-download-btn" href="#" target="_blank" class="btn-outline" style="padding:4px 10px; font-size:11.5px; display:inline-flex; align-items:center; gap:4px; text-decoration:none; color:var(--accent-cyan); border-color:rgba(56,189,248,0.35);">
-              <span>📥</span> <span>Download</span>
+              <span></span> <span>Download</span>
             </a>
           </div>
         </div>
@@ -2938,15 +2938,15 @@ We would love to invite you to a 45-minute technical conversation with our platf
 
       <div style="display:flex; justify-content:space-between; align-items:center; border-top:1px solid rgba(255,255,255,0.08); padding-top:14px;">
         <button type="button" class="btn-outline" id="view-emp-delete-trigger-btn" style="color:#fb7185; border-color:rgba(244,63,94,0.35);">
-          <span>🗑️</span> <span>Delete Employee</span>
+          <span></span> <span>Delete Employee</span>
         </button>
         <div style="display:flex; gap:10px;">
           <button type="button" class="btn-outline" id="view-emp-ticket-trigger-btn" style="color:#fbbf24; border-color:rgba(245,158,11,0.4);">
-            <span>🎫</span> <span>Assigned Work Ticket Slip</span>
+            <span></span> <span>Assigned Work Ticket Slip</span>
           </button>
           <button type="button" class="btn-outline" id="modal-view-emp-close-bottom-btn">Close</button>
           <button type="button" class="btn-primary" id="view-emp-edit-trigger-btn">
-            <span>✏️</span> <span>Edit Details</span>
+            <span></span> <span>Edit Details</span>
           </button>
         </div>
       </div>
@@ -2958,8 +2958,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
     <div class="modal-content-card" style="max-width:480px; border:1px solid rgba(244,63,94,0.45); box-shadow:0 12px 36px rgba(244,63,94,0.25);">
       <div style="display:flex; align-items:center; gap:12px; margin-bottom:14px;">
         <div style="width:40px; height:40px; border-radius:50%; background:rgba(244,63,94,0.2); display:flex; align-items:center; justify-content:center; font-size:22px; color:#fb7185; flex-shrink:0;">
-          ⚠️
-        </div>
+          </div>
         <div>
           <h3 style="font-size:17px; font-weight:800; color:#fff; margin:0 0 2px 0;">Confirm Employee Deletion</h3>
           <span style="font-size:11.5px; color:#fb7185; font-weight:600;">This action permanently removes the employee record.</span>
@@ -2972,7 +2971,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
 
       <!-- Safety Guarantee Callout -->
       <div style="background:rgba(16,185,129,0.08); border:1px solid rgba(16,185,129,0.3); border-radius:var(--radius-sm); padding:10px 12px; margin-bottom:14px; font-size:11.5px; color:#34d399; line-height:1.4;">
-        🛡️ <strong>Safety Guarantee:</strong> Employee records are stored in a dedicated database table. Deleting this employee will <strong>NOT</strong> delete or modify any applicant resumes, job applications, or recruitment batches.
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> <strong>Safety Guarantee:</strong> Employee records are stored in a dedicated database table. Deleting this employee will <strong>NOT</strong> delete or modify any applicant resumes, job applications, or recruitment batches.
       </div>
 
       <div style="margin-bottom:16px;">
@@ -2986,8 +2985,8 @@ We would love to invite you to a 45-minute technical conversation with our platf
 
       <div style="display:flex; justify-content:flex-end; gap:10px;">
         <button type="button" class="btn-outline" id="modal-delete-emp-cancel-btn">Cancel</button>
-        <button type="button" class="btn-primary" id="modal-delete-emp-confirm-btn" style="background:linear-gradient(135deg, #e11d48 0%, #be123c 100%);">
-          <span>🗑️</span> <span>Confirm Permanent Delete</span>
+        <button type="button" class="btn-primary" id="modal-delete-emp-confirm-btn" style="background: #171b26; border: 1px solid rgba(237,237,237,0.12);">
+          <span></span> <span>Confirm Permanent Delete</span>
         </button>
       </div>
     </div>
@@ -3000,9 +2999,8 @@ We would love to invite you to a 45-minute technical conversation with our platf
       <!-- Slip Top Ribbon -->
       <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:14px; border-bottom:1px solid rgba(255,255,255,0.08); padding-bottom:12px;">
         <div style="display:flex; align-items:center; gap:12px;">
-          <div style="width:42px; height:42px; border-radius:10px; background:linear-gradient(135deg, rgba(245,158,11,0.25), rgba(217,119,6,0.35)); border:1px solid rgba(245,158,11,0.5); display:flex; align-items:center; justify-content:center; font-size:22px;">
-            🎫
-          </div>
+          <div style="width:42px; height:42px; border-radius:10px; background: #171b26; border: 1px solid rgba(237,237,237,0.12); border:1px solid rgba(245,158,11,0.5); display:flex; align-items:center; justify-content:center; font-size:22px;">
+            </div>
           <div>
             <div style="display:flex; align-items:center; gap:8px;">
               <h3 style="font-size:17px; font-weight:800; color:#fff; margin:0;">Assigned Work Ticket &amp; Performance Slip</h3>
@@ -3011,7 +3009,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
             <span style="font-size:11.5px; color:var(--text-muted);">Enterprise Multi-Agent HR Task Allocation &amp; Predictive Performance Slip</span>
           </div>
         </div>
-        <button type="button" class="btn-outline" id="ticket-modal-close-btn" style="padding:4px 10px; font-size:14px;">✕</button>
+        <button type="button" class="btn-outline" id="ticket-modal-close-btn" style="padding:4px 10px; font-size:14px;"></button>
       </div>
 
       <!-- Printable Ticket Body -->
@@ -3035,7 +3033,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
 
         <!-- Assigned Staff Details -->
         <div style="display:flex; align-items:center; gap:14px; margin-bottom:16px; background:rgba(255,255,255,0.03); padding:12px; border-radius:8px; border:1px solid rgba(255,255,255,0.06);">
-          <div id="ticket-slip-avatar" style="width:48px; height:48px; border-radius:50%; background:linear-gradient(135deg,#0284c7,#2563eb); display:flex; align-items:center; justify-content:center; font-size:18px; font-weight:800; color:#fff; flex-shrink:0;">
+          <div id="ticket-slip-avatar" style="width:48px; height:48px; border-radius:50%; background: #171b26; border: 1px solid rgba(237,237,237,0.12); display:flex; align-items:center; justify-content:center; font-size:18px; font-weight:800; color:#fff; flex-shrink:0;">
             PN
           </div>
           <div style="flex:1;">
@@ -3056,8 +3054,8 @@ We would love to invite you to a 45-minute technical conversation with our platf
         <!-- Section 1A: Verified Completed Work Scope -->
         <div style="margin-bottom:14px;">
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
-            <span style="font-size:11.5px; font-weight:800; color:var(--accent-emerald); text-transform:uppercase; letter-spacing:0.5px;">✓ Verified Completed Works</span>
-            <span id="ticket-slip-status-badge" style="background:rgba(16,185,129,0.2); color:#34d399; font-size:11px; font-weight:800; padding:2px 8px; border-radius:8px; border:1px solid rgba(16,185,129,0.4);">✓ 78% COMPLETED</span>
+            <span style="font-size:11.5px; font-weight:800; color:var(--accent-emerald); text-transform:uppercase; letter-spacing:0.5px;">Verified Completed Works</span>
+            <span id="ticket-slip-status-badge" style="background:rgba(16,185,129,0.2); color:#34d399; font-size:11px; font-weight:800; padding:2px 8px; border-radius:8px; border:1px solid rgba(16,185,129,0.4);">78% COMPLETED</span>
           </div>
           <div id="ticket-slip-work-scope" style="background:rgba(0,0,0,0.3); border:1px solid rgba(16,185,129,0.25); border-radius:8px; padding:12px 14px; font-size:12.5px; color:#e2e8f0; line-height:1.5;">
             Architected and deployed sub-second FAISS vector indexing pipeline with LangGraph multi-agent orchestration for high-volume enterprise candidate resume screening.
@@ -3077,13 +3075,13 @@ We would love to invite you to a 45-minute technical conversation with our platf
 
         <!-- Section 2: Milestone Verification & Audit Checklist -->
         <div style="margin-bottom:16px;">
-          <span style="font-size:11.5px; font-weight:800; color:#fff; text-transform:uppercase; letter-spacing:0.5px; display:block; margin-bottom:8px;">📊 Deliverables Status Checklist</span>
+          <span style="font-size:11.5px; font-weight:800; color:#fff; text-transform:uppercase; letter-spacing:0.5px; display:block; margin-bottom:8px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg> Deliverables Status Checklist</span>
           <div id="ticket-slip-checklist-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:8px; font-size:12px;">
             <div style="background:rgba(16,185,129,0.08); border:1px solid rgba(16,185,129,0.25); border-radius:6px; padding:8px 10px; color:#e2e8f0;">
-              <span style="color:#34d399; font-weight:800;">✓</span> <strong>Technical Architecture:</strong> Completed &amp; Documented
+              <span style="color:#34d399; font-weight:800;"></span> <strong>Technical Architecture:</strong> Completed &amp; Documented
             </div>
             <div style="background:rgba(16,185,129,0.08); border:1px solid rgba(16,185,129,0.25); border-radius:6px; padding:8px 10px; color:#e2e8f0;">
-              <span style="color:#34d399; font-weight:800;">✓</span> <strong>Core Code Review:</strong> Peer Signed-off &amp; Merged
+              <span style="color:#34d399; font-weight:800;"></span> <strong>Core Code Review:</strong> Peer Signed-off &amp; Merged
             </div>
             <div style="background:rgba(245,158,11,0.08); border:1px solid rgba(245,158,11,0.25); border-radius:6px; padding:8px 10px; color:#e2e8f0;">
               <span style="color:#fbbf24; font-weight:800;">⏳</span> <strong>Load &amp; Scale Testing:</strong> In-Progress (Pending)
@@ -3095,10 +3093,10 @@ We would love to invite you to a 45-minute technical conversation with our platf
         </div>
 
         <!-- Section 3: Predictive Future Performance Assessment -->
-        <div style="background:linear-gradient(135deg, rgba(56,189,248,0.1), rgba(139,92,246,0.1)); border:1px solid rgba(56,189,248,0.3); border-radius:8px; padding:12px 14px; margin-bottom:16px;">
+        <div style="background: #171b26; border: 1px solid rgba(237,237,237,0.12); border:1px solid rgba(56,189,248,0.3); border-radius:8px; padding:12px 14px; margin-bottom:16px;">
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
             <div style="display:flex; align-items:center; gap:6px;">
-              <span style="font-size:16px;">🔮</span>
+              <span style="font-size:16px;"></span>
               <strong style="font-size:12.5px; color:#fff;">AI Predictive Future Performance Forecast</strong>
             </div>
             <span id="ticket-slip-future-score" style="font-size:13px; font-weight:800; color:#34d399; font-family:var(--font-mono); background:rgba(16,185,129,0.2); padding:2px 8px; border-radius:6px;">95.2% Velocity</span>
@@ -3115,7 +3113,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
             <strong style="font-size:11.5px; color:#fff;">Talent Acquisition Lead &amp; VP Engineering</strong>
           </div>
           <div style="border:2px dashed #34d399; padding:4px 12px; border-radius:6px; font-size:10.5px; font-weight:800; color:#34d399; letter-spacing:0.8px; text-transform:uppercase;">
-            🛡️ TALENTGRAPH VERIFIED HITL SEAL
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> TALENTGRAPH VERIFIED HITL SEAL
           </div>
         </div>
 
@@ -3125,8 +3123,8 @@ We would love to invite you to a 45-minute technical conversation with our platf
       <div style="display:flex; justify-content:space-between; align-items:center;">
         <span style="font-size:11px; color:var(--text-muted);">Logged into Human-in-the-Loop audit registry</span>
         <div style="display:flex; gap:10px;">
-          <button type="button" class="btn-outline" id="ticket-slip-copy-btn">📋 Copy Slip</button>
-          <button type="button" class="btn-primary" id="ticket-slip-print-btn" style="background:linear-gradient(135deg,#0284c7,#2563eb);">🖨️ Print Ticket Slip</button>
+          <button type="button" class="btn-outline" id="ticket-slip-copy-btn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></svg> Copy Slip</button>
+          <button type="button" class="btn-primary" id="ticket-slip-print-btn" style="background: #171b26; border: 1px solid rgba(237,237,237,0.12);">Print Ticket Slip</button>
           <button type="button" class="btn-outline" id="ticket-slip-close-bottom-btn">Close</button>
         </div>
       </div>
@@ -3141,15 +3139,14 @@ We would love to invite you to a 45-minute technical conversation with our platf
       <!-- Modal Header -->
       <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:14px; border-bottom:1px solid rgba(255,255,255,0.08); padding-bottom:12px;">
         <div style="display:flex; align-items:center; gap:12px;">
-          <div style="width:42px; height:42px; border-radius:10px; background:linear-gradient(135deg, rgba(56,189,248,0.25), rgba(14,165,233,0.35)); border:1px solid rgba(56,189,248,0.5); display:flex; align-items:center; justify-content:center; font-size:22px;">
-            📄
-          </div>
+          <div style="width:42px; height:42px; border-radius:10px; background: #171b26; border: 1px solid rgba(237,237,237,0.12); border:1px solid rgba(56,189,248,0.5); display:flex; align-items:center; justify-content:center; font-size:22px;">
+            </div>
           <div>
             <h3 style="font-size:17px; font-weight:800; color:#fff; margin:0;" id="resume-view-header-name">Employee Resume Dossier</h3>
             <span style="font-size:11.5px; color:var(--text-muted);" id="resume-view-header-sub">Official verified credentials and technical history</span>
           </div>
         </div>
-        <button type="button" class="btn-outline" id="resume-view-close-btn" style="padding:4px 10px; font-size:14px;">✕</button>
+        <button type="button" class="btn-outline" id="resume-view-close-btn" style="padding:4px 10px; font-size:14px;"></button>
       </div>
 
       <!-- Quick Meta Strip -->
@@ -3175,8 +3172,8 @@ We would love to invite you to a 45-minute technical conversation with our platf
       <!-- Formatted Resume Content Document Box -->
       <div style="margin-bottom:16px;">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
-          <span style="font-size:12px; font-weight:800; color:#fff; text-transform:uppercase; letter-spacing:0.5px;">📋 Official Resume Document Text</span>
-          <span style="font-size:11px; color:var(--accent-emerald);">✓ Indexed in FAISS Vector Knowledge Base</span>
+          <span style="font-size:12px; font-weight:800; color:#fff; text-transform:uppercase; letter-spacing:0.5px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></svg> Official Resume Document Text</span>
+          <span style="font-size:11px; color:var(--accent-emerald);">Indexed in FAISS Vector Knowledge Base</span>
         </div>
         <div id="resume-view-content" style="background:rgba(0,0,0,0.45); border:1px solid rgba(56,189,248,0.25); border-radius:8px; padding:16px; font-size:12px; line-height:1.6; color:#e2e8f0; font-family:var(--font-mono); white-space:pre-wrap; max-height:420px; overflow-y:auto;">
           Loading resume text...
@@ -3187,10 +3184,10 @@ We would love to invite you to a 45-minute technical conversation with our platf
       <div style="display:flex; justify-content:space-between; align-items:center; border-top:1px solid rgba(255,255,255,0.08); padding-top:14px;">
         <span style="font-size:11px; color:var(--text-muted);">Protected by Tenant Data Privacy Isolation</span>
         <div style="display:flex; gap:10px;">
-          <button type="button" class="btn-outline" id="resume-view-copy-btn">📋 Copy Resume</button>
-          <button type="button" class="btn-outline" id="resume-view-print-btn">🖨️ Print Resume</button>
+          <button type="button" class="btn-outline" id="resume-view-copy-btn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></svg> Copy Resume</button>
+          <button type="button" class="btn-outline" id="resume-view-print-btn">Print Resume</button>
           <a id="resume-view-download-btn" href="#" target="_blank" class="btn-primary" style="padding:6px 14px; font-size:12px; text-decoration:none; display:inline-flex; align-items:center; gap:6px;">
-            <span>📥</span> <span>Download File</span>
+            <span></span> <span>Download File</span>
           </a>
           <button type="button" class="btn-outline" id="resume-view-close-bottom-btn">Close</button>
         </div>
@@ -3205,8 +3202,7 @@ We would love to invite you to a 45-minute technical conversation with our platf
       
       <div style="display:flex; align-items:center; gap:12px; margin-bottom:14px;">
         <div style="width:44px; height:44px; border-radius:50%; background:rgba(244,63,94,0.18); border:1px solid rgba(244,63,94,0.4); display:flex; align-items:center; justify-content:center; font-size:22px; flex-shrink:0;">
-          ⚠️
-        </div>
+          </div>
         <div>
           <h3 style="font-size:17px; font-weight:800; color:#fff; margin:0 0 2px 0;">Permanent Deletion Safeguard</h3>
           <span style="font-size:11.5px; color:#fb7185; font-weight:600;">Irreversible Hard Deletion</span>
@@ -3218,15 +3214,15 @@ We would love to invite you to a 45-minute technical conversation with our platf
       </p>
 
       <div style="background:rgba(244,63,94,0.1); border:1px solid rgba(244,63,94,0.3); border-radius:8px; padding:10px 12px; margin-bottom:18px; font-size:11.5px; color:#fca5a5; line-height:1.4;">
-        ⚠️ <strong>Warning:</strong> This file will be completely wiped from the 7-day Rollback &amp; Recovery vault. You will not be able to restore or recover this candidate data.
+        <strong>Warning:</strong> This file will be completely wiped from the 7-day Rollback &amp; Recovery vault. You will not be able to restore or recover this candidate data.
       </div>
 
       <input type="hidden" id="recovery-confirm-item-id">
 
       <div style="display:flex; justify-content:flex-end; gap:10px;">
         <button type="button" class="btn-outline" id="recovery-confirm-cancel-btn">Cancel</button>
-        <button type="button" class="btn-primary" id="recovery-confirm-delete-btn" style="background:linear-gradient(135deg, #e11d48, #be123c); border-color:#f43f5e; color:#fff; font-weight:700;">
-          <span>🗑️ Yes, Permanently Delete</span>
+        <button type="button" class="btn-primary" id="recovery-confirm-delete-btn" style="background: #171b26; border: 1px solid rgba(237,237,237,0.12); border-color:#f43f5e; color:#fff; font-weight:700;">
+          <span>Yes, Permanently Delete</span>
         </button>
       </div>
 
@@ -3238,10 +3234,10 @@ We would love to invite you to a 45-minute technical conversation with our platf
     <div class="voice-hud-header">
       <div class="voice-hud-title-wrap">
         <span class="voice-hud-speaking-dot"></span>
-        <span class="voice-hud-title">🎙️ AI Voice Assistant</span>
+        <span class="voice-hud-title"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg> AI Voice Assistant</span>
         <span class="voice-hud-tag">LIVE HUD</span>
       </div>
-      <button type="button" class="voice-hud-close-btn" id="voice-hud-close-btn" title="Dismiss Voice HUD">✕</button>
+      <button type="button" class="voice-hud-close-btn" id="voice-hud-close-btn" title="Dismiss Voice HUD"></button>
     </div>
     <div class="voice-hud-body" id="voice-hud-body-text">
       Ready to narrate candidate screening, batch rankings, and talent market intelligence...

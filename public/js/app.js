@@ -4378,7 +4378,7 @@ ${routine}
         ctx.shadowBlur = 0;
 
         if (n.label) {
-          ctx.font = "9px 'Space Grotesk', sans-serif";
+          ctx.font = "9px 'Inter', sans-serif";
           ctx.fillStyle = "rgba(148, 163, 184, 0.75)";
           ctx.fillText(n.label, n.x + 8, n.y + 3);
         }

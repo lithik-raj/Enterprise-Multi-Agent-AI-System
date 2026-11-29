@@ -45,10 +45,10 @@
   --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.6);
   --shadow-glow: 0 0 25px rgba(56, 189, 248, 0.15);
 
-  --font-display: "Outfit", "Plus Jakarta Sans", sans-serif;
+  --font-display: "Inter", -apple-system, sans-serif;
   --font-main: "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-mono: "JetBrains Mono", "Space Grotesk", Consolas, monospace;
+  --font-mono: "JetBrains Mono", Consolas, monospace;
 }
 
 /* ── Reset & Base ──────────────────────────────────────────────────────────── */
@@ -7452,7 +7452,7 @@ input:checked + .bias-slider:before {
 }
 
 .auth-title {
-  font-family: var(--font-display, 'Outfit', sans-serif);
+  font-family: var(--font-display, 'Inter', sans-serif);
   font-size: 22px;
   font-weight: 800;
   letter-spacing: -0.02em;
@@ -7876,3 +7876,145 @@ input:checked + .bias-slider:before {
 
 
 
+
+
+/* === UNSLOP DESIGN OVERRIDES: CORPORATE INK TELEMETRY === */
+:root {
+  --bg-primary: #07080d;
+  --bg-secondary: #0b0d14;
+  --bg-card: #11141c;
+  --bg-elevated: #171b26;
+  --bg-glass: #11141c;
+  --border-subtle: rgba(237, 237, 237, 0.08);
+  --border-focus: rgba(56, 189, 248, 0.45);
+  --accent-cyan: #38bdf8;
+  --accent-indigo: #60a5fa;
+  --accent-purple: #94a3b8;
+  --accent-emerald: #34d399;
+  --gradient-primary: #ededed;
+  --gradient-emerald: #34d399;
+  --gradient-card: #11141c;
+  --gradient-stylish-text: none;
+  --shadow-glow: none;
+  --font-display: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-main: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", Consolas, monospace;
+}
+
+body {
+  background: #07080d !important;
+  color: #ededed !important;
+  font-family: var(--font-main) !important;
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+}
+
+.ambient-neon-glow-layer,
+.ambient-modern-website-bg,
+.quantum-vignette-overlay,
+.background-glow {
+  display: none !important;
+  animation: none !important;
+}
+
+.company-neon-pill {
+  animation: none !important;
+  backdrop-filter: none !important;
+  background: #11141c !important;
+  border: 1px solid rgba(237, 237, 237, 0.1) !important;
+  box-shadow: none !important;
+}
+
+.sidebar,
+.topbar,
+.auth-portal-screen,
+.auth-portal-card,
+.chat-model-banner {
+  background: #0b0d14 !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border-color: rgba(237, 237, 237, 0.08) !important;
+  box-shadow: none !important;
+}
+
+.auth-portal-card,
+.card,
+.metric-card,
+.feature-guide-card,
+.company-card,
+.modal-content,
+.job-modal-card,
+.dossier-card {
+  background: #11141c !important;
+  border: 1px solid rgba(237, 237, 237, 0.08) !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+
+.brand-icon {
+  background: #171b26 !important;
+  border: 1px solid rgba(237, 237, 237, 0.12) !important;
+  box-shadow: none !important;
+}
+
+.brand-text h1,
+.auth-title,
+.hero-title,
+h1, h2, h3 {
+  font-family: "Inter", sans-serif !important;
+  letter-spacing: -0.02em;
+  background: none !important;
+  -webkit-text-fill-color: #ededed !important;
+  text-shadow: none !important;
+}
+
+.pulse-dot,
+.azure-pill-dot {
+  animation: none !important;
+  box-shadow: none !important;
+}
+
+.btn-primary,
+.auth-submit-btn {
+  background: #ededed !important;
+  color: #07080d !important;
+  border: 1px solid #ededed !important;
+  box-shadow: none !important;
+}
+
+.btn-primary:hover,
+.auth-submit-btn:hover {
+  transform: none !important;
+  opacity: 0.92;
+  box-shadow: none !important;
+}
+
+.azure-topbar-pill,
+.voice-assistant-topbar-btn {
+  background: #171b26 !important;
+  border: 1px solid rgba(237, 237, 237, 0.14) !important;
+  box-shadow: none !important;
+}
+
+.azure-topbar-pill:hover,
+.voice-assistant-topbar-btn:hover {
+  transform: none !important;
+  border-color: #38bdf8 !important;
+  box-shadow: none !important;
+}
+
+.job-modal-campus-img,
+.company-campus-thumb {
+  border: 1px solid rgba(237, 237, 237, 0.12) !important;
+  box-shadow: none !important;
+  filter: none !important;
+}
+
+.live-badge,
+.badge-counter {
+  background: #171b26 !important;
+  color: #a1a1aa !important;
+  border: 1px solid rgba(237, 237, 237, 0.1) !important;
+  font-family: "JetBrains Mono", monospace !important;
+  font-weight: 500 !important;
+}
