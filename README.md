@@ -1,5 +1,8 @@
 # Enterprise Multi-Agent AI System
 
+**Live Application:** https://enterprise-multi-agent-ai-system.vercel.app/  
+**GitHub Repository:** https://github.com/lithik-raj/Enterprise-Multi-Agent-AI-System
+
 An AI-powered HR automation platform designed to streamline recruitment workflows through **Multi-Agent AI, Retrieval-Augmented Generation (RAG), and intelligent resume analysis**.
 
 The system combines a web-based interface, a FastAPI backend, and a MySQL database to support intelligent HR operations through coordinated AI agents.

@@ -7878,7 +7878,7 @@ input:checked + .bias-slider:before {
 
 
 
-/* === UNSLOP DESIGN OVERRIDES: CORPORATE INK TELEMETRY === */
+/* === CORPORATE INK TELEMETRY === */
 :root {
   --bg-primary: #07080d;
   --bg-secondary: #0b0d14;

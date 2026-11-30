@@ -1,4 +1,4 @@
-/* Calm canvas backdrop (quantum nebula glow removed per unslop visual pass) */
+/* Calm canvas backdrop (minimal dark slate surface) */
 (function () {
   "use strict";
   function initQuantumUniverse() {
