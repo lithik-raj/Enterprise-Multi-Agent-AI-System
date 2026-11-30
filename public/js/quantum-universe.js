@@ -1,11 +1,17 @@
-/* Calm canvas backdrop (minimal dark slate surface) */
+/* Clean White Corporate Canvas Nullifier */
 (function () {
   "use strict";
   function initQuantumUniverse() {
     const canvas = document.getElementById("quantum-universe-canvas");
     if (canvas) {
-      canvas.style.background = "#07080d";
-      canvas.style.opacity = "1";
+      canvas.style.display = "none";
+      canvas.style.opacity = "0";
+      canvas.style.background = "#ffffff";
+    }
+    const neural = document.getElementById("neural-motion-canvas");
+    if (neural) {
+      neural.style.display = "none";
+      neural.style.opacity = "0";
     }
     window.QUANTUM_UNIVERSE_ACTIVE = false;
   }
